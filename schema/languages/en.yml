@@ -27,6 +27,7 @@ en:
       cards: Access cards
     card_cp:
       print_name: Civil Protection Access Card
+      unit_number: "Registered to unit {value}."
       description:
         A high-tech combine access card used by regular Civil Protection units.
         It works by using the body’s own electrical field.

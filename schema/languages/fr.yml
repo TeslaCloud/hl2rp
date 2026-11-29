@@ -27,6 +27,7 @@ fr:
       cards: "Cartes d'accès"
     card_cp:
       print_name: "Carte d'accès de la Protection civile"
+      unit_number: "Enregistrée au nom de l'unité {value}."
       description: "Une carte d'accès du Cartel de haute technologie, utilisée par les unités ordinaires de la Protection civile. Elle fonctionne grâce au propre champ électrique du corps. Elle transmet les données en se servant du sel du corps comme support de transmission."
     card_cp_officer:
       print_name: "Carte d'accès d'officier de la Protection civile"

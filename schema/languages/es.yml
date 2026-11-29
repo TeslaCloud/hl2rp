@@ -27,6 +27,7 @@ es:
       cards: Tarjetas de acceso
     card_cp:
       print_name: Tarjeta de acceso de Protección Civil
+      unit_number: "Registrada a nombre de la unidad {value}."
       description: Una tarjeta de acceso Combine de alta tecnología que usan las unidades corrientes de Protección Civil. Funciona con el propio campo eléctrico del cuerpo. Transmite datos usando la sal del cuerpo como medio de transmisión.
     card_cp_officer:
       print_name: Tarjeta de acceso de oficial de Protección Civil

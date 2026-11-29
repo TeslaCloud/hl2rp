@@ -27,6 +27,7 @@ pt-br:
       cards: Cartões de acesso
     card_cp:
       print_name: Cartão de acesso da Proteção Civil
+      unit_number: "Registrado em nome da unidade {value}."
       description: Um cartão de acesso Combine de alta tecnologia usado pelas unidades comuns da Proteção Civil. Funciona usando o próprio campo elétrico do corpo. Transmite dados usando o sal do corpo como meio de transmissão.
     card_cp_officer:
       print_name: Cartão de acesso de oficial da Proteção Civil
