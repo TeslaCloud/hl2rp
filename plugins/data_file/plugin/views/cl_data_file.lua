@@ -1,5 +1,7 @@
 --- The Datafile window of the tab menu, `fl_data_file_panel`: a centered frame with a sidebar.
 
+const outline_options = { fill = false, border = 2 }
+
 local PANEL = {}
 
 --- Sets up the centered Datafile window and its sidebar.
@@ -23,13 +25,13 @@ end
 function PANEL:Paint(w, h)
   local background = Theme.get_color('background')
 
+  outline_options.border_color = background
+
   DisableClipping(true)
-
-  draw.box_outlined(0, -4, -4, w + 8, h + 24, 2, background)
-
+    Shadow.rounded_box(-4, -4, w + 8, h + 24, background, 0, outline_options)
   DisableClipping(false)
 
-  draw.RoundedBox(0, 0, 0, w, h, background:alpha(150))
+  Shadow.rounded_box(0, 0, w, h, Theme.with_alpha(background, 150))
 end
 
 --- Returns the scaled size of the Datafile window.

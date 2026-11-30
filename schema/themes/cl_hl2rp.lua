@@ -3,10 +3,14 @@
 -- the character menus and thin bars.
 
 local math_scale = math.scale
+const math_max = math.max
 local text_size = util.text_size
 local get_font = Theme.get_font
 local logo_color = Color(255, 255, 255)
 local menu_texts = {}
+const rounded_box = Shadow.rounded_box
+const main_menu_blur = { fill = false, blur = 12 }
+const bar_outline = { fill = false, border = 1 }
 
 THEME.author = 'TeslaCloud Studios'
 THEME.id = 'hl2rp'
@@ -38,7 +42,7 @@ function THEME:on_loaded()
 
   self:set_material('schema_logo', 'materials/flux/hl2rp/logo.png')
 
-  self:set_font('text_bar', self:get_font('main_font'), math.max(math_scale(14), 14), { weight = 600 })
+  self:set_font('text_bar', self:get_font('main_font'), math_max(math_scale(14), 14), { weight = 600 })
 end
 
 --- Draws a translucent background behind the chatbox messages.
@@ -47,7 +51,7 @@ end
 -- @param height [Number height of the panel]
 function THEME:PaintChatboxBackground(panel, width, height)
   DisableClipping(true)
-    draw.box(0, -8, width, height - panel.text_entry:GetTall(), self:get_color('menu_background'))
+    rounded_box(0, -8, width, height - panel.text_entry:GetTall(), self:get_color('menu_background'))
   DisableClipping(false)
 end
 
@@ -78,7 +82,7 @@ function THEME:PaintMainMenu(panel, width, height)
   local padding = math_scale(16)
   local text_padding = math_scale(8)
 
-  draw.blur_box(0, 0, width, height)
+  rounded_box(0, 0, width, height, color_white, 0, main_menu_blur)
 
   surface.SetDrawColor(self:get_color('menu_banner'))
   surface.DrawRect(0, logo_offset, width, bar_height)
@@ -194,17 +198,10 @@ end
 -- @param bar_info [Table bar position, size and values]
 function THEME:PaintBarBackground(bar_info)
   local height = self:get_option('bar_height')
+  local accent_color = self:get_color('accent')
 
-  draw.box_outlined(
-    4,
-    bar_info.x,
-    bar_info.y + bar_info.height - height,
-    bar_info.width,
-    height,
-    1,
-    self:get_color('accent'),
-    2
-  )
+  bar_outline.border_color = accent_color
+  rounded_box(bar_info.x, bar_info.y + bar_info.height - height, bar_info.width, height, accent_color, 4, bar_outline)
 end
 
 --- Draws the hindered part of a bar from its right end.
@@ -213,8 +210,9 @@ function THEME:PaintBarHindrance(bar_info)
   local length = bar_info.width * (bar_info.hinder_value / bar_info.max_value)
   local bar_height = self:get_option('bar_height')
   local bar_y = bar_info.y + bar_info.height - (bar_height - 2)
+  local x = bar_info.x + bar_info.width - length
 
-  draw.RoundedBox(2, bar_info.x + bar_info.width - length, bar_y, length - 2, bar_height - 4, bar_info.hinder_color)
+  rounded_box(x, bar_y, math_max(length - 2, 0), bar_height - 4, bar_info.hinder_color, 2)
 end
 
 --- Draws the fill of a bar, showing the gap between its current and target fill in the bar color.
@@ -227,16 +225,17 @@ function THEME:PaintBarFill(bar_info)
   local accent_color = self:get_color('accent')
   local real_fill_width = bar_info.real_fill_width
   local fill_width = bar_info.fill_width
-  local target_width = (fill_width or bar_info.width) - 4
+  local target_width = math_max((fill_width or bar_info.width) - 4, 0)
+  local real_width = math_max(real_fill_width - 4, 0)
 
   if real_fill_width < fill_width then
-    draw.RoundedBox(2, bar_x, bar_y, target_width, height, bar_info.color)
-    draw.RoundedBox(2, bar_x, bar_y, real_fill_width - 4, height, accent_color)
+    rounded_box(bar_x, bar_y, target_width, height, bar_info.color, 2)
+    rounded_box(bar_x, bar_y, real_width, height, accent_color, 2)
   elseif real_fill_width > fill_width then
-    draw.RoundedBox(2, bar_x, bar_y, real_fill_width - 4, height, bar_info.color)
-    draw.RoundedBox(2, bar_x, bar_y, target_width, height, accent_color)
+    rounded_box(bar_x, bar_y, real_width, height, bar_info.color, 2)
+    rounded_box(bar_x, bar_y, target_width, height, accent_color, 2)
   else
-    draw.RoundedBox(2, bar_x, bar_y, target_width, height, accent_color)
+    rounded_box(bar_x, bar_y, target_width, height, accent_color, 2)
   end
 end
 
