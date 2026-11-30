@@ -51,7 +51,7 @@ end
 -- @param height [Number height of the panel]
 function THEME:PaintChatboxBackground(panel, width, height)
   DisableClipping(true)
-    rounded_box(0, -8, width, height - panel.text_entry:GetTall(), self:get_color('menu_background'))
+    rounded_box(0, -math_scale(8), width, height - panel.text_entry:GetTall(), self:get_color('menu_background'))
   DisableClipping(false)
 end
 
