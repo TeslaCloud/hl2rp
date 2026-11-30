@@ -44,6 +44,9 @@ en:
     admin_suit:
       print_name: City Administrator's Suit
       description: A strict, fancy looking suit, worn by the City Administrator.
+    gas_mask:
+      print_name: Gas Mask
+      description: A rubber gas mask with two round glass eyepieces and a screw-on filter.
     breens_water:
       print_name: Breen's Water
       description:
@@ -221,3 +224,21 @@ en:
         vortigaunt: Vortigaunts
         overwatch_radio: Overwatch Radio
         dispatch: Dispatch
+  config:
+    hl2rp:
+      title: HL2 RP
+      desc: Settings of the Half-Life 2 roleplay schema
+      combine_visor:
+        name: Allow Combine Visor
+        desc: Allow players whose face is behind a Combine mask to see through its visor, with a slight tint, faint scanlines, a faint scanner overlay and a darker rim. Each player can turn it off or change its strength in their settings.
+      gas_mask:
+        name: Allow Gas Mask Lens
+        desc: Allow players who wear a gas mask to see through its eyepieces, with a dark frame around the eyepieces and a darker rim. Players cannot turn it off.
+  settings:
+    specter:
+      combine_visor:
+        name: Combine visor
+        desc: See the world through the visor of your Combine mask.
+        strength:
+          name: Combine visor strength
+          desc: How strong the tint, the scanlines, the scanner overlay and the rim of the Combine visor are, in percent.

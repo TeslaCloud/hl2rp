@@ -38,6 +38,9 @@ pt-br:
     admin_suit:
       print_name: Terno do Administrador da Cidade
       description: Um terno sóbrio e elegante, usado pelo Administrador da Cidade.
+    gas_mask:
+      print_name: Máscara de gás
+      description: Uma máscara de gás de borracha com duas lentes redondas de vidro e um filtro de rosca.
     breens_water:
       print_name: Água do Breen
       description: 'Uma lata azul cheia de água. Traz “Reserva Particular do Breen” impresso nela.'
@@ -209,3 +212,21 @@ pt-br:
         vortigaunt: Vortigaunts
         overwatch_radio: Rádio da Overwatch
         dispatch: Central
+  config:
+    hl2rp:
+      title: HL2 RP
+      desc: Configurações do schema de roleplay de Half-Life 2
+      combine_visor:
+        name: Permitir o visor da Combine
+        desc: Permite que os jogadores cujo rosto está atrás de uma máscara da Combine vejam através do seu visor, com uma leve tonalidade, linhas de varredura sutis, uma sobreposição sutil de scanner e uma borda mais escura. Cada jogador pode desativá-lo ou mudar sua intensidade nas configurações.
+      gas_mask:
+        name: Permitir as lentes da máscara de gás
+        desc: Permite que os jogadores que usam uma máscara de gás vejam através das suas lentes, com uma moldura escura em volta das lentes e uma borda mais escura. Os jogadores não podem desativá-las.
+  settings:
+    specter:
+      combine_visor:
+        name: Visor da Combine
+        desc: Mostra o mundo através do visor da sua máscara da Combine.
+        strength:
+          name: Intensidade do visor da Combine
+          desc: A intensidade da tonalidade, das linhas de varredura, da sobreposição de scanner e da borda do visor da Combine, em porcentagem.

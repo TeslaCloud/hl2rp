@@ -1,5 +1,6 @@
 --- Player extensions of the schema: whether a player is in a combine faction or of the human
--- species, whether they carry a CP card, and the type of the weapon they hold.
+-- species, whether a Combine mask covers their face, whether they carry a CP card, and the type
+-- of the weapon they hold.
 
 local IsValid = IsValid
 local player_meta = FindMetaTable('Player')
@@ -14,6 +15,13 @@ end
 -- @return [Boolean whether the player is human]
 function player_meta:is_human()
   return SCHEMA:is_human(self)
+end
+
+--- Checks whether the face of the player is behind a Combine mask (see
+-- `SCHEMA:wears_combine_mask`).
+-- @return [Boolean]
+function player_meta:wears_combine_mask()
+  return SCHEMA:wears_combine_mask(self)
 end
 
 --- Checks whether the player carries a CP card or a CP officer card. Needs the Items plugin.

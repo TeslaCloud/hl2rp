@@ -38,6 +38,9 @@ fr:
     admin_suit:
       print_name: "Costume de l'Administrateur de la Cité"
       description: "Un costume strict et élégant, que porte l'Administrateur de la Cité."
+    gas_mask:
+      print_name: "Masque à gaz"
+      description: "Un masque à gaz en caoutchouc avec deux oculaires ronds en verre et un filtre vissé."
     breens_water:
       print_name: "Eau de Breen"
       description: "Une canette bleue remplie d'eau. « Réserve privée de Breen » est imprimé dessus."
@@ -209,3 +212,21 @@ fr:
         vortigaunt: Vortigaunts
         overwatch_radio: Radio de l'Overwatch
         dispatch: Répartiteur
+  config:
+    hl2rp:
+      title: "HL2 RP"
+      desc: "Paramètres du schéma de jeu de rôle Half-Life 2"
+      combine_visor:
+        name: "Autoriser la visière du Cartel"
+        desc: "Autorise les joueurs dont le visage est derrière un masque du Cartel à voir à travers sa visière, avec une légère teinte, de fines lignes de balayage, une légère surcouche de scanner et un bord plus sombre. Chaque joueur peut la désactiver ou changer son intensité dans ses paramètres."
+      gas_mask:
+        name: "Autoriser les oculaires du masque à gaz"
+        desc: "Autorise les joueurs qui portent un masque à gaz à voir à travers ses oculaires, avec un cadre sombre autour des oculaires et un bord plus sombre. Les joueurs ne peuvent pas les désactiver."
+  settings:
+    specter:
+      combine_visor:
+        name: "Visière du Cartel"
+        desc: "Montre le monde à travers la visière de votre masque du Cartel."
+        strength:
+          name: "Intensité de la visière du Cartel"
+          desc: "Intensité de la teinte, des lignes de balayage, de la surcouche de scanner et du bord de la visière du Cartel, en pourcentage."

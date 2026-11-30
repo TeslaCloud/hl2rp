@@ -38,6 +38,9 @@ es:
     admin_suit:
       print_name: Traje del Administrador de la Ciudad
       description: Un traje elegante y sobrio que viste el Administrador de la Ciudad.
+    gas_mask:
+      print_name: Máscara de gas
+      description: Una máscara de gas de goma con dos oculares redondos de cristal y un filtro de rosca.
     breens_water:
       print_name: Agua de Breen
       description: Una lata de color azul llena de agua. Lleva impreso 'Reserva privada de Breen'.
@@ -209,3 +212,21 @@ es:
         vortigaunt: Vortigaunts
         overwatch_radio: Radio de Overwatch
         dispatch: Despacho
+  config:
+    hl2rp:
+      title: HL2 RP
+      desc: Ajustes del esquema de rol de Half-Life 2
+      combine_visor:
+        name: Permitir el visor Combine
+        desc: Permite que los jugadores cuyo rostro está tras una máscara Combine vean a través de su visor, con un ligero tinte, tenues líneas de barrido, una tenue superposición de escáner y un borde más oscuro. Cada jugador puede desactivarlo o cambiar su intensidad en sus ajustes.
+      gas_mask:
+        name: Permitir la lente de la máscara de gas
+        desc: Permite que los jugadores que llevan una máscara de gas vean a través de sus oculares, con un marco oscuro alrededor de los oculares y un borde más oscuro. Los jugadores no pueden desactivarla.
+  settings:
+    specter:
+      combine_visor:
+        name: Visor Combine
+        desc: Muestra el mundo a través del visor de tu máscara Combine.
+        strength:
+          name: Intensidad del visor Combine
+          desc: Lo intensos que son el tinte, las líneas de barrido, la superposición de escáner y el borde del visor Combine, en porcentaje.

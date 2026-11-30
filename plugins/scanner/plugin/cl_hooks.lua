@@ -1,5 +1,6 @@
---- Client-side hooks of the Scanner plugin: the crosshair, the aim and the overlay of a player
--- who controls a scanner.
+--- Client-side hooks of the Scanner plugin: the crosshair and the aim of a player who controls a
+-- scanner; the overlay of the scanner view is an effect of Specter (see
+-- `effects/cl_scanner_overlay.lua`).
 
 --- Hides the crosshair while the local player controls a scanner.
 -- @return [Boolean false while controlling a scanner, nil otherwise]
@@ -38,15 +39,4 @@ function Scanner:InputMouseApply(cmd, x, y)
   cmd:SetMouseY(whole_y)
 
   return true
-end
-
-local scanner_material = Material('effects/combine_binocoverlay')
-
---- Draws the scanner overlay over the screen while the local player controls a scanner.
-function Scanner:HUDPaintBackground()
-  if PLAYER:controls_scanner() then
-    surface.SetDrawColor(255, 255, 255, 255)
-    surface.SetMaterial(scanner_material)
-    surface.DrawTexturedRect(0, 0, ScrW(), ScrH())
-  end
 end

@@ -1,0 +1,17 @@
+categories:
+  hl2rp:
+    name: config.hl2rp.title
+    description: config.hl2rp.desc
+configs:
+  hl2rp_combine_visor:
+    name: config.hl2rp.combine_visor.name
+    description: config.hl2rp.combine_visor.desc
+    category: hl2rp
+    type: boolean
+    default_value: true
+  hl2rp_gas_mask:
+    name: config.hl2rp.gas_mask.name
+    description: config.hl2rp.gas_mask.desc
+    category: hl2rp
+    type: boolean
+    default_value: true
