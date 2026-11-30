@@ -1,9 +1,12 @@
 --- The theme of the schema: the factory theme of Flux with blue accents, the main menu with a
 -- bottom centered sidebar, the schema logo banner and the menu music, the translucent chatbox,
--- the character menus and thin bars.
+-- the character menus, and the vitals as top bars. A bar is drawn in the 'bar' color: an
+-- outline with notched corners at the bottom of its space around a thin fill, of which the
+-- hindered part at the right end is red, and an uppercase label above the outline.
 
 local math_scale = math.scale
 const math_max = math.max
+const math_floor = math.floor
 local text_size = util.text_size
 local get_font = Theme.get_font
 local logo_color = Color(255, 255, 255)
@@ -11,12 +14,19 @@ local menu_texts = {}
 const rounded_box = Shadow.rounded_box
 const main_menu_blur = { fill = false, blur = 12 }
 const bar_outline = { fill = false, border = 1 }
+local bar_line = 1
+local bar_fill_height = 3
+local bar_outline_height = 7
+local bar_radius = 2
+local bar_label_space = 15
 
 THEME.author = 'TeslaCloud Studios'
 THEME.id = 'hl2rp'
 THEME.parent = 'factory'
 
---- Sets the blue accent colors, the bottom centered main menu sidebar, the menu music, logo and bar font.
+--- Sets the blue accent colors, the amber bar color, the bottom centered main menu sidebar,
+-- the vitals as top bars stacked from the top left corner, their sizes and label font, the
+-- menu music and the logo.
 function THEME:on_loaded()
   local scrw, scrh = ScrW(), ScrH()
   local accent_color = Color(58, 87, 167)
@@ -27,6 +37,8 @@ function THEME:on_loaded()
   self:set_color('menu_background', Color(0, 0, 0, 100))
   self:set_color('menu_banner', self:get_color('menu_background'):lighten(40))
 
+  local bar_color = self:set_color('bar', Color(221, 181, 68))
+
   self:set_option('menu_sidebar_width', scrw * 0.25)
   self:set_option('menu_sidebar_x', scrw * 0.5)
   self:set_option('menu_sidebar_y', scrh * 0.25 * 3)
@@ -34,7 +46,23 @@ function THEME:on_loaded()
   self:set_option('menu_sidebar_height', scrh * 0.25)
   self:set_option('menu_sidebar_button_centered', true)
   self:set_option('menu_sidebar_button_offset_x', 0)
-  self:set_option('bar_height', 7)
+
+  bar_line = math_max(math_scale(1), 1)
+  bar_fill_height = math_max(math_scale(3), 1)
+  bar_outline_height = bar_line * 4 + bar_fill_height
+  bar_radius = math_max(math_scale(2), 1)
+  bar_label_space = math_scale(15)
+  bar_outline.border = bar_line
+  bar_outline.border_color = bar_color
+
+  local top_bar_height = bar_label_space + bar_outline_height
+
+  self:set_option('vitals_display', 'bars')
+  self:set_option('top_bar_x', math_scale(12))
+  self:set_option('top_bar_y', math_scale(12))
+  self:set_option('top_bar_width', math_scale(576))
+  self:set_option('top_bar_height', top_bar_height)
+  self:set_option('top_bar_spacing', math_max(math_scale(25) - top_bar_height, 0))
 
   self:set_sound('menu_music', 'sound/teslacloud/triage_at_dawn.mp3')
   self:set_sound('button_click_success_sound', 'garrysmod/ui_click.wav')
@@ -42,7 +70,7 @@ function THEME:on_loaded()
 
   self:set_material('schema_logo', 'materials/flux/hl2rp/logo.png')
 
-  self:set_font('text_bar', self:get_font('main_font'), math_max(math_scale(14), 14), { weight = 600 })
+  self:set_font('text_bar', self:get_font('main_font_condensed'), math_max(math_scale(18), 1), { weight = 600 })
 end
 
 --- Draws a translucent background behind the chatbox messages.
@@ -194,69 +222,77 @@ function THEME:PaintCharacterCreationBasePanel(panel, w, _h)
   end
 end
 
---- Draws the thin accent colored outline of a bar.
+--- Draws the outline with notched corners of a bar at the bottom of its space, in the bar color
+-- of the theme and with nothing inside.
 -- @param bar_info [Table bar position, size and values]
 function THEME:PaintBarBackground(bar_info)
-  local height = self:get_option('bar_height')
-  local accent_color = self:get_color('accent')
-
-  bar_outline.border_color = accent_color
-  rounded_box(bar_info.x, bar_info.y + bar_info.height - height, bar_info.width, height, accent_color, 4, bar_outline)
+  rounded_box(
+    bar_info.x,
+    bar_info.y + bar_info.height - bar_outline_height,
+    bar_info.width,
+    bar_outline_height,
+    bar_outline.border_color,
+    bar_radius,
+    bar_outline
+  )
 end
 
---- Draws the hindered part of a bar from its right end.
+--- Draws the hindered part of the fill of a bar from the right end of the fill, which it meets
+-- on a whole pixel.
 -- @param bar_info [Table bar position, size and values]
 function THEME:PaintBarHindrance(bar_info)
-  local length = bar_info.width * (bar_info.hinder_value / bar_info.max_value)
-  local bar_height = self:get_option('bar_height')
-  local bar_y = bar_info.y + bar_info.height - (bar_height - 2)
-  local x = bar_info.x + bar_info.width - length
+  local inset = bar_line * 2
+  local length = (bar_info.width - inset * 2) * (bar_info.hinder_value / bar_info.max_value)
+  local right = bar_info.x + bar_info.width - inset
+  local left = math_floor(right - length + 0.5)
 
-  rounded_box(x, bar_y, math_max(length - 2, 0), bar_height - 4, bar_info.hinder_color, 2)
+  rounded_box(
+    left,
+    bar_info.y + bar_info.height - bar_outline_height + inset,
+    right - left,
+    bar_fill_height,
+    bar_info.hinder_color
+  )
 end
 
---- Draws the fill of a bar, showing the gap between its current and target fill in the bar color.
+--- Draws the fill of a bar inside its outline in the bar color of the theme, and the gap between
+-- its current and target fill in the color of the bar. The widths are rounded to whole pixels,
+-- so that a full bar ends where the hindrance does.
 -- @param bar_info [Table bar position, size and values]
 function THEME:PaintBarFill(bar_info)
-  local bar_height = self:get_option('bar_height')
-  local bar_x = bar_info.x + 2
-  local bar_y = bar_info.y + bar_info.height - (bar_height - 2)
-  local height = bar_height - 4
-  local accent_color = self:get_color('accent')
+  local inset = bar_line * 2
+  local x = bar_info.x + inset
+  local y = bar_info.y + bar_info.height - bar_outline_height + inset
+  local width = bar_info.width
+  local fill_scale = (width - inset * 2) / width
+  local color = self:get_color('bar')
   local real_fill_width = bar_info.real_fill_width
-  local fill_width = bar_info.fill_width
-  local target_width = math_max((fill_width or bar_info.width) - 4, 0)
-  local real_width = math_max(real_fill_width - 4, 0)
+  local fill_width = bar_info.fill_width or width
+  local target_width = math_floor(fill_width * fill_scale + 0.5)
+  local real_width = math_floor(real_fill_width * fill_scale + 0.5)
 
   if real_fill_width < fill_width then
-    rounded_box(bar_x, bar_y, target_width, height, bar_info.color, 2)
-    rounded_box(bar_x, bar_y, real_width, height, accent_color, 2)
+    rounded_box(x, y, target_width, bar_fill_height, bar_info.color)
+    rounded_box(x, y, real_width, bar_fill_height, color)
   elseif real_fill_width > fill_width then
-    rounded_box(bar_x, bar_y, real_width, height, bar_info.color, 2)
-    rounded_box(bar_x, bar_y, target_width, height, accent_color, 2)
+    rounded_box(x, y, real_width, bar_fill_height, bar_info.color)
+    rounded_box(x, y, target_width, bar_fill_height, color)
   else
-    rounded_box(bar_x, bar_y, target_width, height, accent_color, 2)
+    rounded_box(x, y, target_width, bar_fill_height, color)
   end
 end
 
---- Draws the bar's label and, when shown, its hindrance text at the right end.
+--- Draws the label of a bar above the left end of its outline and, when the hindrance is shown,
+-- the hindrance text above the right end, in the bar color of the theme.
 -- @param bar_info [Table bar position, size and values]
 function THEME:PaintBarTexts(bar_info)
   local font = get_font(bar_info.font)
-  local accent_color = self:get_color('accent')
+  local color = self:get_color('bar')
+  local y = bar_info.y + bar_info.height - bar_outline_height - bar_label_space
 
-  draw.SimpleText(bar_info.text, font, bar_info.x, bar_info.y + bar_info.text_offset - 3, accent_color)
+  draw.SimpleText(bar_info.text, font, bar_info.x, y, color)
 
   if bar_info.hinder_display and bar_info.hinder_display <= bar_info.hinder_value then
-    local width = bar_info.width
-    local text_wide = text_size(bar_info.hinder_text, font)
-
-    draw.SimpleText(
-      bar_info.hinder_text,
-      font,
-      bar_info.x + width - text_wide,
-      bar_info.y + bar_info.text_offset - 3,
-      accent_color
-    )
+    draw.SimpleText(bar_info.hinder_text, font, bar_info.x + bar_info.width, y, color, TEXT_ALIGN_RIGHT)
   end
 end
