@@ -1,35 +1,45 @@
---- The bleak look of the city for bright, saturated daylight maps: the sun-drenched picture comes
--- out pale and cold, like the picture of a handheld camera without its lens, without turning to
--- mud and without a blown-out sky. To the eye:
+--- The look of the city for bright daylight maps, made to feel the way a picture with real
+-- highlights does: black is black, most of the picture sits well below white, and only light
+-- itself reaches it. To the eye:
 --
--- * Colors lose more than a third of their saturation.
--- * The picture is a little darker, and everything above six tenths of white rolls off toward a
---   white that stays below the top, so that the sky and sunlit walls keep their gradation; the
---   shadows, hard already on such maps, are not darkened further.
--- * The shadows turn cool, the warmth leaves the sunlight and a faint blue lies over the whole
---   picture.
--- * Only light at white itself glows, and faintly: the sun, a muzzle flash, the brightest core of
---   a lamp; a sunlit wall never does.
--- * A light sensor grain, strongest in the shadows, slight sharpening of fine detail, color
---   fringes that grow toward the corners and none in the middle, and softly darker corners.
+-- * The picture follows the light, on a map with HDR lighting by the exposure of the engine. A
+--   view full of sunlit ground, walls or sky is taken down until it sits in the middle of the
+--   range, up to a stop and a half, so that the sky keeps its blue and its clouds and a wall in
+--   the sun its surface, and the shade next to them is deep. A really dark place, a cave or a
+--   sewer, brightens by up to two and a half stops over several seconds, enough to read it, and
+--   the daylight that falls into it is blinding, far brighter than a fire or a lamp next to it.
+--   Coming out of the sun, such a place is black at first. Under a roof with the sunny street
+--   still in view nothing changes.
+-- * Colors lose a third of their saturation, and the shadows turn slightly cool.
+-- * The tones are spread a little from the middle and only the top fifth rolls off: white stays
+--   white.
+-- * Light close to white glows widely: the sky near the sun, a white wall in direct sun, the
+--   cores of lamps and flames and, from a dark place, every doorway and patch of sun.
+-- * A faint sensor grain, slight sharpening of fine detail, color fringes that grow toward the
+--   corners and none in the middle, and slightly darker corners.
 --
--- Parameters the look does not name stay neutral. On a dark overcast map the same values make
--- the picture a little darker, and its lamps glow no more than here, at their brightest cores
--- alone and too faintly to read as light; `sh_hl2rp_overcast.lua` is the look for those.
+-- Parameters the look does not name stay neutral. On a dark overcast map the adaptation takes
+-- the whole map for a dark place and brightens it; `sh_hl2rp_overcast.lua` is the look for
+-- those, and follows the light far less.
 
-LOOK.saturation = 0.62
-LOOK.exposure = -0.15
-LOOK.shoulder = 1
-LOOK.shoulder_start = 0.6
-LOOK.shadow_tint = Color(220, 235, 255)
-LOOK.highlight_tint = Color(245, 250, 255)
-LOOK.add_color = Color(0, 1, 3)
-LOOK.sharpen = 0.3
-LOOK.grain = 0.2
-LOOK.chromatic_aberration = 2
-LOOK.bloom = 0.35
-LOOK.bloom_threshold = 0.92
-LOOK.bloom_knee = 0.05
-LOOK.bloom_radius = 16
-LOOK.vignette = 0.2
+LOOK.saturation = 0.68
+LOOK.contrast = 1.1
+LOOK.midtones = -0.03
+LOOK.shoulder = 0.3
+LOOK.shoulder_start = 0.8
+LOOK.shadow_tint = Color(225, 238, 255)
+LOOK.add_color = Color(0, 0, 1)
+LOOK.sharpen = 0.35
+LOOK.grain = 0.15
+LOOK.chromatic_aberration = 1.5
+LOOK.bloom = 0.6
+LOOK.bloom_threshold = 0.85
+LOOK.bloom_knee = 0.1
+LOOK.bloom_radius = 24
+LOOK.adaptation = 1
+LOOK.adaptation_dark = 0.2
+LOOK.adaptation_bright = 0.5
+LOOK.adaptation_brighten = 2.5
+LOOK.adaptation_darken = 1.5
+LOOK.vignette = 0.15
 LOOK.vignette_radius = 0.6
