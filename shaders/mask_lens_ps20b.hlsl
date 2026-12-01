@@ -8,7 +8,8 @@
 // apart as the screen gets wider, up to an aspect ratio of 2.4, and no further, so at any aspect
 // ratio of 1:1 or wider the rim does not reach within 0.6 of the half height from the middle of
 // the screen: the picture there is the scene with the tint, the scanlines and the overlay alone.
-// The alpha of the screen copy is kept.
+// The alpha of the output is that of the screen copy, at least 1/255, so that no pixel of the screen
+// is dropped: a pass is written nowhere its output alpha is 0. The material does not write alpha.
 // s0: the screen copy ($basetexture), read through the sRGB conversion and written back through
 //     it, so the shader works on linear values
 // s1: the texture of the scanner overlay ($texture1), read as it is stored
@@ -70,5 +71,5 @@ float4 main(PS_INPUT i) : COLOR {
   rgb *= 1 - line_darkening * layers.x * step(frac(i.uv.y * lens.z + lens.w), 4 * lens.w);
   rgb = opacity > 0 ? rgb * pow(max(levels, 0.0001), 2.2) : rgb;
 
-  return float4(rgb, center.a);
+  return float4(rgb, max(center.a, 1.0 / 255));
 }
