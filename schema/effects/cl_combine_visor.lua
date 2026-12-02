@@ -6,7 +6,7 @@
 -- from the middle of the screen: in that disc the picture is the scene with the tint, the scanlines
 -- and the overlay alone. It is a pass of the schema's lens shader at order 600 (see
 -- `lib/cl_lenses.lua`), the first of Specter's orders for lenses, in front of every pass of the
--- framework and of the passes on the graded picture, and drawn only while the local player looks
+-- framework and of the passes on the recorded picture, and drawn only while the local player looks
 -- through their own eyes; at 0 it is not drawn and costs nothing. While the local player controls a
 -- scanner they look through the scanner, so the visor is not drawn and the scanner overlay of the
 -- Scanner plugin shows alone, at its full strength.

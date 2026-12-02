@@ -5,7 +5,7 @@
 -- the view gets a slight cool tint; there are no scanlines (see `scanlines`) and none of the
 -- picture of the scanner overlay. It is a pass of the schema's lens shader at order 610 (see
 -- `lib/cl_lenses.lua`), among Specter's orders for lenses, in front of every pass of the framework
--- and of the passes on the graded picture, and drawn only while the local player looks through
+-- and of the passes on the recorded picture, and drawn only while the local player looks through
 -- their own eyes; at 0 it is not drawn and costs nothing.
 --
 -- An equipped item whose definition has `specter_layer = { gas_mask = 1 }` gives its wearer the
