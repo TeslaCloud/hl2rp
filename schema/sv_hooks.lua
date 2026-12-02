@@ -109,8 +109,9 @@ function SCHEMA:PlayerUseDoor(activator, entity)
   end
 end
 
---- Makes every combine door require the CP officer card to lock and unlock it, and saves the
--- doors. Runs once per map, when the Doors plugin finds no saved doors.
+--- Makes every combine door require the CP officer card to lock and unlock it, and writes
+-- each of them. Runs once per map, when the Doors plugin has loaded the doors of a map that has
+-- none stored, and not when the data load has failed.
 function SCHEMA:InitialDoorsLoad()
   for _k, v in ents.Iterator() do
     if v:is_combine_door() then
@@ -122,8 +123,8 @@ function SCHEMA:InitialDoorsLoad()
           operator = 'equal'
         }
       } }
+
+      Doors:save_door(v)
     end
   end
-
-  Doors:save()
 end
