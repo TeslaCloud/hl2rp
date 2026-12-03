@@ -10,7 +10,7 @@ A server needs, in this order:
    `bin/linux64/lua_shared.so` of the server with https://data.nighty.cloud/gmod/lua_shared.so,
    as the readme of the `flux` package says. With the stock library the server only prints that
    Flux needs its build of `lua_shared`.
-3. This repository in `garrysmod/gamemodes/hl2rp`, and the packages of the schema, which
+3. This repository in `garrysmod/gamemodes/hl2rp`, and the packages of the project, which
    [fpkg](https://github.com/TeslaCloud/fpkg) installs from inside that folder:
 
    ```sh
@@ -23,7 +23,7 @@ A server needs, in this order:
    This puts Flux and the other packages into `packages/`, their content into `content/` and the
    `file` binary module into `garrysmod/lua/bin`. Until it has run, the server only prints that
    Flux is not installed.
-4. The content of the schema mounted on the server. Its models and materials are in the Workshop
+4. The content of the project mounted on the server. Its models and materials are in the Workshop
    items 1657745375, 1867886909 and 1867887605. `gamemode/init.lua` makes clients download them,
    but the server has to mount them itself: put them into a Workshop collection and start the
    server with `+host_workshop_collection <id of the collection>`.
@@ -37,7 +37,7 @@ Then start the server with `+gamemode hl2rp`, for example
 `./srcds_run_x64 +gamemode hl2rp +map gm_construct +host_workshop_collection <id of the collection>`.
 
 For development, run `fpkg link ../flux-ce` in this checkout to use a checkout of Flux instead of
-the published package, then `fpkg install` for the rest of the packages. To run the schema in a
+the published package, then `fpkg install` for the rest of the packages. To run the project in a
 container, see the "Docker (development)" section of the Flux readme.
 
 Binary modules: `gmsv_file` is installed as a dependency of `flux`. A PostgreSQL server

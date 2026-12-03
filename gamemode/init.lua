@@ -10,19 +10,19 @@ resource.AddWorkshop('1867887605')
 
 AddCSLuaFile 'cl_init.lua'
 
-local schema = engine.ActiveGamemode()
-local boot_file = schema..'/packages/flux/boot.lua'
+local project = engine.ActiveGamemode()
+local boot_file = project..'/packages/flux/boot.lua'
 
 if !file.Exists(boot_file, 'LUA') then
   ErrorNoHalt('Flux is not installed: gamemodes/'..boot_file..' is missing. Run `fpkg install` in '..
-    'garrysmod/gamemodes/'..schema..' to install it.\n')
+    'garrysmod/gamemodes/'..project..' to install it.\n')
 
   return
 end
 
 if !isfunction(CompileString('local a = 0 a += 1', 'flux_vm_check', false)) then
   ErrorNoHalt('This server runs the stock lua_shared library, and Flux needs its own build of it. The readme '..
-    'of the flux package, gamemodes/'..schema..'/packages/flux/readme.md, says where to get it.\n')
+    'of the flux package, gamemodes/'..project..'/packages/flux/readme.md, says where to get it.\n')
 
   return
 end

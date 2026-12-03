@@ -1,0 +1,232 @@
+es:
+  currency:
+    tokens: Fichas
+  faction:
+    admin:
+      title: Administrador de la Ciudad
+      desc: La persona que controla la ciudad.
+    citizen:
+      title: Ciudadano
+      desc: Un ciudadano corriente que vive bajo la autoridad del Combine.
+    vortigaunt:
+      title: Vortigaunt
+      description: Un alienígena de Xen, perseguido y esclavizado por el Combine.
+    combine:
+      overwatch:
+        title: Overwatch del Combine
+        desc: Soldados militares del Combine.
+        ooc_name: Soldado de Overwatch
+      cca:
+        title: Protección Civil
+        desc: Fuerzas policiales del Combine.
+  item:
+    action:
+      eat: Comer
+      drink: Beber
+    category:
+      cards: Tarjetas de acceso
+    card_cp:
+      print_name: Tarjeta de acceso de Protección Civil
+      unit_number: "Registrada a nombre de la unidad {value}."
+      description: Una tarjeta de acceso Combine de alta tecnología que usan las unidades corrientes de Protección Civil. Funciona con el propio campo eléctrico del cuerpo. Transmite datos usando la sal del cuerpo como medio de transmisión.
+    card_cp_officer:
+      print_name: Tarjeta de acceso de oficial de Protección Civil
+      description: Una tarjeta de acceso Combine de alta tecnología que usan los oficiales de Protección Civil. Funciona con el propio campo eléctrico del cuerpo. Transmite datos usando la sal del cuerpo como medio de transmisión.
+    cca_uniform:
+      print_name: Uniforme de Protección Civil
+      description: Uniforme de unidad de Protección Civil con un par de botas negras y una máscara de gas.
+    admin_suit:
+      print_name: Traje del Administrador de la Ciudad
+      description: Un traje elegante y sobrio que viste el Administrador de la Ciudad.
+    gas_mask:
+      print_name: Máscara de gas
+      description: Una máscara de gas de goma con dos oculares redondos de cristal y un filtro de rosca.
+    breens_water:
+      print_name: Agua de Breen
+      description: Una lata de color azul llena de agua. Lleva impreso 'Reserva privada de Breen'.
+    breens_water_gas:
+      print_name: Agua de Breen con gas
+      description: "Una lata de color rojo llena de agua con gas. 'Un sabor diferente.' - Breen"
+    breens_water_limited:
+      print_name: Agua de Breen con sabor
+      description: "Una lata de color amarillo llena de una clase de agua limitada. 'Solo para leales.' - Breen"
+    food_waterbottle:
+      print_name: Botella de agua
+      description: Una botella de plástico con agua. Refrescante.
+    food_whiskey:
+      print_name: Botella de whisky
+      description: Una botella de cristal de 375 ml con un licor fuerte. Huele a trigo fermentado.
+    food_vodka:
+      print_name: Botella de vodka
+      description: Una botella de cristal de 375 ml con un licor fuerte. Huele a etanol.
+    food_rum:
+      print_name: Una botella de ron
+      description: Una botella de cristal de 375 ml con un licor fuerte. Huele a azúcar fermentado.
+    food_gin:
+      print_name: Una botella de ginebra
+      description: Una botella de cristal de 375 ml con un licor fuerte. Huele a bayas fermentadas.
+    food_headcrab:
+      print_name: Carne de headcrab
+      description: Un trozo de headcrab cocinado. Sabe a pollo, pero más soso y duro.
+    food_pheadcrab:
+      print_name: Carne de headcrab venenoso tratada
+      description: Un trozo de headcrab venenoso cocinado y tratado. Se te duermen un poco los labios al comerlo...
+    food_melon:
+      print_name: Melón
+      description: Una esfera verde y deformada. Por dentro es rosada.
+    food_milk:
+      print_name: Botella de leche
+      description: Un galón de leche en un envase de plástico.
+    canned_food:
+      print_name: Comida enlatada marca Combine
+      description: Envase de plástico repleto de, huh... comida sintética.
+    flashlight:
+      print_name: Linterna
+      description: Te permite iluminar las zonas oscuras del mapa.
+    medical_bandage:
+      print_name: Venda esterilizada
+      description: Un rollo fino de vendas estériles.
+    medical_fak:
+      print_name: Botiquín de primeros auxilios
+      description: Un equipo profesional de primeros auxilios.
+    pistol:
+      print_name: Pistola de 9 mm
+      description: Un arma compacta que dispara balas de 9x19 mm.
+      ammo:
+        print_name: Munición de 9 mm
+        description: Un contenedor metálico lleno de balas de 9x19 mm.
+    smg:
+      print_name: Subfusil
+      description: Un arma de defensa personal compacta que dispara balas de 4,6x30 mm.
+      ammo:
+        print_name: Munición de 4,6x30 mm
+        description: Un contenedor metálico lleno de balas de 4,6x30 mm.
+        grenade:
+          print_name: Granada de subfusil
+          description: Un explosivo que puede usarse como munición del lanzagranadas del subfusil.
+    shotgun:
+      print_name: SPAS-12
+      description: Una escopeta usada sobre todo por los equipos de guardias de prisión de Overwatch. Dispara cartuchos del calibre 12.
+      ammo:
+        print_name: Calibre 12
+        description: Una caja de cartón llena de munición del calibre 12.
+    revolver:
+      print_name: "Magnum .357"
+      description: Un revólver reluciente de antes de la guerra que dispara balas .357 Magnum.
+      ammo:
+        print_name: "Balas .357 Magnum"
+        description: Una caja de cartón llena de balas .357 Magnum.
+    ar2:
+      print_name: Rifle de pulso (AR2)
+      description: Rifle de Pulso Edición Estándar Overwatch. Dispara energía oscura concentrada así como orbes.
+      ammo:
+        print_name: Energía de rifle de pulso
+        description: Un pequeño cargador de metal que contiene cargas de energía oscura.
+      core:
+        print_name: Núcleo de energía de rifle de pulso
+        description: Energía oscura concentrada en el interior de una esfera de metal.
+    crossbow:
+      print_name: Ballesta
+      description: Un arma de fabricación tosca que dispara virotes al rojo vivo.
+      ammo:
+        print_name: Virotes de ballesta
+        description: Pequeñas piezas de metal que pueden usarse como munición de ballesta.
+    crowbar:
+      print_name: Palanca
+      description: Palanca de color rojo. Qué más puedo decir sobre ella.
+    rpg:
+      print_name: RPG
+      description: Un arma de grado militar. Ten cuidado, puede no disparar por el lado deseado.
+      ammo:
+        print_name: Misil de RPG
+        description: Un misil naranja, usado normalmente con un RPG.
+    stunstick:
+      print_name: Porra eléctrica
+      description: Porra reglamentaria de la CPC con una funcionalidad especial para neutralizar enemigos.
+    grenade:
+      print_name: Granada
+      description: Un pequeño tubo redondo lleno de sustancias explosivas.
+  species:
+    synth:
+      name: Sintético
+      description: Un soldado transhumano del Combine, hecho a partir de un cuerpo humano.
+    vortigaunt:
+      name: Vortigaunt
+      description: Un alienígena de Xen, perseguido y esclavizado por el Combine.
+  npc:
+    hl2:
+      crow: Cuervo
+      monk: Padre Grigori
+      pigeon: Paloma
+      seagull: Gaviota
+      combine_camera: Cámara Combine
+      turret_ceiling: Torreta de techo
+      cscanner: Escáner de la ciudad
+      combine_dropship: Nave de transporte Combine
+      combine_gunship: Cañonera Combine
+      combine_soldier: Soldado Combine
+      hunter: Cazador
+      helicopter: Helicóptero cazador
+      manhack: Manhack
+      metropolice: Policía metropolitana
+      rollermine: Rodamina
+      clawscanner: Escáner de escudo
+      stalker: Stalker
+      strider: Strider
+      turret_floor: Torreta
+      alyx: Alyx Vance
+      barney: Barney Calhoun
+      citizen: Ciudadano
+      dog: Dog
+      magnusson: Dr. Arne Magnusson
+      kleiner: Dr. Isaac Kleiner
+      mossman: Dra. Judith Mossman
+      eli: Eli Vance
+      gman: G-Man
+      odessa: Odessa Cubbage
+      vortigaunt: Vortigaunt
+      breen: Wallace Breen
+      antlion: Hormiga león
+      antlion_grub: Larva de hormiga león
+      antlionguard: Guardián hormiga león
+      antlion_worker: Obrera hormiga león
+      barnacle: Barnacle
+      headcrab_fast: Headcrab rápido
+      fastzombie: Zombi rápido
+      fastzombie_torso: Torso de zombi rápido
+      headcrab: Headcrab
+      headcrab_black: Headcrab venenoso
+      poisonzombie: Zombi venenoso
+      zombie: Zombi
+      zombie_torso: Torso de zombi
+      zombine: Zombine
+  ui:
+    hud:
+      alpha:
+        flux_alpha: FLUX ALFA
+        subtext: ¡Todo está sujeto a cambios!
+    voice_lines:
+      category:
+        citizens: Ciudadanos
+        civil_protection: Protección Civil
+        vortigaunt: Vortigaunts
+        overwatch_radio: Radio de Overwatch
+        dispatch: Despacho
+  config:
+    hl2rp:
+      title: HL2 RP
+      desc: Ajustes del proyecto de rol de Half-Life 2
+      combine_visor:
+        name: Permitir el visor Combine
+        desc: Permite que los jugadores cuyo rostro está tras una máscara Combine vean a través de su visor, con un ligero tinte, tenues líneas de barrido, una tenue superposición de escáner y un borde más oscuro. Cada jugador puede desactivarlo o cambiar su intensidad en sus ajustes.
+      gas_mask:
+        name: Permitir la lente de la máscara de gas
+        desc: Permite que los jugadores que llevan una máscara de gas vean a través de sus oculares, con un marco oscuro alrededor de los oculares y un borde más oscuro. Los jugadores no pueden desactivarla.
+  settings:
+    specter:
+      combine_visor:
+        name: Visor Combine
+        desc: Muestra el mundo a través del visor de tu máscara Combine.
+        strength:
+          name: Intensidad del visor Combine
+          desc: Lo intensos que son el tinte, las líneas de barrido, la superposición de escáner y el borde del visor Combine, en porcentaje.
