@@ -1,4 +1,4 @@
---- The Datafile window of the tab menu, `fl_data_file_panel`: a centered frame with a sidebar.
+--- The Datafile window of the tab menu, `fl_datafile_panel`: a centered frame with a sidebar.
 
 const outline_options = { fill = false, border = 2 }
 
@@ -9,7 +9,7 @@ function PANEL:Init()
   local scrw, scrh = ScrW(), ScrH()
   local width, height = self:get_menu_size()
 
-  self:SetTitle(t'ui.data_file.title')
+  self:SetTitle(t'ui.datafile.title')
   self:SetSize(width, height)
   self:SetPos(scrw * 0.5 - width * 0.5, scrh * 0.5 - height * 0.5)
 
@@ -40,4 +40,4 @@ function PANEL:get_menu_size()
   return math.scale(1280), math.scale(900)
 end
 
-vgui.Register('fl_data_file_panel', PANEL, 'fl_base_panel')
+vgui.Register('fl_datafile_panel', PANEL, 'fl_base_panel')
