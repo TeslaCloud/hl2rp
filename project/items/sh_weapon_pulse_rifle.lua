@@ -1,6 +1,6 @@
 --- The pulse rifle: a primary ranged weapon item that gives the weapon_ar2 weapon when equipped,
--- fires the shots of the pulse rifle cartridge loaded into it and launches one energy core loaded
--- on its own.
+-- fires the shots of the energy cell loaded into it and launches one dark energy cell loaded on its
+-- own.
 
 ITEM:base_off 'weapon'
 ITEM.name = 'item.ar2.print_name'
@@ -8,8 +8,8 @@ ITEM.print_name = 'item.ar2.print_name'
 ITEM.description = 'item.ar2.description'
 ITEM.weight = 4.5
 ITEM.weapon_class = 'weapon_ar2'
-ITEM.magazine = 'magazine_pulse_rifle'
-ITEM.secondary_ammo = 'ammo_impulse_rifle_core'
+ITEM.magazine = { 'magazine_energy_cell' }
+ITEM.secondary_ammo = 'ammo_dark_energy_cell'
 ITEM.reload_sound = 'Weapon_AR2.Reload'
 ITEM.equip_slot = 'weapon.category.primary'
 ITEM.weapon_type = WEAPON_RANGED

@@ -91,70 +91,102 @@ fr:
       description: "Un équipement professionnel de premiers secours."
     pistol:
       print_name: "Pistolet 9 mm"
-      description: "Une arme compacte qui tire des balles de 9x19 mm."
-      magazine:
-        print_name: "Chargeur 9 mm"
-        description: "Un chargeur amovible de 18 balles de 9x19 mm pour le pistolet 9 mm."
-      ammo:
-        print_name: "Munitions 9 mm"
-        description: "Une boîte en métal remplie de balles de 9x19 mm."
+      description: "Une arme compacte qui tire des munitions de pistolet depuis des chargeurs amovibles."
     smg:
       print_name: "Pistolet-mitrailleur"
-      description: "Une arme de défense personnelle compacte qui tire des balles de 4,6x30 mm."
-      magazine:
-        print_name: "Chargeur de pistolet-mitrailleur"
-        description: "Un chargeur amovible de 45 balles de 4,6x30 mm pour le pistolet-mitrailleur."
-      ammo:
-        print_name: "Munitions 4,6x30 mm"
-        description: "Une boîte en métal remplie de balles de 4,6x30 mm."
-        grenade:
-          print_name: "Grenade de pistolet-mitrailleur"
-          description: "Un explosif qui sert de munition au lance-grenades du pistolet-mitrailleur."
+      description: "Une arme de défense personnelle compacte qui tire des munitions de pistolet depuis des chargeurs de pistolet grande capacité."
     shotgun:
       print_name: "SPAS-12"
       description: "Un fusil à pompe utilisé surtout par les équipes de gardiens de prison de l'Overwatch. Tire des cartouches de calibre 12."
-      ammo:
-        print_name: "Calibre 12"
-        description: "Une boîte en carton remplie de cartouches de calibre 12."
     revolver:
       print_name: ".357 Magnum"
-      description: "Un revolver rutilant d'avant-guerre qui tire des balles .357 Magnum."
-      ammo:
-        print_name: "Balles .357 Magnum"
-        description: "Une boîte en carton remplie de balles .357 Magnum."
+      description: "Un revolver rutilant d'avant-guerre qui tire des munitions de pistolet de gros calibre."
     ar2:
       print_name: "Fusil à impulsion (AR2)"
       description: "Fusil à impulsion réglementaire de l'Overwatch (OSIPR). Tire des rayons d'énergie."
-      magazine:
-        print_name: "Cartouche de fusil à impulsion"
-        description: "Une petite cartouche en métal de 30 tirs d'énergie pour fusil à impulsion."
-      ammo:
-        print_name: "Énergie de fusil à impulsion"
-        description: "Une boîte en métal d'énergie pour fusil à impulsion, qui remplit les cartouches du fusil à impulsion."
-      core:
-        print_name: "Noyau d'énergie de fusil à impulsion"
-        description: "Une boule d'énergie contenue dans une chambre en métal."
     crossbow:
       print_name: "Arbalète"
       description: "Une arme de fabrication grossière qui tire des carreaux chauffés au rouge."
-      ammo:
-        print_name: "Carreaux d'arbalète"
-        description: "Des petites pièces de métal qui servent de munitions d'arbalète."
     crowbar:
       print_name: "Pied-de-biche"
       description: "Une barre de métal aux extrémités recourbées, plus connue sous le nom de pied-de-biche."
     rpg:
       print_name: "RPG"
       description: "Une arme qui ressemble à un tube vert. Il peut lui arriver de tirer par le mauvais bout."
-      ammo:
-        print_name: "Missile de RPG"
-        description: "Un missile orange, le plus souvent utilisé avec un RPG."
     stunstick:
       print_name: "Matraque électrique"
       description: "Une matraque dotée d'une fonction d'électrochoc."
     grenade:
       print_name: "Grenade"
       description: "Un petit tube rond rempli de substances explosives."
+    ammo:
+      pistol:
+        print_name: "Munitions de pistolet"
+        description: "Une boîte en métal de balles de pistolet en vrac, qui remplissent les chargeurs de pistolet."
+      high_caliber_pistol:
+        print_name: "Munitions de pistolet de gros calibre"
+        description: "Une boîte en carton de balles de pistolet de gros calibre en vrac, qui chargent le revolver et remplissent les chargeurs rapides."
+      rifle:
+        print_name: "Munitions de fusil"
+        description: "Une boîte en métal de balles de fusil en vrac, qui remplissent les chargeurs de fusil."
+      high_caliber_rifle:
+        print_name: "Munitions de fusil de gros calibre"
+        description: "Une petite boîte de balles de fusil de gros calibre en vrac, qui remplissent les chargeurs de fusil de gros calibre."
+      energy:
+        print_name: "Énergie"
+        description: "Un conteneur scellé d'énergie, qui remplit les cellules d'énergie."
+      high_power_energy:
+        print_name: "Énergie haute puissance"
+        description: "Un lourd conteneur scellé d'énergie haute puissance, qui remplit les cellules d'énergie haute puissance."
+      12_gauge_shell:
+        print_name: "Cartouche de calibre 12"
+        description: "Une boîte en carton de cartouches de calibre 12, qui chargent le fusil à pompe et remplissent les cartouchières de fusil à pompe."
+      12_gauge_slug:
+        print_name: "Cartouche à balle de calibre 12"
+        description: "Une boîte en carton de cartouches à balle de calibre 12, chacune un seul projectile lourd."
+      rocket:
+        print_name: "Roquette"
+        description: "Un missile orange, le plus souvent tiré avec un RPG."
+      40mm_grenade:
+        print_name: "Grenade de 40 mm"
+        description: "Un projectile explosif pour le lance-grenades du pistolet-mitrailleur."
+      dark_energy_cell:
+        print_name: "Cellule d'énergie sombre"
+        description: "De l'énergie sombre concentrée dans une chambre en métal, lancée par le fusil à impulsion."
+      crossbow_bolt:
+        print_name: "Carreau d'arbalète"
+        description: "Des petites pièces de métal qui servent de munitions d'arbalète."
+    magazine:
+      pistol:
+        print_name: "Chargeur de pistolet"
+        description: "Un chargeur amovible de 10 balles de munitions de pistolet pour le pistolet 9 mm."
+      double_stack_pistol:
+        print_name: "Chargeur de pistolet à double rangée"
+        description: "Un chargeur amovible à double rangée de 18 balles de munitions de pistolet pour le pistolet 9 mm."
+      high_capacity_pistol:
+        print_name: "Chargeur de pistolet grande capacité"
+        description: "Un long chargeur amovible de 30 balles de munitions de pistolet pour le pistolet-mitrailleur."
+      rifle:
+        print_name: "Chargeur de fusil"
+        description: "Un chargeur amovible de 20 balles de munitions de fusil."
+      high_capacity_rifle:
+        print_name: "Chargeur de fusil grande capacité"
+        description: "Un chargeur amovible de 30 balles de munitions de fusil."
+      high_caliber_rifle:
+        print_name: "Chargeur de fusil de gros calibre"
+        description: "Un chargeur amovible de 5 balles de munitions de fusil de gros calibre."
+      energy_cell:
+        print_name: "Cellule d'énergie"
+        description: "Une petite cellule en métal de 30 tirs d'énergie pour le fusil à impulsion."
+      high_power_energy_cell:
+        print_name: "Cellule d'énergie haute puissance"
+        description: "Une cellule en métal renforcée de 6 tirs d'énergie haute puissance."
+    shotgun_loop:
+      print_name: "Cartouchière de fusil à pompe"
+      description: "Une bande de passants qui contient 12 cartouches de calibre 12. Tant que vous la portez, la touche de rechargement s'en sert pour charger le fusil à pompe."
+    speed_loader:
+      print_name: "Chargeur rapide"
+      description: "Un anneau qui contient 6 balles de munitions de pistolet de gros calibre et charge le revolver en un seul geste. Tant qu'il est épinglé à la barre d'accès rapide, la touche de rechargement s'en sert pour charger le revolver."
   species:
     synth:
       name: "Synthétique"

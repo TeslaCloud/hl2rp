@@ -1,11 +1,10 @@
---- The 9mm magazine: a detachable magazine of 18 rounds for the 9mm pistol, filled from boxes of
--- 9mm ammo.
+--- The pistol magazine: a detachable magazine of 10 rounds of pistol ammo for the 9mm pistol.
 
 ITEM:base_off 'magazine'
-ITEM.name = 'item.pistol.magazine.print_name'
-ITEM.print_name = 'item.pistol.magazine.print_name'
-ITEM.description = 'item.pistol.magazine.description'
-ITEM.model = 'models/items/boxsrounds.mdl'
+ITEM.name = 'item.magazine.pistol.print_name'
+ITEM.print_name = 'item.magazine.pistol.print_name'
+ITEM.description = 'item.magazine.pistol.description'
+ITEM.ammo = 'ammo_pistol'
 ITEM.weight = 0.2
-ITEM.ammo_class = 'Pistol'
-ITEM.capacity = 18
+ITEM.capacity = 10
+ITEM.model = 'models/items/boxsrounds.mdl'

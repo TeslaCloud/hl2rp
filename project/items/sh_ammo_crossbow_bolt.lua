@@ -1,11 +1,10 @@
 --- Crossbow bolts: a bundle of six bolts, which load the crossbow one at a time.
 
 ITEM:base_off 'ammo'
-ITEM.name = 'item.crossbow.ammo.print_name'
-ITEM.print_name = 'item.crossbow.ammo.print_name'
-ITEM.description = 'item.crossbow.ammo.description'
+ITEM.name = 'item.ammo.crossbow_bolt.print_name'
+ITEM.print_name = 'item.ammo.crossbow_bolt.print_name'
+ITEM.description = 'item.ammo.crossbow_bolt.description'
 ITEM.weight = 2
-ITEM.ammo_class = 'XBowBolt'
 ITEM.capacity = 6
 ITEM.model = 'models/items/crossbowrounds.mdl'
 ITEM.width = 3

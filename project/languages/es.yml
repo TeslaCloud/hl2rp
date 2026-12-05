@@ -91,70 +91,102 @@ es:
       description: Un equipo profesional de primeros auxilios.
     pistol:
       print_name: Pistola de 9 mm
-      description: Un arma compacta que dispara balas de 9x19 mm.
-      magazine:
-        print_name: Cargador de 9 mm
-        description: Un cargador extraíble con capacidad para 18 balas de 9x19 mm para la pistola de 9 mm.
-      ammo:
-        print_name: Munición de 9 mm
-        description: Un contenedor metálico lleno de balas de 9x19 mm.
+      description: Un arma compacta que dispara munición de pistola desde cargadores extraíbles.
     smg:
       print_name: Subfusil
-      description: Un arma de defensa personal compacta que dispara balas de 4,6x30 mm.
-      magazine:
-        print_name: Cargador de subfusil
-        description: Un cargador extraíble con capacidad para 45 balas de 4,6x30 mm para el subfusil.
-      ammo:
-        print_name: Munición de 4,6x30 mm
-        description: Un contenedor metálico lleno de balas de 4,6x30 mm.
-        grenade:
-          print_name: Granada de subfusil
-          description: Un explosivo que puede usarse como munición del lanzagranadas del subfusil.
+      description: Un arma de defensa personal compacta que dispara munición de pistola desde cargadores de pistola de alta capacidad.
     shotgun:
       print_name: SPAS-12
       description: Una escopeta usada sobre todo por los equipos de guardias de prisión de Overwatch. Dispara cartuchos del calibre 12.
-      ammo:
-        print_name: Calibre 12
-        description: Una caja de cartón llena de munición del calibre 12.
     revolver:
       print_name: "Magnum .357"
-      description: Un revólver reluciente de antes de la guerra que dispara balas .357 Magnum.
-      ammo:
-        print_name: "Balas .357 Magnum"
-        description: Una caja de cartón llena de balas .357 Magnum.
+      description: Un revólver reluciente de antes de la guerra que dispara munición de pistola de alto calibre.
     ar2:
       print_name: Rifle de pulso (AR2)
       description: Rifle de Pulso Edición Estándar Overwatch. Dispara energía oscura concentrada así como orbes.
-      magazine:
-        print_name: Cartucho de rifle de pulso
-        description: Un pequeño cartucho de metal con capacidad para 30 disparos de energía de rifle de pulso.
-      ammo:
-        print_name: Energía de rifle de pulso
-        description: Una caja de metal con energía de rifle de pulso para llenar los cartuchos del rifle de pulso.
-      core:
-        print_name: Núcleo de energía de rifle de pulso
-        description: Energía oscura concentrada en el interior de una esfera de metal.
     crossbow:
       print_name: Ballesta
       description: Un arma de fabricación tosca que dispara virotes al rojo vivo.
-      ammo:
-        print_name: Virotes de ballesta
-        description: Pequeñas piezas de metal que pueden usarse como munición de ballesta.
     crowbar:
       print_name: Palanca
       description: Palanca de color rojo. Qué más puedo decir sobre ella.
     rpg:
       print_name: RPG
       description: Un arma de grado militar. Ten cuidado, puede no disparar por el lado deseado.
-      ammo:
-        print_name: Misil de RPG
-        description: Un misil naranja, usado normalmente con un RPG.
     stunstick:
       print_name: Porra eléctrica
       description: Porra reglamentaria de la CPC con una funcionalidad especial para neutralizar enemigos.
     grenade:
       print_name: Granada
       description: Un pequeño tubo redondo lleno de sustancias explosivas.
+    ammo:
+      pistol:
+        print_name: Munición de pistola
+        description: Una caja metálica de balas de pistola sueltas para llenar cargadores de pistola.
+      high_caliber_pistol:
+        print_name: Munición de pistola de alto calibre
+        description: Una caja de cartón de balas de pistola de alto calibre sueltas que cargan el revólver y llenan cargadores rápidos.
+      rifle:
+        print_name: Munición de fusil
+        description: Una caja metálica de balas de fusil sueltas para llenar cargadores de fusil.
+      high_caliber_rifle:
+        print_name: Munición de fusil de alto calibre
+        description: Una caja pequeña de balas de fusil de alto calibre sueltas para llenar cargadores de fusil de alto calibre.
+      energy:
+        print_name: Energía
+        description: Un contenedor sellado de energía para llenar celdas de energía.
+      high_power_energy:
+        print_name: Energía de alta potencia
+        description: Un contenedor sellado y pesado de energía de alta potencia para llenar celdas de energía de alta potencia.
+      12_gauge_shell:
+        print_name: Cartucho del calibre 12
+        description: Una caja de cartón de cartuchos del calibre 12 que cargan la escopeta y llenan portacartuchos de escopeta.
+      12_gauge_slug:
+        print_name: Bala sólida del calibre 12
+        description: Una caja de cartón de balas sólidas del calibre 12, cada una un único proyectil pesado.
+      rocket:
+        print_name: Cohete
+        description: Un misil naranja, disparado normalmente con un RPG.
+      40mm_grenade:
+        print_name: Granada de 40 mm
+        description: Un proyectil explosivo para el lanzagranadas del subfusil.
+      dark_energy_cell:
+        print_name: Celda de energía oscura
+        description: Energía oscura concentrada en el interior de una cámara de metal, lanzada por el rifle de pulso.
+      crossbow_bolt:
+        print_name: Virote de ballesta
+        description: Pequeñas piezas de metal que pueden usarse como munición de ballesta.
+    magazine:
+      pistol:
+        print_name: Cargador de pistola
+        description: Un cargador extraíble con capacidad para 10 balas de munición de pistola para la pistola de 9 mm.
+      double_stack_pistol:
+        print_name: Cargador de pistola de doble columna
+        description: Un cargador extraíble de doble columna con capacidad para 18 balas de munición de pistola para la pistola de 9 mm.
+      high_capacity_pistol:
+        print_name: Cargador de pistola de alta capacidad
+        description: Un cargador extraíble largo con capacidad para 30 balas de munición de pistola para el subfusil.
+      rifle:
+        print_name: Cargador de fusil
+        description: Un cargador extraíble con capacidad para 20 balas de munición de fusil.
+      high_capacity_rifle:
+        print_name: Cargador de fusil de alta capacidad
+        description: Un cargador extraíble con capacidad para 30 balas de munición de fusil.
+      high_caliber_rifle:
+        print_name: Cargador de fusil de alto calibre
+        description: Un cargador extraíble con capacidad para 5 balas de munición de fusil de alto calibre.
+      energy_cell:
+        print_name: Celda de energía
+        description: Una pequeña celda de metal con capacidad para 30 disparos de energía para el rifle de pulso.
+      high_power_energy_cell:
+        print_name: Celda de energía de alta potencia
+        description: Una celda de metal reforzada con capacidad para 6 disparos de energía de alta potencia.
+    shotgun_loop:
+      print_name: Portacartuchos de escopeta
+      description: Una banda de presillas con capacidad para 12 cartuchos del calibre 12. Mientras lo llevas, la tecla de recarga carga la escopeta desde él.
+    speed_loader:
+      print_name: Cargador rápido
+      description: Un anillo con capacidad para 6 balas de munición de pistola de alto calibre que carga el revólver de un solo movimiento. Mientras está fijado en la barra rápida, la tecla de recarga carga el revólver desde él.
   species:
     synth:
       name: Sintético

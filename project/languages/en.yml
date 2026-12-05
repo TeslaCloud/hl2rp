@@ -99,57 +99,24 @@ en:
       description: A professional set of first-aid equipment.
     pistol:
       print_name: 9mm Pistol
-      description: A compact weapon that fires 9x19mm bullets.
-      magazine:
-        print_name: 9mm Magazine
-        description: A detachable magazine that holds 18 rounds of 9x19mm for the 9mm pistol.
-      ammo:
-        print_name: 9mm Ammo
-        description: A metal container filled with 9x19mm bullets.
+      description: A compact weapon that fires pistol ammo from detachable magazines.
     smg:
       print_name: SMG
-      description: A compact PDW that fires 4.6x30mm bullets.
-      magazine:
-        print_name: SMG Magazine
-        description: A detachable magazine that holds 45 rounds of 4.6x30mm for the SMG.
-      ammo:
-        print_name: 4.6x30mm Ammo
-        description: A metal container filled with 4.6x30mm bullets.
-        grenade:
-          print_name: SMG Grenade
-          description: An explosive that can be used as SMG grenade launcher ammo.
+      description: A compact PDW that fires pistol ammo from high capacity pistol magazines.
     shotgun:
       print_name: SPAS-12
       description:
         A shotgun most commonly used by overwatch prison guard teams, fires
         12 Gauge ammo.
-      ammo:
-        print_name: 12 Gauge
-        description: A cardboard box filled with 12 Gauge ammunition.
     revolver:
       print_name: '.357 Magnum'
-      description: A shiny pre-war revolver that fires .357 Magnum bullets.
-      ammo:
-        print_name: '.357 Magnum Bullets'
-        description: A cardboard box filled with .357 Magnum bullets.
+      description: A shiny pre-war revolver that fires high caliber pistol ammo.
     ar2:
       print_name: Pulse Rifle (AR2)
       description: Overwatch Standard Issue Pulse Rifle (OSIPR). Fires energy beams.
-      magazine:
-        print_name: Pulse Rifle Cartridge
-        description: A small metal cartridge that holds 30 shots of pulse rifle energy.
-      ammo:
-        print_name: Pulse Rifle Energy
-        description: A metal box of pulse rifle energy that fills pulse rifle cartridges.
-      core:
-        print_name: Pulse-Rifle Energy Core
-        description: An energy pellet contained within a metal chamber.
     crossbow:
       print_name: Crossbow
       description: Crudely constructed weapon that fires red-hot bolts.
-      ammo:
-        print_name: Crossbow Bolts
-        description: Small pieces of metal that can be used as crossbow ammo.
     crowbar:
       print_name: Crowbar
       description: A piece of metal with bent edges, most commonly known as the crowbar.
@@ -158,15 +125,80 @@ en:
       description:
         A weapon that looks like a green tube. Might occasionally fire
         from the wrong end.
-      ammo:
-        print_name: RPG Missile
-        description: An orange missile, most commonly used with an RPG.
     stunstick:
       print_name: Stun Baton
       description: A stun baton with electric shock function.
     grenade:
       print_name: Grenade
       description: A small round tube filled with explosive substances.
+    ammo:
+      pistol:
+        print_name: Pistol Ammo
+        description: A metal box of loose pistol rounds that fill pistol magazines.
+      high_caliber_pistol:
+        print_name: High Caliber Pistol Ammo
+        description: A cardboard box of loose high caliber pistol rounds that load the revolver and fill speed loaders.
+      rifle:
+        print_name: Rifle Ammo
+        description: A metal box of loose rifle rounds that fill rifle magazines.
+      high_caliber_rifle:
+        print_name: High Caliber Rifle Ammo
+        description: A small box of loose high caliber rifle rounds that fill high caliber rifle magazines.
+      energy:
+        print_name: Energy
+        description: A sealed container of energy that fills energy cells.
+      high_power_energy:
+        print_name: High Power Energy
+        description: A heavy sealed container of high power energy that fills high power energy cells.
+      12_gauge_shell:
+        print_name: "12 Gauge Shell"
+        description: A cardboard box of 12 gauge shells that load the shotgun and fill shotgun loops.
+      12_gauge_slug:
+        print_name: "12 Gauge Slug"
+        description: A cardboard box of 12 gauge slugs, each a single heavy projectile.
+      rocket:
+        print_name: Rocket
+        description: An orange missile, most commonly fired from an RPG.
+      40mm_grenade:
+        print_name: "40mm Grenade"
+        description: An explosive round for the grenade launcher of the SMG.
+      dark_energy_cell:
+        print_name: Dark Energy Cell
+        description: Concentrated dark energy within a metal chamber, launched by the pulse rifle.
+      crossbow_bolt:
+        print_name: Crossbow Bolt
+        description: Small pieces of metal that can be used as crossbow ammo.
+    magazine:
+      pistol:
+        print_name: Pistol Magazine
+        description: A detachable magazine that holds 10 rounds of pistol ammo for the 9mm pistol.
+      double_stack_pistol:
+        print_name: Double Stack Pistol Magazine
+        description: A detachable double stack magazine that holds 18 rounds of pistol ammo for the 9mm pistol.
+      high_capacity_pistol:
+        print_name: High Capacity Pistol Magazine
+        description: A long detachable magazine that holds 30 rounds of pistol ammo for the SMG.
+      rifle:
+        print_name: Rifle Magazine
+        description: A detachable magazine that holds 20 rounds of rifle ammo.
+      high_capacity_rifle:
+        print_name: High Capacity Rifle Magazine
+        description: A detachable magazine that holds 30 rounds of rifle ammo.
+      high_caliber_rifle:
+        print_name: High Caliber Rifle Magazine
+        description: A detachable magazine that holds 5 rounds of high caliber rifle ammo.
+      energy_cell:
+        print_name: Energy Cell
+        description: A small metal cell that holds 30 shots of energy for the pulse rifle.
+      high_power_energy_cell:
+        print_name: High Power Energy Cell
+        description: A reinforced metal cell that holds 6 shots of high power energy.
+    shotgun_loop:
+      print_name: Shotgun Loop
+      description: A band of loops that holds 12 shells of 12 gauge. While you carry it, the reload key loads the shotgun from it.
+    speed_loader:
+      print_name: Speed Loader
+      description: A ring that holds 6 rounds of high caliber pistol ammo and loads the revolver in one movement. While it is pinned to the hotbar, the reload key loads the revolver from it.
   species:
     synth:
       name: Synth

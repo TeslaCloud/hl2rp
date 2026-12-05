@@ -1,11 +1,10 @@
---- The RPG missile: a single missile, which loads the rocket launcher.
+--- The rocket: a single missile, which loads the rocket launcher.
 
 ITEM:base_off 'ammo'
-ITEM.name = 'item.rpg.ammo.print_name'
-ITEM.print_name = 'item.rpg.ammo.print_name'
-ITEM.description = 'item.rpg.ammo.description'
+ITEM.name = 'item.ammo.rocket.print_name'
+ITEM.print_name = 'item.ammo.rocket.print_name'
+ITEM.description = 'item.ammo.rocket.description'
 ITEM.weight = 3
-ITEM.ammo_class = 'RPG_Round'
 ITEM.capacity = 1
 ITEM.model = 'models/weapons/w_missile_closed.mdl'
 ITEM.width = 3
