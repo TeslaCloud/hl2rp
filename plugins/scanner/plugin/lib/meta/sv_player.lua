@@ -5,10 +5,8 @@ local player_meta = FindMetaTable('Player')
 
 --- Puts the player in control of a scanner, viewing through it while it follows a marker the player steers.
 -- The aim of the scanner starts level, in the direction the scanner faces. The player's
--- weapons are stored with their clips and stripped until they exit the scanner; the reserve
--- ammo stays on the player. A weapon that a weapon item gives is loaded from its item once it
--- is given back (see `ItemWeapon`), and the hooks of the plugin keep the stored weapons in
--- line with the weapon items the player equips and unequips meanwhile.
+-- weapons are stowed for the 'scanner' reason (see `Player:stow_weapons`) until they exit the
+-- scanner: stored with their clips and stripped, the reserve ammo staying on the player.
 -- @param entity [NPC scanner to control]
 function player_meta:control_scanner(entity)
   if self:controls_scanner() then
@@ -31,9 +29,8 @@ function player_meta:control_scanner(entity)
   entity:SetKeyValue('ShouldInspect', 'false')
 
   self.scanner = entity
-  self.weapons = self:get_weapons_list(true)
   self:SetViewEntity(entity)
-  self:StripWeapons()
+  self:stow_weapons('scanner')
 
   Cable.send(self, 'fl_scanner_update', entity)
 
@@ -51,9 +48,10 @@ function player_meta:control_scanner(entity)
   end)
 end
 
---- Releases the player's scanner, turns its spotlight off and restores the player's view and
--- the weapons that were stored when they took control, if any are still stored, with their
--- clips and without any reserve ammo.
+--- Releases the player's scanner, turns its spotlight off, restores the player's view and lets
+-- go of the weapons stowed when they took control (see `Player:give_back_weapons`), which the
+-- player gets back with their clips and without any reserve ammo unless they have been
+-- forgotten or another reason still holds them.
 function player_meta:exit_scanner()
   local scanner = self.scanner
 
@@ -68,11 +66,8 @@ function player_meta:exit_scanner()
     scanner.flashlight = false
   end
 
-  if self.weapons then
-    self:give_weapons(self.weapons, true)
-  end
+  self:give_back_weapons('scanner')
 
-  self.weapons = nil
   self.scanner = nil
   self:SetViewEntity(self)
 

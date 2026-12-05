@@ -1,6 +1,5 @@
 --- Server-side hooks of the Scanner plugin: taking control of a spawned scanner, leaving it on
--- death, disconnect or when the character is dropped, keeping the weapons stored while
--- piloting in line with the weapon items, its controls, and steering it.
+-- death, disconnect or when the character is dropped, its controls, and steering it.
 
 --- Puts the player in control of a scanner they spawn.
 -- @param actor [Player player that spawned the NPC]
@@ -11,14 +10,14 @@ function Scanner:PlayerSpawnedNPC(actor, entity)
   end
 end
 
---- Takes a player who dies while piloting a scanner out of it. The weapons stored when they
--- took control are dropped, since they respawn with their loadout.
+--- Takes a player who dies while piloting a scanner out of it. The weapons stowed when they
+-- took control are forgotten, since they respawn with their loadout.
 -- @param victim [Player player that died]
 -- @param _inflictor [Entity]
 -- @param _attacker [Entity]
 function Scanner:PlayerDeath(victim, _inflictor, _attacker)
   if victim:controls_scanner() then
-    victim.weapons = nil
+    victim:give_back_weapons('scanner', true)
     victim:exit_scanner()
   end
 end
@@ -27,68 +26,19 @@ end
 -- @param actor [Player player that is disconnecting]
 function Scanner:PlayerDisconnected(actor)
   if actor:controls_scanner() then
-    actor.weapons = nil
+    actor:give_back_weapons('scanner', true)
     actor:exit_scanner()
   end
 end
 
---- Takes a player whose character is dropped out of the scanner they pilot. The weapons stored
--- when they took control belong to that character and are dropped.
+--- Takes a player whose character is dropped out of the scanner they pilot. The weapons stowed
+-- when they took control belong to that character and are forgotten.
 -- @param owner [Player]
 -- @param _character [Character the character that is being dropped]
 function Scanner:ActiveCharacterCleared(owner, _character)
   if owner:controls_scanner() then
-    owner.weapons = nil
+    owner:give_back_weapons('scanner', true)
     owner:exit_scanner()
-  end
-end
-
---- Moves the weapon that a weapon item gives a player who pilots a scanner into the weapons
--- they get back when they exit it.
--- @param owner [Player]
--- @param item_obj [Item the equipped item]
-function Scanner:ItemEquipped(owner, item_obj)
-  local weapon_class = item_obj.weapon_class
-
-  if !isstring(weapon_class) or !IsValid(owner) or !owner:IsPlayer() or !istable(owner.weapons) then return end
-
-  local weapon = owner:GetWeapon(weapon_class)
-
-  if !IsValid(weapon) then return end
-
-  local stored = false
-
-  for _, entry in ipairs(owner.weapons) do
-    if entry.class == weapon_class then
-      stored = true
-
-      break
-    end
-  end
-
-  if !stored then
-    table.insert(owner.weapons, { class = weapon_class, clip1 = weapon:Clip1(), clip2 = weapon:Clip2() })
-  end
-
-  owner:StripWeapon(weapon_class)
-end
-
---- Takes the weapon of a weapon item that a player who pilots a scanner unequips out of the
--- weapons they get back when they exit it, so that the weapon does not come back without its
--- item. The item has kept the rounds of the weapon since it was stripped.
--- @param owner [Player]
--- @param item_obj [Item the unequipped item]
-function Scanner:ItemUnequipped(owner, item_obj)
-  local weapon_class = item_obj.weapon_class
-
-  if !isstring(weapon_class) or !IsValid(owner) or !owner:IsPlayer() or !istable(owner.weapons) then return end
-
-  for index, entry in ipairs(owner.weapons) do
-    if entry.class == weapon_class then
-      table.remove(owner.weapons, index)
-
-      break
-    end
   end
 end
 
