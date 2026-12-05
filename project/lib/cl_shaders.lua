@@ -5,7 +5,7 @@
 -- material of a pixel shader.
 
 Shadow.register_shaders('hl2rp', {
-  hash = '047b63a7',
+  hash = '158288fe',
   shaders = {
     mask_lens_ps20b = [[
 BgAAAAEAAAABAAAAAAAAAAAAAAACAAAAyXKr0gAAAAAwAAAA/////2QDAAAAAAAALAMAQExaTUF4CQAAGwMAAF0AAAABAABoml7A
@@ -20,6 +20,12 @@ tve2XIoXqUfiLvvrywJxmD54iomd2cY3W61HKkE6BvpZylBYndRcWtYgt72q4w47duph/4+YumGk4nRP
 25f23LHIUxQJEwOzfrWhbt+Stm1sbpUyPDKobRlgoa/dcNV40EAoDDZsT3X0m+mAXD3Flv7YGlOrX+AG5y+rZrDLFrU6mHBovX6B
 iY4GxfixKy2A3L75Xdw19eAqHMYZ5zW8F8MgupPK4zSuGWmTqPhAoKv2b/odnZrzhOcHKls9vAMuiPr/15sa7FQhKGk/JWFy0GRe
 pSPurihAA+GU/GzzM/NynLbzu7P6TsT38bflOfFNAO2osP9S1voA/////w==
+]],
+    probe_ps20b = [[
+BgAAAAEAAAABAAAAAAAAAAAAAAACAAAAdGQNmgAAAAAwAAAA//////oAAAAAAAAAwgAAQExaTUEcAQAAsQAAAF0AAAABAABog14o
+LQnmJxOFGNbYahWS+F0cnZRJVzVKVLab983dyKV7caYYzV+whEs8CtVKZtfcPIiODyNkc+9nAyni43G4GPYUVtNmUYAZoOdDH+PK
+LkqXwEAVL8cSeiXoFZ9W+CXXdMdtNVmqf9VYsCWZqkjcO2+FrulD3BZyvnr9AVFwZQ+yYeV49iGAfbPJOHNP/+bH+D+NQjCHBY8W
+R14ew58CvqKv30csZnDa9/80TOwA/////w==
 ]]
   }
 })
