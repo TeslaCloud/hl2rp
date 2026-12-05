@@ -100,12 +100,18 @@ en:
     pistol:
       print_name: 9mm Pistol
       description: A compact weapon that fires 9x19mm bullets.
+      magazine:
+        print_name: 9mm Magazine
+        description: A detachable magazine that holds 18 rounds of 9x19mm for the 9mm pistol.
       ammo:
         print_name: 9mm Ammo
         description: A metal container filled with 9x19mm bullets.
     smg:
       print_name: SMG
       description: A compact PDW that fires 4.6x30mm bullets.
+      magazine:
+        print_name: SMG Magazine
+        description: A detachable magazine that holds 45 rounds of 4.6x30mm for the SMG.
       ammo:
         print_name: 4.6x30mm Ammo
         description: A metal container filled with 4.6x30mm bullets.
@@ -129,9 +135,12 @@ en:
     ar2:
       print_name: Pulse Rifle (AR2)
       description: Overwatch Standard Issue Pulse Rifle (OSIPR). Fires energy beams.
+      magazine:
+        print_name: Pulse Rifle Cartridge
+        description: A small metal cartridge that holds 30 shots of pulse rifle energy.
       ammo:
         print_name: Pulse Rifle Energy
-        description: A small metal cartridge that contains pulse-rifle energy ammo.
+        description: A metal box of pulse rifle energy that fills pulse rifle cartridges.
       core:
         print_name: Pulse-Rifle Energy Core
         description: An energy pellet contained within a metal chamber.

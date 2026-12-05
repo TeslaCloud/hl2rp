@@ -92,12 +92,18 @@ es:
     pistol:
       print_name: Pistola de 9 mm
       description: Un arma compacta que dispara balas de 9x19 mm.
+      magazine:
+        print_name: Cargador de 9 mm
+        description: Un cargador extraíble con capacidad para 18 balas de 9x19 mm para la pistola de 9 mm.
       ammo:
         print_name: Munición de 9 mm
         description: Un contenedor metálico lleno de balas de 9x19 mm.
     smg:
       print_name: Subfusil
       description: Un arma de defensa personal compacta que dispara balas de 4,6x30 mm.
+      magazine:
+        print_name: Cargador de subfusil
+        description: Un cargador extraíble con capacidad para 45 balas de 4,6x30 mm para el subfusil.
       ammo:
         print_name: Munición de 4,6x30 mm
         description: Un contenedor metálico lleno de balas de 4,6x30 mm.
@@ -119,9 +125,12 @@ es:
     ar2:
       print_name: Rifle de pulso (AR2)
       description: Rifle de Pulso Edición Estándar Overwatch. Dispara energía oscura concentrada así como orbes.
+      magazine:
+        print_name: Cartucho de rifle de pulso
+        description: Un pequeño cartucho de metal con capacidad para 30 disparos de energía de rifle de pulso.
       ammo:
         print_name: Energía de rifle de pulso
-        description: Un pequeño cargador de metal que contiene cargas de energía oscura.
+        description: Una caja de metal con energía de rifle de pulso para llenar los cartuchos del rifle de pulso.
       core:
         print_name: Núcleo de energía de rifle de pulso
         description: Energía oscura concentrada en el interior de una esfera de metal.

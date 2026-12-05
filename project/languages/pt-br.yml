@@ -92,12 +92,18 @@ pt-br:
     pistol:
       print_name: Pistola 9 mm
       description: Uma arma compacta que dispara balas 9x19 mm.
+      magazine:
+        print_name: Carregador 9 mm
+        description: Um carregador removível com capacidade para 18 balas 9x19 mm para a pistola 9 mm.
       ammo:
         print_name: Munição 9 mm
         description: Uma caixa de metal cheia de balas 9x19 mm.
     smg:
       print_name: Submetralhadora
       description: Uma arma de defesa pessoal compacta que dispara balas 4,6x30 mm.
+      magazine:
+        print_name: Carregador de submetralhadora
+        description: Um carregador removível com capacidade para 45 balas 4,6x30 mm para a submetralhadora.
       ammo:
         print_name: Munição 4,6x30 mm
         description: Uma caixa de metal cheia de balas 4,6x30 mm.
@@ -119,9 +125,12 @@ pt-br:
     ar2:
       print_name: Rifle de pulso (AR2)
       description: Rifle de pulso padrão da Overwatch (OSIPR). Dispara feixes de energia.
+      magazine:
+        print_name: Cartucho de rifle de pulso
+        description: Um pequeno cartucho de metal com capacidade para 30 disparos de energia de rifle de pulso.
       ammo:
         print_name: Energia de rifle de pulso
-        description: Um pequeno cartucho de metal com munição de energia para rifle de pulso.
+        description: Uma caixa de metal com energia de rifle de pulso, que enche os cartuchos do rifle de pulso.
       core:
         print_name: Núcleo de energia de rifle de pulso
         description: Uma esfera de energia contida em uma câmara de metal.

@@ -1,5 +1,4 @@
---- The SMG grenade: ammunition that gives one grenade for the secondary fire of the SMG, stacking
--- up to four.
+--- The SMG grenade: a single grenade for the launcher of the SMG, stacking up to four.
 
 ITEM:base_off 'ammo'
 ITEM.name = 'item.smg.ammo.grenade.print_name'
@@ -9,7 +8,7 @@ ITEM.stackable = true
 ITEM.max_stack = 4
 ITEM.weight = 0.3
 ITEM.ammo_class = 'SMG1_Grenade'
-ITEM.ammo_count = 1
+ITEM.capacity = 1
 ITEM.model = 'models/items/ar2_grenade.mdl'
 ITEM.width = 1
 ITEM.height = 1

@@ -1,5 +1,4 @@
---- The pulse rifle energy core: ammunition that gives one energy ball for the secondary fire of
--- the pulse rifle.
+--- The pulse rifle energy core: a single energy ball for the secondary fire of the pulse rifle.
 
 ITEM:base_off 'ammo'
 ITEM.name = 'item.ar2.core.print_name'
@@ -7,7 +6,7 @@ ITEM.print_name = 'item.ar2.core.print_name'
 ITEM.description = 'item.ar2.core.description'
 ITEM.weight = 0.5
 ITEM.ammo_class = 'AR2AltFire'
-ITEM.ammo_count = 1
+ITEM.capacity = 1
 ITEM.model = 'models/items/combine_rifle_ammo01.mdl'
 ITEM.width = 1
 ITEM.height = 1

@@ -1,4 +1,5 @@
---- The RPG: a heavy ranged weapon item that gives the weapon_rpg weapon when equipped.
+--- The RPG: a heavy ranged weapon item that gives the weapon_rpg weapon when equipped; it holds
+-- one missile, loaded from an RPG missile item.
 
 ITEM:base_off 'weapon'
 ITEM.name = 'item.rpg.print_name'
@@ -6,6 +7,8 @@ ITEM.print_name = 'item.rpg.print_name'
 ITEM.description = 'item.rpg.description'
 ITEM.weight = 6
 ITEM.weapon_class = 'weapon_rpg'
+ITEM.ammo = 'ammo_rpg'
+ITEM.capacity = 1
 ITEM.equip_slot = 'weapon.category.heavy'
 ITEM.weapon_type = WEAPON_RANGED
 ITEM.effective_distance = (100):m()

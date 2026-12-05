@@ -1,13 +1,12 @@
---- Crossbow bolts: ammunition that gives one crossbow bolt per use, six times.
+--- Crossbow bolts: a bundle of six bolts, which load the crossbow one at a time.
 
 ITEM:base_off 'ammo'
 ITEM.name = 'item.crossbow.ammo.print_name'
 ITEM.print_name = 'item.crossbow.ammo.print_name'
 ITEM.description = 'item.crossbow.ammo.description'
-ITEM.max_uses = 6
 ITEM.weight = 2
 ITEM.ammo_class = 'XBowBolt'
-ITEM.ammo_count = 1
+ITEM.capacity = 6
 ITEM.model = 'models/items/crossbowrounds.mdl'
 ITEM.width = 3
 ITEM.height = 1

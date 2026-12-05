@@ -1,5 +1,5 @@
 --- The 9mm pistol: a secondary ranged weapon item that gives the weapon_pistol weapon when
--- equipped.
+-- equipped and fires the rounds of the 9mm magazine loaded into it.
 
 ITEM:base_off 'weapon'
 ITEM.name = 'item.pistol.print_name'
@@ -7,6 +7,8 @@ ITEM.print_name = 'item.pistol.print_name'
 ITEM.description = 'item.pistol.description'
 ITEM.weight = 1
 ITEM.weapon_class = 'weapon_pistol'
+ITEM.magazine = 'magazine_pistol'
+ITEM.reload_sound = 'Weapon_Pistol.Reload'
 ITEM.equip_slot = 'weapon.category.secondary'
 ITEM.weapon_type = WEAPON_RANGED
 ITEM.effective_distance = (25):m()

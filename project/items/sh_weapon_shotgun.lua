@@ -1,5 +1,5 @@
 --- The SPAS-12 shotgun: a primary ranged weapon item that gives the weapon_shotgun weapon when
--- equipped.
+-- equipped; its tube holds six shells, loaded loose from boxes of 12 gauge shells.
 
 ITEM:base_off 'weapon'
 ITEM.name = 'item.shotgun.print_name'
@@ -7,6 +7,9 @@ ITEM.print_name = 'item.shotgun.print_name'
 ITEM.description = 'item.shotgun.description'
 ITEM.weight = 4.4
 ITEM.weapon_class = 'weapon_shotgun'
+ITEM.ammo = 'ammo_shotgun'
+ITEM.capacity = 6
+ITEM.reload_sound = 'Weapon_Shotgun.Reload'
 ITEM.equip_slot = 'weapon.category.primary'
 ITEM.weapon_type = WEAPON_RANGED
 ITEM.effective_distance = (10):m()

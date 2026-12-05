@@ -92,12 +92,18 @@ fr:
     pistol:
       print_name: "Pistolet 9 mm"
       description: "Une arme compacte qui tire des balles de 9x19 mm."
+      magazine:
+        print_name: "Chargeur 9 mm"
+        description: "Un chargeur amovible de 18 balles de 9x19 mm pour le pistolet 9 mm."
       ammo:
         print_name: "Munitions 9 mm"
         description: "Une boîte en métal remplie de balles de 9x19 mm."
     smg:
       print_name: "Pistolet-mitrailleur"
       description: "Une arme de défense personnelle compacte qui tire des balles de 4,6x30 mm."
+      magazine:
+        print_name: "Chargeur de pistolet-mitrailleur"
+        description: "Un chargeur amovible de 45 balles de 4,6x30 mm pour le pistolet-mitrailleur."
       ammo:
         print_name: "Munitions 4,6x30 mm"
         description: "Une boîte en métal remplie de balles de 4,6x30 mm."
@@ -119,9 +125,12 @@ fr:
     ar2:
       print_name: "Fusil à impulsion (AR2)"
       description: "Fusil à impulsion réglementaire de l'Overwatch (OSIPR). Tire des rayons d'énergie."
+      magazine:
+        print_name: "Cartouche de fusil à impulsion"
+        description: "Une petite cartouche en métal de 30 tirs d'énergie pour fusil à impulsion."
       ammo:
         print_name: "Énergie de fusil à impulsion"
-        description: "Une petite cartouche en métal contenant des munitions d'énergie pour fusil à impulsion."
+        description: "Une boîte en métal d'énergie pour fusil à impulsion, qui remplit les cartouches du fusil à impulsion."
       core:
         print_name: "Noyau d'énergie de fusil à impulsion"
         description: "Une boule d'énergie contenue dans une chambre en métal."
