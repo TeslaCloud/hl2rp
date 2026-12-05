@@ -10,7 +10,8 @@
 
 local random = math.random
 
---- Plays a pain sound for the hurt player at most once a second: the Combine pain sounds for the
+--- Plays a pain sound for the hurt player at most once a second, from their body
+-- (`Player:get_body` of the Ragdoll plugin, their ragdoll while they are down): the Combine pain sounds for the
 -- members of the Civil Protection and the Overwatch, whatever their species, and for other
 -- humans one picked by gender and hit limb.
 -- @param victim [Player player that was hurt]
@@ -21,11 +22,12 @@ function PROJECT:PlayerHurt(victim, _attacker)
 
     if !victim.next_sound or victim.next_sound <= cur_time then
       local faction = victim:get_faction_id()
+      local body = Ragdoll and victim:get_body() or victim
 
       if faction == 'cca' then
-        victim:EmitSound('npc/metropolice/pain'..random(1, 4)..'.wav')
+        body:EmitSound('npc/metropolice/pain'..random(1, 4)..'.wav')
       elseif faction == 'overwatch' then
-        victim:EmitSound('npc/combine_soldier/pain'..random(1, 3)..'.wav')
+        body:EmitSound('npc/combine_soldier/pain'..random(1, 3)..'.wav')
       elseif victim:is_human() then
         local limb = victim:LastHitGroup()
         local gender = victim:get_gender()
@@ -45,7 +47,7 @@ function PROJECT:PlayerHurt(victim, _attacker)
           sound_path = 'vo/npc/'..gender..'01/pain0'..random(1, 9)..'.wav'
         end
 
-        victim:EmitSound(sound_path)
+        body:EmitSound(sound_path)
       end
 
       victim.next_sound = cur_time + 1
@@ -53,17 +55,19 @@ function PROJECT:PlayerHurt(victim, _attacker)
   end
 end
 
---- Plays a death sound for dying CCA and Overwatch players.
+--- Plays a death sound for dying CCA and Overwatch players, from their body (`Player:get_body`),
+-- the ragdoll of one who dies lying on the ground.
 -- @param victim [Player player that died]
 -- @param _inflictor [Entity entity that dealt the fatal damage]
 -- @param _attacker [Entity entity responsible for the death]
 function PROJECT:PlayerDeath(victim, _inflictor, _attacker)
   local faction = victim:get_faction_id()
+  local body = Ragdoll and victim:get_body() or victim
 
   if faction == 'cca' then
-    victim:EmitSound('npc/metropolice/die'..random(1, 4)..'.wav')
+    body:EmitSound('npc/metropolice/die'..random(1, 4)..'.wav')
   elseif faction == 'overwatch' then
-    victim:EmitSound('npc/combine_soldier/die'..random(1, 3)..'.wav')
+    body:EmitSound('npc/combine_soldier/die'..random(1, 3)..'.wav')
   end
 end
 
@@ -78,8 +82,8 @@ function PROJECT:GetPlayerOOCName(actor)
   end
 end
 
---- Makes badly hurt human players moan, more often the lower their health is, unless they are
--- members of the Civil Protection, who wear a mask.
+--- Makes badly hurt human players moan from their body (`Player:get_body`), more often the lower
+-- their health is, unless they are members of the Civil Protection, who wear a mask.
 -- @param actor [Player player being checked]
 function PROJECT:PlayerOneSecond(actor)
   if !actor:Alive() or !actor:is_human() or actor:get_faction_id() == 'cca' then return end
@@ -90,7 +94,9 @@ function PROJECT:PlayerOneSecond(actor)
     local cur_time = CurTime()
 
     if !actor.next_moan or actor.next_moan <= cur_time then
-      actor:EmitSound('vo/npc/'..actor:get_gender()..'01/moan0'..random(1, 5)..'.wav')
+      local body = Ragdoll and actor:get_body() or actor
+
+      body:EmitSound('vo/npc/'..actor:get_gender()..'01/moan0'..random(1, 5)..'.wav')
 
       actor.next_moan = cur_time + math.max(health, 15)
     end

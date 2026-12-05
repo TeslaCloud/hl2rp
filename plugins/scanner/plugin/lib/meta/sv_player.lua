@@ -5,7 +5,10 @@ local player_meta = FindMetaTable('Player')
 
 --- Puts the player in control of a scanner, viewing through it while it follows a marker the player steers.
 -- The aim of the scanner starts level, in the direction the scanner faces. The player's
--- weapons are stored and stripped until they exit the scanner.
+-- weapons are stored with their clips and stripped until they exit the scanner; the reserve
+-- ammo stays on the player. A weapon that a weapon item gives is loaded from its item once it
+-- is given back (see `ItemWeapon`), and the hooks of the plugin keep the stored weapons in
+-- line with the weapon items the player equips and unequips meanwhile.
 -- @param entity [NPC scanner to control]
 function player_meta:control_scanner(entity)
   if self:controls_scanner() then
@@ -28,7 +31,7 @@ function player_meta:control_scanner(entity)
   entity:SetKeyValue('ShouldInspect', 'false')
 
   self.scanner = entity
-  self.weapons = self:get_weapons_list()
+  self.weapons = self:get_weapons_list(true)
   self:SetViewEntity(entity)
   self:StripWeapons()
 
@@ -49,7 +52,8 @@ function player_meta:control_scanner(entity)
 end
 
 --- Releases the player's scanner, turns its spotlight off and restores the player's view and
--- the weapons that were stored when they took control, if any are still stored.
+-- the weapons that were stored when they took control, if any are still stored, with their
+-- clips and without any reserve ammo.
 function player_meta:exit_scanner()
   local scanner = self.scanner
 
@@ -65,7 +69,7 @@ function player_meta:exit_scanner()
   end
 
   if self.weapons then
-    self:give_weapons(self.weapons)
+    self:give_weapons(self.weapons, true)
   end
 
   self.weapons = nil

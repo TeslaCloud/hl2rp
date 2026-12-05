@@ -1,5 +1,6 @@
 --- Server-side hooks of the Scanner plugin: taking control of a spawned scanner, leaving it on
--- death or disconnect, its controls, and steering it.
+-- death, disconnect or when the character is dropped, keeping the weapons stored while
+-- piloting in line with the weapon items, its controls, and steering it.
 
 --- Puts the player in control of a scanner they spawn.
 -- @param actor [Player player that spawned the NPC]
@@ -28,6 +29,66 @@ function Scanner:PlayerDisconnected(actor)
   if actor:controls_scanner() then
     actor.weapons = nil
     actor:exit_scanner()
+  end
+end
+
+--- Takes a player whose character is dropped out of the scanner they pilot. The weapons stored
+-- when they took control belong to that character and are dropped.
+-- @param owner [Player]
+-- @param _character [Character the character that is being dropped]
+function Scanner:ActiveCharacterCleared(owner, _character)
+  if owner:controls_scanner() then
+    owner.weapons = nil
+    owner:exit_scanner()
+  end
+end
+
+--- Moves the weapon that a weapon item gives a player who pilots a scanner into the weapons
+-- they get back when they exit it.
+-- @param owner [Player]
+-- @param item_obj [Item the equipped item]
+function Scanner:ItemEquipped(owner, item_obj)
+  local weapon_class = item_obj.weapon_class
+
+  if !isstring(weapon_class) or !IsValid(owner) or !owner:IsPlayer() or !istable(owner.weapons) then return end
+
+  local weapon = owner:GetWeapon(weapon_class)
+
+  if !IsValid(weapon) then return end
+
+  local stored = false
+
+  for _, entry in ipairs(owner.weapons) do
+    if entry.class == weapon_class then
+      stored = true
+
+      break
+    end
+  end
+
+  if !stored then
+    table.insert(owner.weapons, { class = weapon_class, clip1 = weapon:Clip1(), clip2 = weapon:Clip2() })
+  end
+
+  owner:StripWeapon(weapon_class)
+end
+
+--- Takes the weapon of a weapon item that a player who pilots a scanner unequips out of the
+-- weapons they get back when they exit it, so that the weapon does not come back without its
+-- item. The item has kept the rounds of the weapon since it was stripped.
+-- @param owner [Player]
+-- @param item_obj [Item the unequipped item]
+function Scanner:ItemUnequipped(owner, item_obj)
+  local weapon_class = item_obj.weapon_class
+
+  if !isstring(weapon_class) or !IsValid(owner) or !owner:IsPlayer() or !istable(owner.weapons) then return end
+
+  for index, entry in ipairs(owner.weapons) do
+    if entry.class == weapon_class then
+      table.remove(owner.weapons, index)
+
+      break
+    end
   end
 end
 
