@@ -6,7 +6,7 @@
 --   rounds them off, on a 16:9 screen dimming their tips to a quarter of the light the lens leaves
 --   them, not to black. The middle of the screen stays where it is; a label placed on the screen
 --   from a position in the world misses its target by up to 79 pixels of a 1080p picture unless it
---   goes through `Specter:distort_screen_position`.
+--   is placed with `Flux.to_screen` or goes through `Specter:distort_screen_position`.
 -- * Colors almost gone, under a cold cyan cast; hard contrast with deep blacks.
 -- * An exposure a little high with nothing to roll the highlights off, so bright parts clip to white,
 --   and an automatic exposure that steers every view into a narrow band, up to two and a half stops
