@@ -4,6 +4,7 @@ ITEM:base_off 'ammo'
 ITEM.name = 'item.ammo.40mm_grenade.print_name'
 ITEM.print_name = 'item.ammo.40mm_grenade.print_name'
 ITEM.description = 'item.ammo.40mm_grenade.description'
+ITEM.rarity = 'rare'
 ITEM.stackable = true
 ITEM.max_stack = 4
 ITEM.weight = 0.3

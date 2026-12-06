@@ -6,6 +6,7 @@ ITEM:base_off 'weapon'
 ITEM.name = 'item.pistol.print_name'
 ITEM.print_name = 'item.pistol.print_name'
 ITEM.description = 'item.pistol.description'
+ITEM.rarity = 'rare'
 ITEM.weight = 1
 ITEM.weapon_class = 'weapon_pistol'
 ITEM.magazine = { 'magazine_pistol', 'magazine_double_stack_pistol' }

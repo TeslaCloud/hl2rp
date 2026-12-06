@@ -6,6 +6,7 @@ ITEM:base_off 'weapon'
 ITEM.name = 'item.shotgun.print_name'
 ITEM.print_name = 'item.shotgun.print_name'
 ITEM.description = 'item.shotgun.description'
+ITEM.rarity = 'rare'
 ITEM.weight = 4.4
 ITEM.weapon_class = 'weapon_shotgun'
 ITEM.ammo = 'ammo_12_gauge_shell'

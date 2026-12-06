@@ -6,6 +6,7 @@ ITEM:base_off 'weapon'
 ITEM.name = 'item.revolver.print_name'
 ITEM.print_name = 'item.revolver.print_name'
 ITEM.description = 'item.revolver.description'
+ITEM.rarity = 'rare'
 ITEM.weight = 1.2
 ITEM.weapon_class = 'weapon_357'
 ITEM.ammo = 'ammo_high_caliber_pistol'

@@ -5,6 +5,7 @@ ITEM:base_off 'weapon'
 ITEM.name = 'item.crossbow.print_name'
 ITEM.print_name = 'item.crossbow.print_name'
 ITEM.description = 'item.crossbow.description'
+ITEM.rarity = 'rare'
 ITEM.weight = 5
 ITEM.weapon_class = 'weapon_crossbow'
 ITEM.ammo = 'ammo_crossbow_bolt'

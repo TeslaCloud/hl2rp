@@ -5,6 +5,7 @@ ITEM:base_off 'loader'
 ITEM.name = 'item.shotgun_loop.print_name'
 ITEM.print_name = 'item.shotgun_loop.print_name'
 ITEM.description = 'item.shotgun_loop.description'
+ITEM.rarity = 'rare'
 ITEM.ammo = 'ammo_12_gauge_shell'
 ITEM.weight = 0.2
 ITEM.capacity = 12

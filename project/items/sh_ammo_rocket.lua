@@ -4,6 +4,7 @@ ITEM:base_off 'ammo'
 ITEM.name = 'item.ammo.rocket.print_name'
 ITEM.print_name = 'item.ammo.rocket.print_name'
 ITEM.description = 'item.ammo.rocket.description'
+ITEM.rarity = 'rare'
 ITEM.weight = 3
 ITEM.capacity = 1
 ITEM.model = 'models/weapons/w_missile_closed.mdl'

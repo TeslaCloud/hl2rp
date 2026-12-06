@@ -19,10 +19,19 @@ pt-br:
       cca:
         title: Proteção Civil
         desc: Forças policiais da Combine.
+  liquid:
+    breens_water:
+      name: "Água do Breen"
+      description: "Água comum com um leve gosto de lata."
+    breens_water_gas:
+      name: "Água do Breen com gás"
+      description: "Água cheia de bolhas finas."
+    breens_water_limited:
+      name: "Água do Breen saborizada"
+      description: "Água com um sabor doce, levemente químico."
   item:
     action:
       eat: Comer
-      drink: Beber
     category:
       cards: Cartões de acesso
     card_cp:
@@ -43,13 +52,13 @@ pt-br:
       description: Uma máscara de gás de borracha com duas lentes redondas de vidro e um filtro de rosca.
     breens_water:
       print_name: Água do Breen
-      description: 'Uma lata azul cheia de água. Traz “Reserva Particular do Breen” impresso nela.'
+      description: "Uma lata azul com “Reserva Particular do Breen” impresso nela."
     breens_water_gas:
       print_name: Água do Breen com gás
-      description: Uma lata vermelha cheia de água com gás.
+      description: "Uma lata vermelha feita para água com gás."
     breens_water_limited:
       print_name: Água do Breen saborizada
-      description: Uma lata amarela cheia de água saborizada de edição limitada.
+      description: "Uma lata amarela feita para água saborizada de edição limitada."
     food_waterbottle:
       print_name: Garrafa de água
       description: Uma garrafa plástica de água. Refrescante.

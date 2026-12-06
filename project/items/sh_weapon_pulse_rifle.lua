@@ -6,6 +6,7 @@ ITEM:base_off 'weapon'
 ITEM.name = 'item.ar2.print_name'
 ITEM.print_name = 'item.ar2.print_name'
 ITEM.description = 'item.ar2.description'
+ITEM.rarity = 'very_rare'
 ITEM.weight = 4.5
 ITEM.weapon_class = 'weapon_ar2'
 ITEM.magazine = { 'magazine_energy_cell' }

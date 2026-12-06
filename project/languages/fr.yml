@@ -19,10 +19,19 @@ fr:
       cca:
         title: "Protection civile du Cartel"
         desc: "Les forces de police du Cartel."
+  liquid:
+    breens_water:
+      name: "Eau de Breen"
+      description: "De l'eau plate au léger goût de canette."
+    breens_water_gas:
+      name: "Eau de Breen pétillante"
+      description: "De l'eau pleine de fines bulles."
+    breens_water_limited:
+      name: "Eau de Breen aromatisée"
+      description: "De l'eau au goût sucré, vaguement chimique."
   item:
     action:
       eat: "Manger"
-      drink: "Boire"
     category:
       cards: "Cartes d'accès"
     card_cp:
@@ -43,13 +52,13 @@ fr:
       description: "Un masque à gaz en caoutchouc avec deux oculaires ronds en verre et un filtre vissé."
     breens_water:
       print_name: "Eau de Breen"
-      description: "Une canette bleue remplie d'eau. « Réserve privée de Breen » est imprimé dessus."
+      description: "Une canette bleue sur laquelle est imprimé « Réserve privée de Breen »."
     breens_water_gas:
       print_name: "Eau de Breen pétillante"
-      description: "Une canette rouge remplie d'eau pétillante."
+      description: "Une canette rouge faite pour l'eau pétillante."
     breens_water_limited:
       print_name: "Eau de Breen aromatisée"
-      description: "Une canette jaune remplie d'eau aromatisée de catégorie limitée."
+      description: "Une canette jaune faite pour l'eau aromatisée de catégorie limitée."
     food_waterbottle:
       print_name: "Bouteille d'eau"
       description: "Une bouteille d'eau en plastique. Rafraîchissante."

@@ -4,6 +4,7 @@ ITEM:base_off 'weapon'
 ITEM.name = 'item.crowbar.print_name'
 ITEM.print_name = 'item.crowbar.print_name'
 ITEM.description = 'item.crowbar.description'
+ITEM.rarity = 'uncommon'
 ITEM.weight = 2
 ITEM.weapon_class = 'weapon_crowbar'
 ITEM.equip_slot = 'weapon.category.melee'

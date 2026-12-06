@@ -7,6 +7,7 @@
 ITEM:base_off 'wearable'
 ITEM.name = 'item.cca_uniform.print_name'
 ITEM.description = 'item.cca_uniform.description'
+ITEM.rarity = 'extraordinary'
 ITEM.model = 'models/props_junk/cardboard_box003a.mdl'
 ITEM.model_group = 'cca'
 ITEM.valid_model_group = 'teslacloud/citizens/'

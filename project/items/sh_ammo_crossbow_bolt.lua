@@ -4,6 +4,7 @@ ITEM:base_off 'ammo'
 ITEM.name = 'item.ammo.crossbow_bolt.print_name'
 ITEM.print_name = 'item.ammo.crossbow_bolt.print_name'
 ITEM.description = 'item.ammo.crossbow_bolt.description'
+ITEM.rarity = 'rare'
 ITEM.weight = 2
 ITEM.capacity = 6
 ITEM.model = 'models/items/crossbowrounds.mdl'

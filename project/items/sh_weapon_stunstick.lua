@@ -4,6 +4,7 @@ ITEM:base_off 'weapon'
 ITEM.name = 'item.stunstick.print_name'
 ITEM.print_name = 'item.stunstick.print_name'
 ITEM.description = 'item.stunstick.description'
+ITEM.rarity = 'uncommon'
 ITEM.weight = 1.25
 ITEM.weapon_class = 'weapon_stunstick'
 ITEM.equip_slot = 'weapon.category.melee'

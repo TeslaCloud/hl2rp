@@ -16,6 +16,7 @@ depends:
   - limbs
   - radios
   - combat
+  - liquids
 depends_development:
   - dev_hud
   - profiler

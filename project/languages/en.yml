@@ -19,10 +19,19 @@ en:
       cca:
         title: Combine Civil Authority
         desc: Combine police forces.
+  liquid:
+    breens_water:
+      name: "Breen's Water"
+      description: "Plain water with a faint taste of the can."
+    breens_water_gas:
+      name: "Sparkling Breen's Water"
+      description: "Water full of fine bubbles."
+    breens_water_limited:
+      name: "Flavored Breen's Water"
+      description: "Water with a sweet, faintly chemical flavor."
   item:
     action:
       eat: Eat
-      drink: Drink
     category:
       cards: Access cards
     card_cp:
@@ -49,15 +58,13 @@ en:
       description: A rubber gas mask with two round glass eyepieces and a screw-on filter.
     breens_water:
       print_name: Breen's Water
-      description:
-        A blue can filled with water. It has 'Breen's Private Reserve'
-        printed on it.
+      description: "A blue can with 'Breen's Private Reserve' printed on it."
     breens_water_gas:
       print_name: Sparkling Breen's Water
-      description: A red can filled with sparkling water.
+      description: "A red can made for sparkling water."
     breens_water_limited:
       print_name: Flavored Breen's Water
-      description: A yellow can filled with limited-tier flavored water.
+      description: "A yellow can made for limited-tier flavored water."
     food_waterbottle:
       print_name: Bottle Of Water
       description: A plastic bottle of water. Refreshing.

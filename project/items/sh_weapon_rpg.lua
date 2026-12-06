@@ -5,6 +5,7 @@ ITEM:base_off 'weapon'
 ITEM.name = 'item.rpg.print_name'
 ITEM.print_name = 'item.rpg.print_name'
 ITEM.description = 'item.rpg.description'
+ITEM.rarity = 'rare'
 ITEM.weight = 6
 ITEM.weapon_class = 'weapon_rpg'
 ITEM.ammo = 'ammo_rocket'

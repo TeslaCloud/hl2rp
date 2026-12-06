@@ -4,6 +4,7 @@ ITEM:base_off 'ammo'
 ITEM.name = 'item.ammo.dark_energy_cell.print_name'
 ITEM.print_name = 'item.ammo.dark_energy_cell.print_name'
 ITEM.description = 'item.ammo.dark_energy_cell.description'
+ITEM.rarity = 'very_rare'
 ITEM.weight = 0.5
 ITEM.capacity = 1
 ITEM.model = 'models/items/combine_rifle_ammo01.mdl'

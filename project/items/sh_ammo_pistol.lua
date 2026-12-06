@@ -5,6 +5,7 @@ ITEM:base_off 'ammo'
 ITEM.name = 'item.ammo.pistol.print_name'
 ITEM.print_name = 'item.ammo.pistol.print_name'
 ITEM.description = 'item.ammo.pistol.description'
+ITEM.rarity = 'rare'
 ITEM.weight = 1.2
 ITEM.capacity = 100
 ITEM.model = 'models/items/boxsrounds.mdl'
