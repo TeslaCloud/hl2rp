@@ -110,6 +110,9 @@ ru:
     food_milk:
       print_name: Бутылка молока
       description: "Пластиковая галлонная бутыль для молока."
+    mug:
+      print_name: "Кружка"
+      description: "Щербатая керамическая кружка с ручкой."
     canned_food:
       print_name: Питательная паста
       description: Пластиковая банка с безвкусной серой пастой.

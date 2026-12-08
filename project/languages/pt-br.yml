@@ -104,6 +104,9 @@ pt-br:
     food_milk:
       print_name: Garrafa de leite
       description: "Um galão de plástico feito para leite."
+    mug:
+      print_name: "Caneca"
+      description: "Uma caneca de cerâmica lascada, com alça."
     canned_food:
       print_name: Comida enlatada da marca Combine
       description: Um pote de plástico cheio de, argh... comida.

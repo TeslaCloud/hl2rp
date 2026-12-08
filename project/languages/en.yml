@@ -110,6 +110,9 @@ en:
     food_milk:
       print_name: Milk Bottle
       description: "A plastic gallon jug made for milk."
+    mug:
+      print_name: "Mug"
+      description: "A chipped ceramic mug with a handle."
     canned_food:
       print_name: Combine Branded Canned Food
       description: A plastic container filled with, ugh... food.

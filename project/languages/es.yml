@@ -104,6 +104,9 @@ es:
     food_milk:
       print_name: Botella de leche
       description: "Una garrafa de plástico de un galón, hecha para leche."
+    mug:
+      print_name: "Taza"
+      description: "Una taza de cerámica desportillada, con asa."
     canned_food:
       print_name: Comida enlatada marca Combine
       description: Envase de plástico repleto de, huh... comida sintética.

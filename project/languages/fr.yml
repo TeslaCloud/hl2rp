@@ -104,6 +104,9 @@ fr:
     food_milk:
       print_name: "Bouteille de lait"
       description: "Un bidon en plastique d'un gallon, fait pour le lait."
+    mug:
+      print_name: "Tasse"
+      description: "Une tasse en céramique ébréchée, avec une anse."
     canned_food:
       print_name: "Conserve de la marque du Cartel"
       description: "Un récipient en plastique rempli de, beurk... nourriture."

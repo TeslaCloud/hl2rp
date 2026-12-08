@@ -1,12 +1,12 @@
 --- Gin: a clear spirit of 40% flavored with juniper, which a character of good intelligence tells
--- from the other clear liquids, drunk by the shot, each lowering the reflexes of the drinker for
--- a while (see `PROJECT:drink_alcohol`).
+-- from the other clear liquids, drunk by sips of 10 ml, each lowering the reflexes of the drinker
+-- for a while (see `PROJECT:drink_alcohol`).
 
 LIQUID.name = 'liquid.gin.name'
 LIQUID.description = 'liquid.gin.description'
 LIQUID.color = Color(220, 235, 228)
 LIQUID.difficulty = 1
-LIQUID.sip = 40
+LIQUID.sip = 10
 
 --- Lowers the reflexes of the drinker by the alcohol of the amount (see `PROJECT:drink_alcohol`).
 -- @param drinker [Player]

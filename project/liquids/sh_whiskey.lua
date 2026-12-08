@@ -1,12 +1,12 @@
 --- Whiskey: an amber spirit of 43%, which a character of at least fair intelligence recognizes,
--- drunk by the shot, each lowering the reflexes of the drinker for a while (see
+-- drunk by sips of 10 ml, each lowering the reflexes of the drinker for a while (see
 -- `PROJECT:drink_alcohol`).
 
 LIQUID.name = 'liquid.whiskey.name'
 LIQUID.description = 'liquid.whiskey.description'
 LIQUID.color = Color(190, 120, 40)
 LIQUID.difficulty = 0
-LIQUID.sip = 40
+LIQUID.sip = 10
 
 --- Lowers the reflexes of the drinker by the alcohol of the amount (see `PROJECT:drink_alcohol`).
 -- @param drinker [Player]

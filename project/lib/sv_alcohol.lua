@@ -22,8 +22,8 @@ const heavy_duration = 900
 --- Has a player feel the alcohol of an amount of a drink: lowers their reflexes by one level, by
 -- two once the boost lasts 15 minutes or more, for 6 seconds per milliliter of pure alcohol added
 -- to what the boost had left, 30 minutes at most. A boost of two levels keeps them until it
--- expires, however much is drunk on top of it. A shot of 40 ml of vodka takes one level for 96
--- seconds. Server-side only.
+-- expires, however much is drunk on top of it. A sip of 10 ml of vodka takes one level for 24
+-- seconds, and a liter of it two levels for 30 minutes. Server-side only.
 -- @param drinker [Player]
 -- @param ml [Number whole milliliters of the drink]
 -- @param strength [Number share of the drink that is alcohol, 0.4 for a spirit of 40%]
