@@ -6,7 +6,7 @@ es:
       cca_cwu_card: "PC, UTC + tarjeta"
       cca_cwu_no_card: "PC, UTC, SIN TARJETA"
       everyone: "Todos"
-      off: "Apagado"
+      "off": "Apagado"
   notification:
     forcefield:
       mode_changed: "Modo del campo de fuerza cambiado a: {mode}"

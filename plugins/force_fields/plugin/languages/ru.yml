@@ -6,7 +6,7 @@ ru:
       cca_cwu_card: "ГО, ГСР + карта"
       cca_cwu_no_card: "ГО, ГСР, БЕЗ КАРТЫ"
       everyone: "Все"
-      off: "Выключено"
+      "off": "Выключено"
   notification:
     forcefield:
       mode_changed: "Режим силового поля изменён на: {mode}"
