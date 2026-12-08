@@ -29,6 +29,24 @@ es:
     breens_water_limited:
       name: "Agua de Breen con sabor"
       description: "Agua con un sabor dulce y algo químico."
+    water:
+      name: "Agua"
+      description: "Agua potable limpia, sin nada más."
+    milk:
+      name: "Leche"
+      description: "Leche blanca y cremosa, de sabor algo dulce."
+    whiskey:
+      name: "Whisky"
+      description: "Un licor fuerte de color ámbar que huele a trigo fermentado."
+    rum:
+      name: "Ron"
+      description: "Un licor fuerte y oscuro que huele a azúcar fermentado."
+    vodka:
+      name: "Vodka"
+      description: "Un licor fuerte y transparente que huele a etanol."
+    gin:
+      name: "Ginebra"
+      description: "Un licor fuerte y transparente que huele a bayas de enebro."
   item:
     action:
       eat: Comer
@@ -61,19 +79,19 @@ es:
       description: "Una lata de color amarillo para una clase de agua limitada. 'Solo para leales.' - Breen"
     food_waterbottle:
       print_name: Botella de agua
-      description: Una botella de plástico con agua. Refrescante.
+      description: "Una botella de plástico con tapón de rosca."
     food_whiskey:
       print_name: Botella de whisky
-      description: Una botella de cristal de 375 ml con un licor fuerte. Huele a trigo fermentado.
+      description: "Una botella de cristal ancha con una etiqueta de whisky desgastada."
     food_vodka:
       print_name: Botella de vodka
-      description: Una botella de cristal de 375 ml con un licor fuerte. Huele a etanol.
+      description: "Una botella de cristal alta con una etiqueta de vodka."
     food_rum:
-      print_name: Una botella de ron
-      description: Una botella de cristal de 375 ml con un licor fuerte. Huele a azúcar fermentado.
+      print_name: "Botella de ron"
+      description: "Una garrafa de cristal con una etiqueta de ron."
     food_gin:
-      print_name: Una botella de ginebra
-      description: Una botella de cristal de 375 ml con un licor fuerte. Huele a bayas fermentadas.
+      print_name: "Botella de ginebra"
+      description: "Una garrafa de cristal con una etiqueta de ginebra."
     food_headcrab:
       print_name: Carne de headcrab
       description: Un trozo de headcrab cocinado. Sabe a pollo, pero más soso y duro.
@@ -85,7 +103,7 @@ es:
       description: Una esfera verde y deformada. Por dentro es rosada.
     food_milk:
       print_name: Botella de leche
-      description: Un galón de leche en un envase de plástico.
+      description: "Una garrafa de plástico de un galón, hecha para leche."
     canned_food:
       print_name: Comida enlatada marca Combine
       description: Envase de plástico repleto de, huh... comida sintética.

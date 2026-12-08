@@ -29,6 +29,24 @@ en:
     breens_water_limited:
       name: "Flavored Breen's Water"
       description: "Water with a sweet, faintly chemical flavor."
+    water:
+      name: "Water"
+      description: "Clean, plain drinking water."
+    milk:
+      name: "Milk"
+      description: "White, creamy milk with a slightly sweet taste."
+    whiskey:
+      name: "Whiskey"
+      description: "Strong amber alcohol that smells of fermented wheat."
+    rum:
+      name: "Rum"
+      description: "Strong dark alcohol that smells of fermented sugar."
+    vodka:
+      name: "Vodka"
+      description: "Clear, strong alcohol that smells of ethanol."
+    gin:
+      name: "Gin"
+      description: "Clear, strong alcohol that smells of juniper berries."
   item:
     action:
       eat: Eat
@@ -66,20 +84,20 @@ en:
       print_name: Flavored Breen's Water
       description: "A yellow can made for limited-tier flavored water."
     food_waterbottle:
-      print_name: Bottle Of Water
-      description: A plastic bottle of water. Refreshing.
+      print_name: "Water Bottle"
+      description: "A plastic bottle with a screw cap."
     food_whiskey:
       print_name: Whiskey Bottle
-      description: A 375 ml glass bottle of strong alcohol. It smells of fermented wheat.
+      description: "A wide glass bottle with a faded whiskey label."
     food_vodka:
       print_name: Vodka Bottle
-      description: A 375 ml glass bottle of strong alcohol. It smells of ethanol.
+      description: "A tall glass bottle with a vodka label."
     food_rum:
-      print_name: A Bottle Of Rum
-      description: A 375 ml glass bottle of strong alcohol. It smells of fermented sugar.
+      print_name: "Rum Bottle"
+      description: "A glass jug with a rum label."
     food_gin:
-      print_name: A Bottle Of Gin
-      description: A 375 ml glass bottle of strong alcohol. It smells of fermented berries.
+      print_name: "Gin Bottle"
+      description: "A glass jug with a gin label."
     food_headcrab:
       print_name: Headcrab Meat
       description: A piece of cooked headcrab. It tastes like chicken, but more bland and tougher.
@@ -91,7 +109,7 @@ en:
       description: A green, warped orb. It has a pinkish inside.
     food_milk:
       print_name: Milk Bottle
-      description: A gallon of milk in a plastic container.
+      description: "A plastic gallon jug made for milk."
     canned_food:
       print_name: Combine Branded Canned Food
       description: A plastic container filled with, ugh... food.

@@ -29,6 +29,24 @@ pt-br:
     breens_water_limited:
       name: "Água do Breen saborizada"
       description: "Água com um sabor doce, levemente químico."
+    water:
+      name: "Água"
+      description: "Água potável, limpa e comum."
+    milk:
+      name: "Leite"
+      description: "Leite branco e cremoso, de sabor levemente adocicado."
+    whiskey:
+      name: "Uísque"
+      description: "Bebida alcoólica forte cor de âmbar, com cheiro de trigo fermentado."
+    rum:
+      name: "Rum"
+      description: "Bebida alcoólica forte e escura, com cheiro de açúcar fermentado."
+    vodka:
+      name: "Vodca"
+      description: "Bebida alcoólica forte e transparente, com cheiro de etanol."
+    gin:
+      name: "Gim"
+      description: "Bebida alcoólica forte e transparente, com cheiro de zimbro."
   item:
     action:
       eat: Comer
@@ -61,19 +79,19 @@ pt-br:
       description: "Uma lata amarela feita para água saborizada de edição limitada."
     food_waterbottle:
       print_name: Garrafa de água
-      description: Uma garrafa plástica de água. Refrescante.
+      description: "Uma garrafa plástica com tampa de rosca."
     food_whiskey:
       print_name: Garrafa de uísque
-      description: Uma garrafa de vidro de 375 ml com bebida alcoólica forte. Tem cheiro de trigo fermentado.
+      description: "Uma garrafa de vidro larga com um rótulo de uísque desbotado."
     food_vodka:
       print_name: Garrafa de vodca
-      description: Uma garrafa de vidro de 375 ml com bebida alcoólica forte. Tem cheiro de etanol.
+      description: "Uma garrafa de vidro alta com um rótulo de vodca."
     food_rum:
-      print_name: Uma garrafa de rum
-      description: Uma garrafa de vidro de 375 ml com bebida alcoólica forte. Tem cheiro de açúcar fermentado.
+      print_name: "Garrafa de rum"
+      description: "Um garrafão de vidro com um rótulo de rum."
     food_gin:
-      print_name: Uma garrafa de gim
-      description: Uma garrafa de vidro de 375 ml com bebida alcoólica forte. Tem cheiro de frutas silvestres fermentadas.
+      print_name: "Garrafa de gim"
+      description: "Um garrafão de vidro com um rótulo de gim."
     food_headcrab:
       print_name: Carne de headcrab
       description: Um pedaço de headcrab cozido. Tem gosto de frango, só que mais sem graça e mais duro.
@@ -85,7 +103,7 @@ pt-br:
       description: Uma esfera verde e meio torta. Por dentro é rosada.
     food_milk:
       print_name: Garrafa de leite
-      description: Um galão de leite em uma embalagem de plástico.
+      description: "Um galão de plástico feito para leite."
     canned_food:
       print_name: Comida enlatada da marca Combine
       description: Um pote de plástico cheio de, argh... comida.

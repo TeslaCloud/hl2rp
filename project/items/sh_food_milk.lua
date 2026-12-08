@@ -1,11 +1,10 @@
---- A bottle of milk that players drink.
+--- Milk Bottle: a plastic gallon jug of 3785 ml that starts full of milk, which does not stack.
 
-ITEM:base_off 'consumable'
+ITEM:base_off 'LiquidContainer'
 ITEM.name = 'item.food_milk.print_name'
 ITEM.print_name = 'item.food_milk.print_name'
 ITEM.description = 'item.food_milk.description'
 ITEM.model = 'models/props_junk/garbage_milkcarton001a.mdl'
-ITEM.weight = 3.5
-ITEM.stackable = false
-ITEM.max_stack = 1
-ITEM.use_text = 'item.action.drink'
+ITEM.weight = 4
+ITEM.capacity = 3785
+ITEM.liquid = 'milk'

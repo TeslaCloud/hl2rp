@@ -29,6 +29,24 @@ fr:
     breens_water_limited:
       name: "Eau de Breen aromatisée"
       description: "De l'eau au goût sucré, vaguement chimique."
+    water:
+      name: "Eau"
+      description: "De l'eau potable, claire et sans goût."
+    milk:
+      name: "Lait"
+      description: "Du lait blanc et crémeux, au goût légèrement sucré."
+    whiskey:
+      name: "Whisky"
+      description: "Un alcool fort et ambré qui sent le blé fermenté."
+    rum:
+      name: "Rhum"
+      description: "Un alcool fort et sombre qui sent le sucre fermenté."
+    vodka:
+      name: "Vodka"
+      description: "Un alcool fort et incolore qui sent l'éthanol."
+    gin:
+      name: "Gin"
+      description: "Un alcool fort et incolore qui sent les baies de genièvre."
   item:
     action:
       eat: "Manger"
@@ -61,19 +79,19 @@ fr:
       description: "Une canette jaune faite pour l'eau aromatisée de catégorie limitée."
     food_waterbottle:
       print_name: "Bouteille d'eau"
-      description: "Une bouteille d'eau en plastique. Rafraîchissante."
+      description: "Une bouteille en plastique avec un bouchon à vis."
     food_whiskey:
       print_name: "Bouteille de whisky"
-      description: "Une bouteille en verre de 375 ml d'alcool fort. Elle sent le blé fermenté."
+      description: "Une large bouteille en verre à l'étiquette de whisky délavée."
     food_vodka:
       print_name: "Bouteille de vodka"
-      description: "Une bouteille en verre de 375 ml d'alcool fort. Elle sent l'éthanol."
+      description: "Une haute bouteille en verre à l'étiquette de vodka."
     food_rum:
-      print_name: "Une bouteille de rhum"
-      description: "Une bouteille en verre de 375 ml d'alcool fort. Elle sent le sucre fermenté."
+      print_name: "Bouteille de rhum"
+      description: "Une cruche en verre à l'étiquette de rhum."
     food_gin:
-      print_name: "Une bouteille de gin"
-      description: "Une bouteille en verre de 375 ml d'alcool fort. Elle sent les baies fermentées."
+      print_name: "Bouteille de gin"
+      description: "Une cruche en verre à l'étiquette de gin."
     food_headcrab:
       print_name: "Viande de headcrab"
       description: "Un morceau de headcrab cuit. Il a un goût de poulet, en plus fade et plus coriace."
@@ -85,7 +103,7 @@ fr:
       description: "Une sphère verte et déformée. L'intérieur est rosé."
     food_milk:
       print_name: "Bouteille de lait"
-      description: "Un gallon de lait dans un récipient en plastique."
+      description: "Un bidon en plastique d'un gallon, fait pour le lait."
     canned_food:
       print_name: "Conserve de la marque du Cartel"
       description: "Un récipient en plastique rempli de, beurk... nourriture."
