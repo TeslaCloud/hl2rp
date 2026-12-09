@@ -1,8 +1,8 @@
 --- The lists of random character names: first names by gender and last names for humans, and
--- the names of vortigaunts, gathered in `PROJECT.human_names` and `PROJECT.vortigaunt_names`,
+-- the names of vortigaunts, gathered in `HL2RP.human_names` and `HL2RP.vortigaunt_names`,
 -- the random_names of the human and vortigaunt species.
 
-PROJECT.male_names = w[[
+HL2RP.male_names = w[[
 Aamir Aaron Abbey Abbie Abbot Abbott Abby Abdel Abdul Abdulkarim Abdullah Abe Abel Abelard Abner Abraham Abram Ace
 Adair Adam Adams Addie Adger Aditya Adlai Adnan Adolfo Adolph Adolphe Adolpho Adolphus Adrian Adrick Adrien
 Agamemnon Aguinaldo Aguste Agustin Aharon Ahmad Ahmed Ahmet Ajai Ajay Al Alaa Alain Alan Alasdair Alastair Albatros
@@ -181,7 +181,7 @@ Yankee Yard Yardley Yehudi Yigal Yule Yuri Yves Zach Zacharia Zachariah Zacharia
 Zack Zackariah Zak Zalman Zane Zared Zary Zeb Zebadiah Zebedee Zebulen Zebulon Zechariah Zed Zedekiah Zeke Zelig Zerk
 Zeus Zippy Zollie Zolly Zorro Rahul Shumeet Vibhu]]
 
-PROJECT.female_names = w[[
+HL2RP.female_names = w[[
 Abagael Abagail Abbe Abbey Abbi Abbie Abby Abigael Abigail Abigale Abra Acacia Ada Adah Adaline Adara Addie Addis
 Adel Adela Adelaide Adele Adelice Adelina Adelind Adeline Adella Adelle Adena Adey Adi Adiana Adina Adora Adore
 Adoree Adorne Adrea Adria Adriaens Adrian Adriana Adriane Adrianna Adrianne Adrien Adriena Adrienne Aeriel Aeriela
@@ -494,7 +494,7 @@ Yevette Yoko Yolanda Yolande Yolane Yolanthe Yonina Yoshi Yoshiko Yovonnda Yvett
 Zara Zarah Zaria Zarla Zea Zelda Zelma Zena Zenia Zia Zilvia Zita Zitella Zoe Zola Zonda Zondra Zonnya Zora Zorah
 Zorana Zorina Zorine Zsa Zsa Zsazsa Zulema Zuzana Mikako Kaari Gita Geeta]]
 
-PROJECT.last_names = w[[
+HL2RP.last_names = w[[
 Aalders Aasen Abadines Abazari Abbatantuono Abbate Abbie Abbott Abdalla Abdo Abdollahi Abdou Abdul-Nour Abdulla
 Abdullah Abe Abedi Abel Abell Abella Abello Abelow Abernathy Abernethy Abi-Aad Abou-Arrage Abou-Ezze Aboul-Magd
 Aboussouan Abovyan Abraham Abrahim Abrams Absi Acelvari Acharyya Achcar Achille Achkar Ackaouy Acker Acklin Ackwood
@@ -1425,18 +1425,18 @@ Zivilik Zivkovic Zlatin Znack Zoehner Zoellner Zoerb Zollman Zolmer Zonner Zonou
 Zottola Zou Zrobok Zubans Zubricki Zuccarelli Zug Zuk Zukas Zukosky Zukovsky Zumhagen Zumpf Zunuzi Zurawlev Zureik
 Zurl Zvonar Zwick Zwicker Zwierzchowski Zybala Zylstra Zywiel]]
 
-PROJECT.vort_names = w[[
+HL2RP.vort_names = w[[
 Ank Kha Desor Zulang Mar Goro Kalkulam Geltru Carorx Gaga Barga Axza Gu Ro Uri Vas Gan Ched Ga Garun Ni Mu Ova Ra
 Djor Agol Ja Ta Ga Ba Wa Ra Na Ma O]]
-PROJECT.vort_last_names = w[[
+HL2RP.vort_last_names = w[[
 Dor Zix Lass Baah Kairs Court Dev Bul Magro Wakas Gardom Tas Burnakus Garzuer Langa Ah Yok Dar Ung Da Ungda Lant Glaa
 Tosh Nah Pah Gah Wah Rah Tah Mi Do Lar Hal Har Hag Ar La Hare]]
 
-PROJECT.human_names = {
-  male = { first = PROJECT.male_names, last = PROJECT.last_names },
-  female = { first = PROJECT.female_names, last = PROJECT.last_names }
+HL2RP.human_names = {
+  male = { first = HL2RP.male_names, last = HL2RP.last_names },
+  female = { first = HL2RP.female_names, last = HL2RP.last_names }
 }
 
-PROJECT.vortigaunt_names = {
-  universal = { first = PROJECT.vort_names, last = PROJECT.vort_last_names }
+HL2RP.vortigaunt_names = {
+  universal = { first = HL2RP.vort_names, last = HL2RP.vort_last_names }
 }

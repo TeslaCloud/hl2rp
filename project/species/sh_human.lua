@@ -1,9 +1,9 @@
 --- Humans of the city: the human species of Flux in the citizen models of the project, with
--- random names from `PROJECT.human_names`. A human who wears nothing that makes them a member of
+-- random names from `HL2RP.human_names`. A human who wears nothing that makes them a member of
 -- another faction is a citizen.
 
 SPECIES.default_faction = 'citizen'
-SPECIES.random_names = PROJECT.human_names
+SPECIES.random_names = HL2RP.human_names
 
 SPECIES.models.male = {
   'models/teslacloud/citizens/male01.mdl',

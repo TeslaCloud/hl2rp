@@ -18,18 +18,18 @@ const set_constants = Shadow.set_constants
 const scanline_count = 360
 
 --- The id of the lens shader.
-PROJECT.lens_shader = 'hl2rp/mask_lens'
+HL2RP.lens_shader = 'hl2rp/mask_lens'
 
 --- What sampler 1 of the lens shader reads: the texture of the game's material that the scanner
 -- overlay draws (`effects/combine_binocoverlay`).
-PROJECT.lens_samplers = { (Material('effects/combine_binocoverlay')) }
+HL2RP.lens_samplers = { (Material('effects/combine_binocoverlay')) }
 
 --- The material parameters of the lens shader: sampler 1 is read as stored, in the levels by which
 -- the scanner overlay of the game multiplies the picture.
-PROJECT.lens_material_parameters = { ['$linearread_texture1'] = 1 }
+HL2RP.lens_material_parameters = { ['$linearread_texture1'] = 1 }
 
 --- Computes the constants of the lens shader from the strengths of its parts and the screen size,
--- for an effect to compute in its `prepare` and send with `PROJECT:send_lens_constants`.
+-- for an effect to compute in its `prepare` and send with `HL2RP:send_lens_constants`.
 -- @param constants [List the six numbers, filled in place]
 -- @param amount [Number the strength of the lens: 0 leaves the picture as it is, 1 is the
 --   default strength of the Combine visor, 2 the most, with black at the rim]
@@ -37,7 +37,7 @@ PROJECT.lens_material_parameters = { ['$linearread_texture1'] = 1 }
 --   the Combine visor, 0 for none]
 -- @param overlay [Number the opacity of the picture of the scanner overlay at an amount of 1; the
 --   amount scales it, up to 1]
-function PROJECT:pack_lens_constants(constants, amount, scanlines, overlay)
+function HL2RP:pack_lens_constants(constants, amount, scanlines, overlay)
   local h = ScrH()
   local period = math_max(2, math_floor(h / scanline_count + 0.5))
 
@@ -49,9 +49,9 @@ function PROJECT:pack_lens_constants(constants, amount, scanlines, overlay)
   constants[6] = math_min(amount * overlay, 1)
 end
 
---- Sends the constants of the lens shader that `PROJECT:pack_lens_constants` computed.
+--- Sends the constants of the lens shader that `HL2RP:pack_lens_constants` computed.
 -- @param material [IMaterial]
 -- @param constants [List the six numbers]
-function PROJECT:send_lens_constants(material, constants)
+function HL2RP:send_lens_constants(material, constants)
   set_constants(material, constants[1], constants[2], constants[3], constants[4], constants[5], constants[6])
 end

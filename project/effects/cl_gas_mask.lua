@@ -33,18 +33,18 @@ EFFECT.parameters = {
 }
 EFFECT.order = 610
 EFFECT.first_person = true
-EFFECT.shader = PROJECT.lens_shader
-EFFECT.samplers = PROJECT.lens_samplers
-EFFECT.material_parameters = PROJECT.lens_material_parameters
+EFFECT.shader = HL2RP.lens_shader
+EFFECT.samplers = HL2RP.lens_samplers
+EFFECT.material_parameters = HL2RP.lens_material_parameters
 
 --- Computes the constants of the lens from the final values and the screen size.
 -- @param final_values [Map final values]
 function EFFECT:prepare(final_values)
-  PROJECT:pack_lens_constants(packed, final_values.gas_mask * strength, scanlines, 0)
+  HL2RP:pack_lens_constants(packed, final_values.gas_mask * strength, scanlines, 0)
 end
 
 --- Sends the constants.
 -- @param material [IMaterial]
 function EFFECT:constants(material)
-  PROJECT:send_lens_constants(material, packed)
+  HL2RP:send_lens_constants(material, packed)
 end

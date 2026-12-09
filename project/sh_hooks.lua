@@ -2,7 +2,7 @@
 
 --- Adds the voice lines of the project from its `voice_lines.yml` file.
 -- @param voice_lines [Map the VoiceLines library]
-function PROJECT:RegisterVoiceLines(voice_lines)
+function HL2RP:RegisterVoiceLines(voice_lines)
   voice_lines:load_file(self:get_path()..'/voice_lines.yml')
 end
 
@@ -58,7 +58,7 @@ do
   --- Returns the translated name of Half-Life 2 NPCs.
   -- @param entity [Entity entity to get the name of]
   -- @return [String NPC name, nil for other entities]
-  function PROJECT:GetEntityName(entity)
+  function HL2RP:GetEntityName(entity)
     local class = entity:GetClass():lower()
     local name = default_npcs[class]
 

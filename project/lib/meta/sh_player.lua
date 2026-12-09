@@ -8,20 +8,20 @@ local player_meta = FindMetaTable('Player')
 --- Checks whether the player is in a combine faction.
 -- @return [Boolean whether the player is combine]
 function player_meta:is_combine()
-  return PROJECT:is_combine(self)
+  return HL2RP:is_combine(self)
 end
 
 --- Checks whether the player is of the human species.
 -- @return [Boolean whether the player is human]
 function player_meta:is_human()
-  return PROJECT:is_human(self)
+  return HL2RP:is_human(self)
 end
 
 --- Checks whether the face of the player is behind a Combine mask (see
--- `PROJECT:wears_combine_mask`).
+-- `HL2RP:wears_combine_mask`).
 -- @return [Boolean]
 function player_meta:wears_combine_mask()
-  return PROJECT:wears_combine_mask(self)
+  return HL2RP:wears_combine_mask(self)
 end
 
 --- Checks whether the player carries a CP card or a CP officer card. Needs the Items plugin.
@@ -39,7 +39,7 @@ function player_meta:get_active_weapon_type()
     local weapon_class = weapon:GetClass()
 
     if weapon_class then
-      return PROJECT:get_weapon_type(weapon_class)
+      return HL2RP:get_weapon_type(weapon_class)
     end
   end
 

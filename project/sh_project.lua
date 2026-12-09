@@ -1,8 +1,10 @@
---- Main file of the Half-Life 2 roleplay project, run on both realms. Includes the root files of
--- the project, sets the default theme, the combine faction group and the models that show a
--- Combine mask, registers the tokens currency, which hl2rp.yml makes the default one, and adds
--- the combine, Combine mask and human checks to `PROJECT`; the checks of `Player` and `Entity`
--- are in `lib/meta`.
+--- Main file of the Half-Life 2 roleplay project, run on both realms. Makes the project the
+-- global `HL2RP`, includes the root files of the project, sets the default theme, the combine
+-- faction group and the models that show a Combine mask, registers the tokens currency, which
+-- hl2rp.yml makes the default one, and adds the combine, Combine mask and human checks to
+-- `HL2RP`; the checks of `Player` and `Entity` are in `lib/meta`.
+
+PROJECT:set_global('HL2RP')
 
 require_relative 'cl_hooks'
 require_relative 'sh_hooks'
@@ -11,8 +13,8 @@ require_relative 'sv_hooks'
 local IsValid = IsValid
 local mask_by_model = {}
 
-PROJECT.default_theme = 'hl2rp'
-PROJECT.combine_factions = {
+HL2RP.default_theme = 'hl2rp'
+HL2RP.combine_factions = {
   ['admin']     = true,
   ['cca']       = true,
   ['overwatch'] = true
@@ -22,7 +24,7 @@ PROJECT.combine_factions = {
 -- model of the folder shows one, or with the name of the bodygroup that shows it at any value
 -- but 0. Both variants of the Overwatch model wear a helmet that covers the face; the Civil
 -- Protection models show a bare face at 0 of their 'mask' bodygroup and the mask at 1.
-PROJECT.combine_mask_models = {
+HL2RP.combine_mask_models = {
   ['models/teslacloud/overwatch/'] = true,
   ['models/teslacloud/cca/'] = 'mask'
 }
@@ -43,14 +45,14 @@ Currencies:register_currency('tokens', {
 --- Checks whether a faction belongs to the combine.
 -- @param faction [String faction ID]
 -- @return [Boolean whether the faction is a combine faction]
-function PROJECT:combine_faction(faction)
+function HL2RP:combine_faction(faction)
   return self.combine_factions[faction] or false
 end
 
 --- Checks whether a player is in a combine faction.
 -- @param target [Player player to check]
 -- @return [Boolean whether the player is combine]
-function PROJECT:is_combine(target)
+function HL2RP:is_combine(target)
   if IsValid(target) and target:IsPlayer() then
     return self:combine_faction(target:get_faction_id())
   end
@@ -59,12 +61,12 @@ function PROJECT:is_combine(target)
 end
 
 --- Returns how a model shows a Combine mask, by the folder of the model in
--- `PROJECT.combine_mask_models`; a path written with backslashes or capitals finds the same folder.
+-- `HL2RP.combine_mask_models`; a path written with backslashes or capitals finds the same folder.
 -- The answer for a model is looked up once and remembered.
 -- @param model [String path to the model]
 -- @return [Boolean/String true if the model always shows a mask, the name of the bodygroup that
 --   shows it at any value but 0, false if the model never shows one]
-function PROJECT:get_combine_mask(model)
+function HL2RP:get_combine_mask(model)
   local mask = mask_by_model[model]
 
   if mask == nil then
@@ -78,11 +80,11 @@ function PROJECT:get_combine_mask(model)
 end
 
 --- Checks whether the face of a player is behind a Combine mask: their model always shows one,
--- or shows it through its bodygroup (see `PROJECT.combine_mask_models`). Allocates nothing once
+-- or shows it through its bodygroup (see `HL2RP.combine_mask_models`). Allocates nothing once
 -- the model has been looked up.
 -- @param target [Player player to check]
 -- @return [Boolean whether a Combine mask covers their face]
-function PROJECT:wears_combine_mask(target)
+function HL2RP:wears_combine_mask(target)
   if !IsValid(target) or !target:IsPlayer() then
     return false
   end
@@ -101,7 +103,7 @@ end
 --- Checks whether a player is a human, of the human species, whatever faction they are in.
 -- @param target [Player player to check]
 -- @return [Boolean whether the player is human]
-function PROJECT:is_human(target)
+function HL2RP:is_human(target)
   if IsValid(target) and target:IsPlayer() then
     return target:get_species_id() == 'human'
   end

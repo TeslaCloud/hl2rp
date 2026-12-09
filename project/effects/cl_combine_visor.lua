@@ -30,7 +30,7 @@
 --   scanner overlay at a 'combine_visor' of 1; the strength of the visor scales it, up to 1. At 1
 --   the view looks as the scanner overlay makes it look; at 0 the overlay is not drawn.
 
-const visor_shader = PROJECT.lens_shader
+const visor_shader = HL2RP.lens_shader
 
 --- Seconds the visor takes to fade in or out when a Combine mask goes on or comes off.
 const visor_fade = 0.75
@@ -51,8 +51,8 @@ EFFECT.parameters = {
 }
 EFFECT.order = 600
 EFFECT.first_person = true
-EFFECT.samplers = PROJECT.lens_samplers
-EFFECT.material_parameters = PROJECT.lens_material_parameters
+EFFECT.samplers = HL2RP.lens_samplers
+EFFECT.material_parameters = HL2RP.lens_material_parameters
 
 --- Checks whether the gas mask lens is on in a set of final values.
 -- @param final_values [Map final values]
@@ -88,11 +88,11 @@ end
 -- the visor, its scanlines and the overlay at the opacity of 'combine_visor_overlay'.
 -- @param final_values [Map final values]
 function EFFECT:prepare(final_values)
-  PROJECT:pack_lens_constants(packed, final_values.combine_visor, 1, final_values.combine_visor_overlay)
+  HL2RP:pack_lens_constants(packed, final_values.combine_visor, 1, final_values.combine_visor_overlay)
 end
 
 --- Sends the constants.
 -- @param material [IMaterial]
 function EFFECT:constants(material)
-  PROJECT:send_lens_constants(material, packed)
+  HL2RP:send_lens_constants(material, packed)
 end

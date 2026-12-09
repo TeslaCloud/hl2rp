@@ -1,4 +1,4 @@
---- What alcohol does to a character: the spirits of `project/liquids` call `PROJECT:drink_alcohol`
+--- What alcohol does to a character: the spirits of `project/liquids` call `HL2RP:drink_alcohol`
 -- from their `on_drink`. It lowers the reflexes of the drinker through one boost of the Stats
 -- plugin under the 'alcohol' identifier, which every drink replaces with one that lasts what the
 -- boost had left plus what that drink adds, and which wears off when it expires. Without the Stats
@@ -27,7 +27,7 @@ const heavy_duration = 900
 -- @param drinker [Player]
 -- @param ml [Number whole milliliters of the drink]
 -- @param strength [Number share of the drink that is alcohol, 0.4 for a spirit of 40%]
-function PROJECT:drink_alcohol(drinker, ml, strength)
+function HL2RP:drink_alcohol(drinker, ml, strength)
   if !Attributes then return end
 
   local duration = ml * strength * seconds_per_ml

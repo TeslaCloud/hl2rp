@@ -16,7 +16,7 @@ local random = math.random
 -- humans one picked by gender and hit limb.
 -- @param victim [Player player that was hurt]
 -- @param _attacker [Entity entity that dealt the damage]
-function PROJECT:PlayerHurt(victim, _attacker)
+function HL2RP:PlayerHurt(victim, _attacker)
   if victim:Alive() then
     local cur_time = CurTime()
 
@@ -60,7 +60,7 @@ end
 -- @param victim [Player player that died]
 -- @param _inflictor [Entity entity that dealt the fatal damage]
 -- @param _attacker [Entity entity responsible for the death]
-function PROJECT:PlayerDeath(victim, _inflictor, _attacker)
+function HL2RP:PlayerDeath(victim, _inflictor, _attacker)
   local faction = victim:get_faction_id()
   local body = Ragdoll and victim:get_body() or victim
 
@@ -76,7 +76,7 @@ end
 -- @param actor [Player player who writes]
 -- @return [String the `faction.combine.overwatch.ooc_name` phrase for the Overwatch faction,
 --   nil for everyone else]
-function PROJECT:GetPlayerOOCName(actor)
+function HL2RP:GetPlayerOOCName(actor)
   if actor:get_faction_id() == 'overwatch' then
     return t'faction.combine.overwatch.ooc_name'
   end
@@ -85,7 +85,7 @@ end
 --- Makes badly hurt human players moan from their body (`Player:get_body`), more often the lower
 -- their health is, unless they are members of the Civil Protection, who wear a mask.
 -- @param actor [Player player being checked]
-function PROJECT:PlayerOneSecond(actor)
+function HL2RP:PlayerOneSecond(actor)
   if !actor:Alive() or !actor:is_human() or actor:get_faction_id() == 'cca' then return end
 
   local health = actor:Health()
@@ -107,7 +107,7 @@ end
 -- left to the Doors plugin, whichever card the player carries.
 -- @param activator [Player player using the door]
 -- @param entity [Entity door being used]
-function PROJECT:PlayerUseDoor(activator, entity)
+function HL2RP:PlayerUseDoor(activator, entity)
   if !entity:is_combine_door() then return end
 
   if activator:has_cp_card() then
@@ -118,7 +118,7 @@ end
 --- Makes every combine door require the CP officer card to lock and unlock it. Runs once per
 -- map, when the Doors plugin has loaded the doors of a map that has none stored, and not when
 -- the data load has failed.
-function PROJECT:InitialDoorsLoad()
+function HL2RP:InitialDoorsLoad()
   for _k, v in ents.Iterator() do
     if v:is_combine_door() then
       v.conditions = { {

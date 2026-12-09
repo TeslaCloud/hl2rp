@@ -4,7 +4,7 @@
 local alpha_text_color = Color(255, 0, 0, 75)
 
 --- Draws the alpha version notice.
-function PROJECT:HUDPaint()
+function HL2RP:HUDPaint()
   local w, h = ScrW(), ScrH()
   local text_offset = math.scale(90)
 
@@ -28,6 +28,6 @@ end
 
 --- Plays a train horn when the player creates their first character.
 -- @param _char [Character created character]
-function PROJECT:FirstCharacterCreated(_char)
+function HL2RP:FirstCharacterCreated(_char)
   surface.PlaySound('ambient/alarms/train_horn2.wav')
 end

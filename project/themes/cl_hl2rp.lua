@@ -91,9 +91,9 @@ end
 function THEME:PaintMainMenu(panel, width, height)
   if !menu_texts.title or menu_texts.lang != Flux.Lang.current then
     menu_texts.lang = Flux.Lang.current
-    menu_texts.title = PROJECT:get_name()..' '..(PROJECT.version or 'UNKNOWN')
-    menu_texts.desc = PROJECT:get_description()
-    menu_texts.author = t('ui.main_menu.developed_by', { author = PROJECT:get_author() })
+    menu_texts.title = HL2RP:get_name()..' '..(HL2RP.version or 'UNKNOWN')
+    menu_texts.desc = HL2RP:get_description()
+    menu_texts.author = t('ui.main_menu.developed_by', { author = HL2RP:get_author() })
     menu_texts.version = 'Flux '..(GAMEMODE.version or 'UNKNOWN')
   end
 

@@ -19,6 +19,6 @@ local weapon_types = {
 --- Returns whether a weapon class is ranged, melee or throwable.
 -- @param weapon_class [String weapon class]
 -- @return [Number WEAPON_ enum, WEAPON_DEFAULT for unknown weapons]
-function PROJECT:get_weapon_type(weapon_class)
+function HL2RP:get_weapon_type(weapon_class)
   return weapon_types[weapon_class] or WEAPON_DEFAULT
 end
