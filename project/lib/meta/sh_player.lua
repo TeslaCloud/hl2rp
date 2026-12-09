@@ -27,7 +27,7 @@ end
 --- Checks whether the player carries a CP card or a CP officer card. Needs the Items plugin.
 -- @return [Boolean]
 function player_meta:has_cp_card()
-  return self:has_item('card_cp') or self:has_item('card_cp_officer')
+  return self:has_item('generic.card_cp') or self:has_item('generic.card_cp_officer')
 end
 
 --- Returns the type of the weapon the player is holding.

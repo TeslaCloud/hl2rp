@@ -52,113 +52,6 @@ en:
       eat: Eat
     category:
       cards: Access cards
-    card_cp:
-      print_name: Civil Protection Access Card
-      unit_number: "Registered to unit {value}."
-      description:
-        A high-tech combine access card used by regular Civil Protection units.
-        It works by using the body’s own electrical field.
-        Transmits data using salt in the body as the transmission medium.
-    card_cp_officer:
-      print_name: Civil Protection Officer Access Card
-      description:
-        A high-tech combine access card used by Civil Protection officers.
-        It works by using the body’s own electrical field.
-        Transmits data using salt in the body as the transmission medium.
-    cca_uniform:
-      print_name: Civil Protection Uniform
-      description: Civil Protection unit uniform with a pair of black boots and a gas mask.
-    admin_suit:
-      print_name: City Administrator's Suit
-      description: A strict, fancy looking suit, worn by the City Administrator.
-    gas_mask:
-      print_name: Gas Mask
-      description: A rubber gas mask with two round glass eyepieces and a screw-on filter.
-    breens_water:
-      print_name: Breen's Water
-      description: "A blue can with 'Breen's Private Reserve' printed on it."
-    breens_water_gas:
-      print_name: Sparkling Breen's Water
-      description: "A red can made for sparkling water."
-    breens_water_limited:
-      print_name: Flavored Breen's Water
-      description: "A yellow can made for limited-tier flavored water."
-    food_waterbottle:
-      print_name: "Water Bottle"
-      description: "A plastic bottle with a screw cap."
-    food_whiskey:
-      print_name: Whiskey Bottle
-      description: "A wide glass bottle with a faded whiskey label."
-    food_vodka:
-      print_name: Vodka Bottle
-      description: "A tall glass bottle with a vodka label."
-    food_rum:
-      print_name: "Rum Bottle"
-      description: "A glass jug with a rum label."
-    food_gin:
-      print_name: "Gin Bottle"
-      description: "A glass jug with a gin label."
-    food_headcrab:
-      print_name: Headcrab Meat
-      description: A piece of cooked headcrab. It tastes like chicken, but more bland and tougher.
-    food_pheadcrab:
-      print_name: Treated Poison Headcrab Meat
-      description: A piece of cooked and treated poison headcrab. Your lips go a little numb when you eat it...
-    food_melon:
-      print_name: Melon
-      description: A green, warped orb. It has a pinkish inside.
-    food_milk:
-      print_name: Milk Bottle
-      description: "A plastic gallon jug made for milk."
-    mug:
-      print_name: "Mug"
-      description: "A chipped ceramic mug with a handle."
-    canned_food:
-      print_name: Combine Branded Canned Food
-      description: A plastic container filled with, ugh... food.
-    flashlight:
-      print_name: Flashlight
-      description: Lets you illuminate the dark areas on the map.
-    medical_bandage:
-      print_name: Sterilized Bandage
-      description: A thin waiver of sterile bandages.
-    medical_fak:
-      print_name: First Aid Kit
-      description: A professional set of first-aid equipment.
-    pistol:
-      print_name: 9mm Pistol
-      description: A compact weapon that fires pistol ammo from detachable magazines.
-    smg:
-      print_name: SMG
-      description: A compact PDW that fires pistol ammo from high capacity pistol magazines.
-    shotgun:
-      print_name: SPAS-12
-      description:
-        A shotgun most commonly used by overwatch prison guard teams, fires
-        12 Gauge ammo.
-    revolver:
-      print_name: '.357 Magnum'
-      description: A shiny pre-war revolver that fires high caliber pistol ammo.
-    ar2:
-      print_name: Pulse Rifle (AR2)
-      description: Overwatch Standard Issue Pulse Rifle (OSIPR). Fires energy beams.
-    crossbow:
-      print_name: Crossbow
-      description: Crudely constructed weapon that fires red-hot bolts.
-    crowbar:
-      print_name: Crowbar
-      description: A piece of metal with bent edges, most commonly known as the crowbar.
-    rpg:
-      print_name: RPG
-      description:
-        A weapon that looks like a green tube. Might occasionally fire
-        from the wrong end.
-    stunstick:
-      print_name: Stun Baton
-      description: A stun baton with electric shock function.
-    grenade:
-      print_name: Grenade
-      description: A small round tube filled with explosive substances.
     ammo:
       pistol:
         print_name: Pistol Ammo
@@ -221,12 +114,129 @@ en:
       high_power_energy_cell:
         print_name: High Power Energy Cell
         description: A reinforced metal cell that holds 6 shots of high power energy.
-    shotgun_loop:
-      print_name: Shotgun Loop
-      description: A band of loops that holds 12 shells of 12 gauge. While you carry it, the reload key loads the shotgun from it.
-    speed_loader:
-      print_name: Speed Loader
-      description: A ring that holds 6 rounds of high caliber pistol ammo and loads the revolver in one movement. While it is pinned to the hotbar, the reload key loads the revolver from it.
+    consumable:
+      canned_food:
+        print_name: Combine Branded Canned Food
+        description: A plastic container filled with, ugh... food.
+      headcrab:
+        print_name: Headcrab Meat
+        description: A piece of cooked headcrab. It tastes like chicken, but more bland and tougher.
+      melon:
+        print_name: Melon
+        description: A green, warped orb. It has a pinkish inside.
+      pheadcrab:
+        print_name: Treated Poison Headcrab Meat
+        description: A piece of cooked and treated poison headcrab. Your lips go a little numb when you eat it...
+    flashlight:
+      flashlight:
+        print_name: Flashlight
+        description: Lets you illuminate the dark areas on the map.
+    gas_mask:
+      gas_mask:
+        print_name: Gas Mask
+        description: A rubber gas mask with two round glass eyepieces and a screw-on filter.
+    generic:
+      card_cp:
+        print_name: Civil Protection Access Card
+        unit_number: "Registered to unit {value}."
+        description:
+          A high-tech combine access card used by regular Civil Protection units.
+          It works by using the body’s own electrical field.
+          Transmits data using salt in the body as the transmission medium.
+      card_cp_officer:
+        print_name: Civil Protection Officer Access Card
+        description:
+          A high-tech combine access card used by Civil Protection officers.
+          It works by using the body’s own electrical field.
+          Transmits data using salt in the body as the transmission medium.
+    liquid_container:
+      breens_water:
+        print_name: Breen's Water
+        description: "A blue can with 'Breen's Private Reserve' printed on it."
+        gas:
+          print_name: Sparkling Breen's Water
+          description: "A red can made for sparkling water."
+        limited:
+          print_name: Flavored Breen's Water
+          description: "A yellow can made for limited-tier flavored water."
+      gin:
+        print_name: "Gin Bottle"
+        description: "A glass jug with a gin label."
+      milk:
+        print_name: Milk Bottle
+        description: "A plastic gallon jug made for milk."
+      mug:
+        print_name: "Mug"
+        description: "A chipped ceramic mug with a handle."
+      rum:
+        print_name: "Rum Bottle"
+        description: "A glass jug with a rum label."
+      vodka:
+        print_name: Vodka Bottle
+        description: "A tall glass bottle with a vodka label."
+      waterbottle:
+        print_name: "Water Bottle"
+        description: "A plastic bottle with a screw cap."
+      whiskey:
+        print_name: Whiskey Bottle
+        description: "A wide glass bottle with a faded whiskey label."
+    loader:
+      shotgun_loop:
+        print_name: Shotgun Loop
+        description: A band of loops that holds 12 shells of 12 gauge. While you carry it, the reload key loads the shotgun from it.
+      speed_loader:
+        print_name: Speed Loader
+        description: A ring that holds 6 rounds of high caliber pistol ammo and loads the revolver in one movement. While it is pinned to the hotbar, the reload key loads the revolver from it.
+    medical:
+      bandage:
+        print_name: Sterilized Bandage
+        description: A thin waiver of sterile bandages.
+      fak:
+        print_name: First Aid Kit
+        description: A professional set of first-aid equipment.
+    throwable:
+      grenade:
+        print_name: Grenade
+        description: A small round tube filled with explosive substances.
+    weapon:
+      crossbow:
+        print_name: Crossbow
+        description: Crudely constructed weapon that fires red-hot bolts.
+      crowbar:
+        print_name: Crowbar
+        description: A piece of metal with bent edges, most commonly known as the crowbar.
+      pistol:
+        print_name: 9mm Pistol
+        description: A compact weapon that fires pistol ammo from detachable magazines.
+      pulse_rifle:
+        print_name: Pulse Rifle (AR2)
+        description: Overwatch Standard Issue Pulse Rifle (OSIPR). Fires energy beams.
+      revolver:
+        print_name: '.357 Magnum'
+        description: A shiny pre-war revolver that fires high caliber pistol ammo.
+      rpg:
+        print_name: RPG
+        description:
+          A weapon that looks like a green tube. Might occasionally fire
+          from the wrong end.
+      shotgun:
+        print_name: SPAS-12
+        description:
+          A shotgun most commonly used by overwatch prison guard teams, fires
+          12 Gauge ammo.
+      smg:
+        print_name: SMG
+        description: A compact PDW that fires pistol ammo from high capacity pistol magazines.
+      stunstick:
+        print_name: Stun Baton
+        description: A stun baton with electric shock function.
+    wearable:
+      admin_suit:
+        print_name: City Administrator's Suit
+        description: A strict, fancy looking suit, worn by the City Administrator.
+      cca_uniform:
+        print_name: Civil Protection Uniform
+        description: Civil Protection unit uniform with a pair of black boots and a gas mask.
   species:
     synth:
       name: Synth

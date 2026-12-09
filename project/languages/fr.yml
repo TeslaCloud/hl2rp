@@ -52,103 +52,6 @@ fr:
       eat: "Manger"
     category:
       cards: "Cartes d'accès"
-    card_cp:
-      print_name: "Carte d'accès de la Protection civile"
-      unit_number: "Enregistrée au nom de l'unité {value}."
-      description: "Une carte d'accès du Cartel de haute technologie, utilisée par les unités ordinaires de la Protection civile. Elle fonctionne grâce au propre champ électrique du corps. Elle transmet les données en se servant du sel du corps comme support de transmission."
-    card_cp_officer:
-      print_name: "Carte d'accès d'officier de la Protection civile"
-      description: "Une carte d'accès du Cartel de haute technologie, utilisée par les officiers de la Protection civile. Elle fonctionne grâce au propre champ électrique du corps. Elle transmet les données en se servant du sel du corps comme support de transmission."
-    cca_uniform:
-      print_name: "Uniforme de la Protection civile"
-      description: "Uniforme d'unité de la Protection civile, avec une paire de bottes noires et un masque à gaz."
-    admin_suit:
-      print_name: "Costume de l'Administrateur de la Cité"
-      description: "Un costume strict et élégant, que porte l'Administrateur de la Cité."
-    gas_mask:
-      print_name: "Masque à gaz"
-      description: "Un masque à gaz en caoutchouc avec deux oculaires ronds en verre et un filtre vissé."
-    breens_water:
-      print_name: "Eau de Breen"
-      description: "Une canette bleue sur laquelle est imprimé « Réserve privée de Breen »."
-    breens_water_gas:
-      print_name: "Eau de Breen pétillante"
-      description: "Une canette rouge faite pour l'eau pétillante."
-    breens_water_limited:
-      print_name: "Eau de Breen aromatisée"
-      description: "Une canette jaune faite pour l'eau aromatisée de catégorie limitée."
-    food_waterbottle:
-      print_name: "Bouteille d'eau"
-      description: "Une bouteille en plastique avec un bouchon à vis."
-    food_whiskey:
-      print_name: "Bouteille de whisky"
-      description: "Une large bouteille en verre à l'étiquette de whisky délavée."
-    food_vodka:
-      print_name: "Bouteille de vodka"
-      description: "Une haute bouteille en verre à l'étiquette de vodka."
-    food_rum:
-      print_name: "Bouteille de rhum"
-      description: "Une cruche en verre à l'étiquette de rhum."
-    food_gin:
-      print_name: "Bouteille de gin"
-      description: "Une cruche en verre à l'étiquette de gin."
-    food_headcrab:
-      print_name: "Viande de headcrab"
-      description: "Un morceau de headcrab cuit. Il a un goût de poulet, en plus fade et plus coriace."
-    food_pheadcrab:
-      print_name: "Viande de headcrab venimeux traitée"
-      description: "Un morceau de headcrab venimeux cuit et traité. Vos lèvres s'engourdissent un peu quand vous en mangez..."
-    food_melon:
-      print_name: "Melon"
-      description: "Une sphère verte et déformée. L'intérieur est rosé."
-    food_milk:
-      print_name: "Bouteille de lait"
-      description: "Un bidon en plastique d'un gallon, fait pour le lait."
-    mug:
-      print_name: "Tasse"
-      description: "Une tasse en céramique ébréchée, avec une anse."
-    canned_food:
-      print_name: "Conserve de la marque du Cartel"
-      description: "Un récipient en plastique rempli de, beurk... nourriture."
-    flashlight:
-      print_name: "Lampe torche"
-      description: "Permet d'éclairer les zones sombres de la carte."
-    medical_bandage:
-      print_name: "Bandage stérilisé"
-      description: "Une fine bande de pansements stériles."
-    medical_fak:
-      print_name: "Trousse de premiers secours"
-      description: "Un équipement professionnel de premiers secours."
-    pistol:
-      print_name: "Pistolet 9 mm"
-      description: "Une arme compacte qui tire des munitions de pistolet depuis des chargeurs amovibles."
-    smg:
-      print_name: "Pistolet-mitrailleur"
-      description: "Une arme de défense personnelle compacte qui tire des munitions de pistolet depuis des chargeurs de pistolet grande capacité."
-    shotgun:
-      print_name: "SPAS-12"
-      description: "Un fusil à pompe utilisé surtout par les équipes de gardiens de prison de l'Overwatch. Tire des cartouches de calibre 12."
-    revolver:
-      print_name: ".357 Magnum"
-      description: "Un revolver rutilant d'avant-guerre qui tire des munitions de pistolet de gros calibre."
-    ar2:
-      print_name: "Fusil à impulsion (AR2)"
-      description: "Fusil à impulsion réglementaire de l'Overwatch (OSIPR). Tire des rayons d'énergie."
-    crossbow:
-      print_name: "Arbalète"
-      description: "Une arme de fabrication grossière qui tire des carreaux chauffés au rouge."
-    crowbar:
-      print_name: "Pied-de-biche"
-      description: "Une barre de métal aux extrémités recourbées, plus connue sous le nom de pied-de-biche."
-    rpg:
-      print_name: "RPG"
-      description: "Une arme qui ressemble à un tube vert. Il peut lui arriver de tirer par le mauvais bout."
-    stunstick:
-      print_name: "Matraque électrique"
-      description: "Une matraque dotée d'une fonction d'électrochoc."
-    grenade:
-      print_name: "Grenade"
-      description: "Un petit tube rond rempli de substances explosives."
     ammo:
       pistol:
         print_name: "Munitions de pistolet"
@@ -211,12 +114,119 @@ fr:
       high_power_energy_cell:
         print_name: "Cellule d'énergie haute puissance"
         description: "Une cellule en métal renforcée de 6 tirs d'énergie haute puissance."
-    shotgun_loop:
-      print_name: "Cartouchière de fusil à pompe"
-      description: "Une bande de passants qui contient 12 cartouches de calibre 12. Tant que vous la portez, la touche de rechargement s'en sert pour charger le fusil à pompe."
-    speed_loader:
-      print_name: "Chargeur rapide"
-      description: "Un anneau qui contient 6 balles de munitions de pistolet de gros calibre et charge le revolver en un seul geste. Tant qu'il est épinglé à la barre d'accès rapide, la touche de rechargement s'en sert pour charger le revolver."
+    consumable:
+      canned_food:
+        print_name: "Conserve de la marque du Cartel"
+        description: "Un récipient en plastique rempli de, beurk... nourriture."
+      headcrab:
+        print_name: "Viande de headcrab"
+        description: "Un morceau de headcrab cuit. Il a un goût de poulet, en plus fade et plus coriace."
+      melon:
+        print_name: "Melon"
+        description: "Une sphère verte et déformée. L'intérieur est rosé."
+      pheadcrab:
+        print_name: "Viande de headcrab venimeux traitée"
+        description: "Un morceau de headcrab venimeux cuit et traité. Vos lèvres s'engourdissent un peu quand vous en mangez..."
+    flashlight:
+      flashlight:
+        print_name: "Lampe torche"
+        description: "Permet d'éclairer les zones sombres de la carte."
+    gas_mask:
+      gas_mask:
+        print_name: "Masque à gaz"
+        description: "Un masque à gaz en caoutchouc avec deux oculaires ronds en verre et un filtre vissé."
+    generic:
+      card_cp:
+        print_name: "Carte d'accès de la Protection civile"
+        unit_number: "Enregistrée au nom de l'unité {value}."
+        description: "Une carte d'accès du Cartel de haute technologie, utilisée par les unités ordinaires de la Protection civile. Elle fonctionne grâce au propre champ électrique du corps. Elle transmet les données en se servant du sel du corps comme support de transmission."
+      card_cp_officer:
+        print_name: "Carte d'accès d'officier de la Protection civile"
+        description: "Une carte d'accès du Cartel de haute technologie, utilisée par les officiers de la Protection civile. Elle fonctionne grâce au propre champ électrique du corps. Elle transmet les données en se servant du sel du corps comme support de transmission."
+    liquid_container:
+      breens_water:
+        print_name: "Eau de Breen"
+        description: "Une canette bleue sur laquelle est imprimé « Réserve privée de Breen »."
+        gas:
+          print_name: "Eau de Breen pétillante"
+          description: "Une canette rouge faite pour l'eau pétillante."
+        limited:
+          print_name: "Eau de Breen aromatisée"
+          description: "Une canette jaune faite pour l'eau aromatisée de catégorie limitée."
+      gin:
+        print_name: "Bouteille de gin"
+        description: "Une cruche en verre à l'étiquette de gin."
+      milk:
+        print_name: "Bouteille de lait"
+        description: "Un bidon en plastique d'un gallon, fait pour le lait."
+      mug:
+        print_name: "Tasse"
+        description: "Une tasse en céramique ébréchée, avec une anse."
+      rum:
+        print_name: "Bouteille de rhum"
+        description: "Une cruche en verre à l'étiquette de rhum."
+      vodka:
+        print_name: "Bouteille de vodka"
+        description: "Une haute bouteille en verre à l'étiquette de vodka."
+      waterbottle:
+        print_name: "Bouteille d'eau"
+        description: "Une bouteille en plastique avec un bouchon à vis."
+      whiskey:
+        print_name: "Bouteille de whisky"
+        description: "Une large bouteille en verre à l'étiquette de whisky délavée."
+    loader:
+      shotgun_loop:
+        print_name: "Cartouchière de fusil à pompe"
+        description: "Une bande de passants qui contient 12 cartouches de calibre 12. Tant que vous la portez, la touche de rechargement s'en sert pour charger le fusil à pompe."
+      speed_loader:
+        print_name: "Chargeur rapide"
+        description: "Un anneau qui contient 6 balles de munitions de pistolet de gros calibre et charge le revolver en un seul geste. Tant qu'il est épinglé à la barre d'accès rapide, la touche de rechargement s'en sert pour charger le revolver."
+    medical:
+      bandage:
+        print_name: "Bandage stérilisé"
+        description: "Une fine bande de pansements stériles."
+      fak:
+        print_name: "Trousse de premiers secours"
+        description: "Un équipement professionnel de premiers secours."
+    throwable:
+      grenade:
+        print_name: "Grenade"
+        description: "Un petit tube rond rempli de substances explosives."
+    weapon:
+      crossbow:
+        print_name: "Arbalète"
+        description: "Une arme de fabrication grossière qui tire des carreaux chauffés au rouge."
+      crowbar:
+        print_name: "Pied-de-biche"
+        description: "Une barre de métal aux extrémités recourbées, plus connue sous le nom de pied-de-biche."
+      pistol:
+        print_name: "Pistolet 9 mm"
+        description: "Une arme compacte qui tire des munitions de pistolet depuis des chargeurs amovibles."
+      pulse_rifle:
+        print_name: "Fusil à impulsion (AR2)"
+        description: "Fusil à impulsion réglementaire de l'Overwatch (OSIPR). Tire des rayons d'énergie."
+      revolver:
+        print_name: ".357 Magnum"
+        description: "Un revolver rutilant d'avant-guerre qui tire des munitions de pistolet de gros calibre."
+      rpg:
+        print_name: "RPG"
+        description: "Une arme qui ressemble à un tube vert. Il peut lui arriver de tirer par le mauvais bout."
+      shotgun:
+        print_name: "SPAS-12"
+        description: "Un fusil à pompe utilisé surtout par les équipes de gardiens de prison de l'Overwatch. Tire des cartouches de calibre 12."
+      smg:
+        print_name: "Pistolet-mitrailleur"
+        description: "Une arme de défense personnelle compacte qui tire des munitions de pistolet depuis des chargeurs de pistolet grande capacité."
+      stunstick:
+        print_name: "Matraque électrique"
+        description: "Une matraque dotée d'une fonction d'électrochoc."
+    wearable:
+      admin_suit:
+        print_name: "Costume de l'Administrateur de la Cité"
+        description: "Un costume strict et élégant, que porte l'Administrateur de la Cité."
+      cca_uniform:
+        print_name: "Uniforme de la Protection civile"
+        description: "Uniforme d'unité de la Protection civile, avec une paire de bottes noires et un masque à gaz."
   species:
     synth:
       name: "Synthétique"

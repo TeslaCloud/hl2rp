@@ -1,641 +1,494 @@
 ---
-admin_suit:
-  base: wearable
-  name: item.admin_suit.print_name
-  description: item.admin_suit.description
-  model: models/props_c17/suitcase_passenger_physics.mdl
-  weight: 3
-  width: 3
-  height: 4
-  icon:
-    angles: 5 180 0
-    fov: 11
-    origin: 150 1 55
-  faction: admin
-  disabled_inventories:
-  - equipment_helmet
-  - equipment_hands
-  - equipment_legs
-  model_group: cityadmin
-  valid_model_group: teslacloud/citizens/
-  equip_model_classes:
-    female: female
-    male: player
-ammo_12_gauge_shell:
-  base: ammo
-  name: item.ammo.12_gauge_shell.print_name
-  description: item.ammo.12_gauge_shell.description
-  model: models/items/boxbuckshot.mdl
-  weight: 0.8
-  rarity: rare
-  capacity: 24
-ammo_12_gauge_slug:
-  base: ammo
-  name: item.ammo.12_gauge_slug.print_name
-  description: item.ammo.12_gauge_slug.description
-  model: models/items/boxflares.mdl
-  weight: 0.9
-  width: 3
-  rarity: rare
-  capacity: 24
-ammo_40mm_grenade:
-  base: ammo
-  name: item.ammo.40mm_grenade.print_name
-  description: item.ammo.40mm_grenade.description
-  model: models/items/ar2_grenade.mdl
-  weight: 0.3
-  stackable: true
-  max_stack: 4
-  rarity: rare
-  icon:
-    angles: 90 -89.47 0
-    fov: 2.87
-    origin: 0 0 200
-  capacity: 1
-ammo_crossbow_bolt:
-  base: ammo
-  name: item.ammo.crossbow_bolt.print_name
-  description: item.ammo.crossbow_bolt.description
-  model: models/items/crossbowrounds.mdl
-  weight: 2
-  width: 3
-  rarity: rare
-  icon:
-    angles: 38.42 271.28 0
-    fov: 7.23
-    origin: "-3.49 156.66 124.27"
-  capacity: 6
-ammo_dark_energy_cell:
-  base: ammo
-  name: item.ammo.dark_energy_cell.print_name
-  description: item.ammo.dark_energy_cell.description
-  model: models/items/combine_rifle_ammo01.mdl
-  weight: 0.5
-  rarity: very_rare
-  icon:
-    angles: "-1.65 169.07 0"
-    fov: 4.24
-    origin: 183.67 -35.52 0.43
-  capacity: 1
-ammo_energy:
-  base: ammo
-  name: item.ammo.energy.print_name
-  description: item.ammo.energy.description
-  model: models/items/battery.mdl
-  weight: 2
-  rarity: very_rare
-ammo_high_caliber_pistol:
-  base: ammo
-  name: item.ammo.high_caliber_pistol.print_name
-  description: item.ammo.high_caliber_pistol.description
-  model: models/items/357ammo.mdl
-  weight: 0.75
-  rarity: rare
-ammo_high_caliber_rifle:
-  base: ammo
-  name: item.ammo.high_caliber_rifle.print_name
-  description: item.ammo.high_caliber_rifle.description
-  model: models/items/boxsniperrounds.mdl
-  weight: 1.5
-  rarity: rare
-ammo_high_power_energy:
-  base: ammo
-  name: item.ammo.high_power_energy.print_name
-  description: item.ammo.high_power_energy.description
-  model: models/items/car_battery01.mdl
-  weight: 2.5
-  width: 2
-  height: 2
-  rarity: very_rare
-ammo_pistol:
-  base: ammo
-  name: item.ammo.pistol.print_name
-  description: item.ammo.pistol.description
-  weight: 1.2
-  width: 2
-  rarity: rare
-  icon:
-    angles: 2.06 -181.68 0
-    fov: 7.65
-    origin: 199.87 -5.72 12.87
-ammo_rifle:
-  base: ammo
-  name: item.ammo.rifle.print_name
-  description: item.ammo.rifle.description
-  model: models/items/boxmrounds.mdl
-  weight: 2
-  width: 2
-  height: 2
-  rarity: rare
-ammo_rocket:
-  base: ammo
-  name: item.ammo.rocket.print_name
-  description: item.ammo.rocket.description
-  model: models/weapons/w_missile_closed.mdl
-  weight: 3
-  width: 3
-  rarity: rare
-  icon:
-    angles: 36.77 270.98 0
-    fov: 10.09
-    origin: "-2.53 160.2 119.71"
-  capacity: 1
-breens_water:
-  base: liquid_container
-  name: item.breens_water.print_name
-  description: item.breens_water.description
-  model: models/props_junk/popcan01a.mdl
-  weight: 0.015
-  stackable: true
-  max_stack: 8
-  capacity: 330
-  liquid: breens_water
-breens_water_gas:
-  variant_of: breens_water
-  name: item.breens_water_gas.print_name
-  description: item.breens_water_gas.description
-  skin: 1
-  rarity: uncommon
-  liquid: breens_water_gas
-breens_water_limited:
-  variant_of: breens_water
-  name: item.breens_water_limited.print_name
-  description: item.breens_water_limited.description
-  skin: 2
-  rarity: uncommon
-  liquid: breens_water_limited
-canned_food:
-  base: consumable
-  name: item.canned_food.print_name
-  description: item.canned_food.description
-  model: models/props_lab/jar01b.mdl
-  weight: 0.5
-  stackable: true
-  max_stack: 8
-  use_text: item.action.eat
-card_cp:
-  name: item.card_cp.print_name
-  description: item.card_cp.description
-  category: item.category.cards
-  model: models/gibs/metal_gib4.mdl
-  pocket_size: true
-  rarity: extraordinary
-  visible_data:
-    unit_number:
-      text: item.card_cp.unit_number
-card_cp_officer:
-  name: item.card_cp_officer.print_name
-  description: item.card_cp_officer.description
-  category: item.category.cards
-  model: models/gibs/metal_gib4.mdl
-  color: 0 255 0
-  pocket_size: true
-  rarity: exceptional
-  visible_data:
-    unit_number:
-      text: item.card_cp.unit_number
-cca_uniform:
-  base: wearable
-  name: item.cca_uniform.print_name
-  description: item.cca_uniform.description
-  model: models/props_junk/cardboard_box003a.mdl
-  weight: 4
-  width: 3
-  height: 4
-  rarity: extraordinary
-  icon:
-    angles: 5 180 0
-    fov: 11
-    origin: 150 1 55
-  faction: cca
-  disabled_inventories:
-  - equipment_helmet
-  - equipment_mask
-  - equipment_hands
-  - equipment_legs
-  model_group: cca
-  equip_bodygroups:
-    mask: 1
-  valid_model_group: teslacloud/citizens/
-  equip_model_classes:
-    female: female
-    male: metrocop
+ammo:
+  12_gauge_shell:
+    model: models/items/boxbuckshot.mdl
+    weight: 0.8
+    rarity: rare
+    capacity: 24
+  12_gauge_slug:
+    model: models/items/boxflares.mdl
+    weight: 0.9
+    width: 3
+    rarity: rare
+    capacity: 24
+  40mm_grenade:
+    model: models/items/ar2_grenade.mdl
+    weight: 0.3
+    stackable: true
+    max_stack: 4
+    rarity: rare
+    icon:
+      angles: 90 -89.47 0
+      fov: 2.87
+      origin: 0 0 200
+    capacity: 1
+  crossbow_bolt:
+    model: models/items/crossbowrounds.mdl
+    weight: 2
+    width: 3
+    rarity: rare
+    icon:
+      angles: 38.42 271.28 0
+      fov: 7.23
+      origin: "-3.49 156.66 124.27"
+    capacity: 6
+  dark_energy_cell:
+    model: models/items/combine_rifle_ammo01.mdl
+    weight: 0.5
+    rarity: very_rare
+    icon:
+      angles: "-1.65 169.07 0"
+      fov: 4.24
+      origin: 183.67 -35.52 0.43
+    capacity: 1
+  energy:
+    model: models/items/battery.mdl
+    weight: 2
+    rarity: very_rare
+  high_caliber_pistol:
+    model: models/items/357ammo.mdl
+    weight: 0.75
+    rarity: rare
+  high_caliber_rifle:
+    model: models/items/boxsniperrounds.mdl
+    weight: 1.5
+    rarity: rare
+  high_power_energy:
+    model: models/items/car_battery01.mdl
+    weight: 2.5
+    width: 2
+    height: 2
+    rarity: very_rare
+  pistol:
+    weight: 1.2
+    width: 2
+    rarity: rare
+    icon:
+      angles: 2.06 -181.68 0
+      fov: 7.65
+      origin: 199.87 -5.72 12.87
+  rifle:
+    model: models/items/boxmrounds.mdl
+    weight: 2
+    width: 2
+    height: 2
+    rarity: rare
+  rocket:
+    model: models/weapons/w_missile_closed.mdl
+    weight: 3
+    width: 3
+    rarity: rare
+    icon:
+      angles: 36.77 270.98 0
+      fov: 10.09
+      origin: "-2.53 160.2 119.71"
+    capacity: 1
+consumable:
+  canned_food:
+    model: models/props_lab/jar01b.mdl
+    weight: 0.5
+    stackable: true
+    max_stack: 8
+    use_text: item.action.eat
+  headcrab:
+    model: models/props_lab/box01a.mdl
+    weight: 0.2
+    stackable: true
+    max_stack: 3
+    use_text: item.action.eat
+  melon:
+    model: models/props_junk/watermelon01.mdl
+    weight: 3
+    use_text: item.action.eat
+  pheadcrab:
+    model: models/props_lab/box01b.mdl
+    weight: 0.2
+    stackable: true
+    max_stack: 3
+    use_text: item.action.eat
 flashlight:
-  base: flashlight
-  name: item.flashlight.print_name
-  description: item.flashlight.description
-  model: models/lamps/torch.mdl
-  weight: 0.5
-food_gin:
-  base: liquid_container
-  name: item.food_gin.print_name
-  description: item.food_gin.description
-  model: models/props_junk/glassjug01.mdl
-  weight: 0.5
-  stackable: true
-  max_stack: 2
-  capacity: 750
-  liquid: gin
-food_headcrab:
-  base: consumable
-  name: item.food_headcrab.print_name
-  description: item.food_headcrab.description
-  model: models/props_lab/box01a.mdl
-  weight: 0.2
-  stackable: true
-  max_stack: 3
-  use_text: item.action.eat
-food_melon:
-  base: consumable
-  name: item.food_melon.print_name
-  description: item.food_melon.description
-  model: models/props_junk/watermelon01.mdl
-  weight: 3
-  use_text: item.action.eat
-food_milk:
-  base: liquid_container
-  name: item.food_milk.print_name
-  description: item.food_milk.description
-  model: models/props_junk/garbage_milkcarton001a.mdl
-  weight: 0.06
-  capacity: 3785
-  liquid: milk
-food_pheadcrab:
-  base: consumable
-  name: item.food_pheadcrab.print_name
-  description: item.food_pheadcrab.description
-  model: models/props_lab/box01b.mdl
-  weight: 0.2
-  stackable: true
-  max_stack: 3
-  use_text: item.action.eat
-food_rum:
-  base: liquid_container
-  name: item.food_rum.print_name
-  description: item.food_rum.description
-  model: models/props_junk/glassjug01.mdl
-  weight: 0.5
-  stackable: true
-  max_stack: 2
-  capacity: 750
-  liquid: rum
-food_vodka:
-  base: liquid_container
-  name: item.food_vodka.print_name
-  description: item.food_vodka.description
-  model: models/props_junk/garbage_glassbottle001a.mdl
-  weight: 0.55
-  stackable: true
-  max_stack: 2
-  capacity: 1000
-  liquid: vodka
-food_waterbottle:
-  base: liquid_container
-  name: item.food_waterbottle.print_name
-  description: item.food_waterbottle.description
-  model: models/props_junk/garbage_plasticbottle003a.mdl
-  weight: 0.03
-  stackable: true
-  max_stack: 3
-  capacity: 1000
-  liquid: water
-food_whiskey:
-  base: liquid_container
-  name: item.food_whiskey.print_name
-  description: item.food_whiskey.description
-  model: models/props_junk/garbage_glassbottle002a.mdl
-  weight: 0.45
-  stackable: true
-  max_stack: 2
-  capacity: 700
-  liquid: whiskey
+  flashlight:
+    model: models/lamps/torch.mdl
+    weight: 0.5
 gas_mask:
-  base: gas_mask
-  name: item.gas_mask.print_name
-  description: item.gas_mask.description
-  model: models/barneyhelmet_faceplate.mdl
-  width: 2
-  height: 2
-  icon:
-    angles: 2.61 183.49 0
-    fov: 4.35
-    origin: 199.63 11.79 8.55
-  equip_slot: item.slot.mask
-  equip_inv: equipment_mask
-  specter_layer:
-    gas_mask: 1
-  equip_model: false
-  equip_submodel: gasmask
-magazine_double_stack_pistol:
-  base: magazine
-  name: item.magazine.double_stack_pistol.print_name
-  description: item.magazine.double_stack_pistol.description
-  weight: 0.3
-  rarity: rare
-  ammo: ammo_pistol
-magazine_energy_cell:
-  base: magazine
-  name: item.magazine.energy_cell.print_name
-  description: item.magazine.energy_cell.description
-  model: models/items/combine_rifle_cartridge01.mdl
-  weight: 0.5
-  rarity: very_rare
-  icon:
-    angles: 0 270 0
-    fov: 4.02
-    origin: 0 200 0
-  capacity: 30
-  ammo: ammo_energy
-magazine_high_caliber_rifle:
-  base: magazine
-  name: item.magazine.high_caliber_rifle.print_name
-  description: item.magazine.high_caliber_rifle.description
-  model: models/items/boxsniperrounds.mdl
-  weight: 0.3
-  rarity: rare
-  capacity: 5
-  ammo: ammo_high_caliber_rifle
-magazine_high_capacity_pistol:
-  base: magazine
-  name: item.magazine.high_capacity_pistol.print_name
-  description: item.magazine.high_capacity_pistol.description
-  model: models/items/boxmrounds.mdl
-  weight: 0.4
-  rarity: rare
-  capacity: 30
-  ammo: ammo_pistol
-magazine_high_capacity_rifle:
-  base: magazine
-  name: item.magazine.high_capacity_rifle.print_name
-  description: item.magazine.high_capacity_rifle.description
-  model: models/items/boxmrounds.mdl
-  weight: 0.5
-  rarity: rare
-  capacity: 30
-  ammo: ammo_rifle
-magazine_high_power_energy_cell:
-  base: magazine
-  name: item.magazine.high_power_energy_cell.print_name
-  description: item.magazine.high_power_energy_cell.description
-  model: models/items/combine_rifle_cartridge01.mdl
-  weight: 0.6
-  rarity: very_rare
-  icon:
-    angles: 0 270 0
-    fov: 4.02
-    origin: 0 200 0
-  capacity: 6
-  ammo: ammo_high_power_energy
-magazine_pistol:
-  base: magazine
-  name: item.magazine.pistol.print_name
-  description: item.magazine.pistol.description
-  weight: 0.2
-  rarity: rare
-  capacity: 10
-  ammo: ammo_pistol
-magazine_rifle:
-  base: magazine
-  name: item.magazine.rifle.print_name
-  description: item.magazine.rifle.description
-  model: models/items/boxmrounds.mdl
-  weight: 0.4
-  rarity: rare
-  capacity: 20
-  ammo: ammo_rifle
-medical_bandage:
-  base: medical
-  name: item.medical_bandage.print_name
-  description: item.medical_bandage.description
-  model: models/pg_props/pg_obj/pg_bandage.mdl
-  weight: 1.5
-  health_regen: 1
-  health_ticks: 4
-  limb_heal: 30
-medical_fak:
-  base: medical
-  name: item.medical_fak.print_name
-  description: item.medical_fak.description
-  model: models/items/healthkit.mdl
-  weight: 1.5
-  health_regen: 1d4
-  health_ticks: 5
-  limb_heal: 100
-mug:
-  base: liquid_container
-  name: item.mug.print_name
-  description: item.mug.description
-  model: models/props_junk/garbage_coffeemug001a.mdl
-  weight: 0.3
-  stackable: true
-  max_stack: 4
-  capacity: 300
-shotgun_loop:
-  base: loader
-  name: item.shotgun_loop.print_name
-  description: item.shotgun_loop.description
-  model: models/weapons/shotgun_shell.mdl
-  weight: 0.2
-  rarity: rare
-  capacity: 12
-  ammo: ammo_12_gauge_shell
-speed_loader:
-  base: loader
-  name: item.speed_loader.print_name
-  description: item.speed_loader.description
-  model: models/items/357ammobox.mdl
-  weight: 0.15
-  rarity: rare
-  ammo: ammo_high_caliber_pistol
-  requires_hotbar: true
-weapon_crossbow:
-  base: weapon
-  name: item.crossbow.print_name
-  description: item.crossbow.description
-  model: models/weapons/w_crossbow.mdl
-  weight: 5
-  width: 6
-  height: 4
-  rarity: rare
-  icon:
-    angles: 90.55 269.57 0
-    fov: 15.9
-    origin: 6 0.34 179.51
-  equip_slot: weapon.category.heavy
-  weapon_class: weapon_crossbow
-  weapon_type: ranged
-  ammo: ammo_crossbow_bolt
-  capacity: 1
-  reload_sound: Weapon_Crossbow.Reload
-  effective_distance: 64
-  turns: 1
-weapon_crowbar:
-  base: weapon
-  name: item.crowbar.print_name
-  description: item.crowbar.description
-  model: models/weapons/w_crowbar.mdl
-  weight: 2
-  width: 5
-  rarity: uncommon
-  icon:
-    angles: "-0.43 269.44 0"
-    fov: 11.82
-    origin: 0 200 0
-  equip_slot: weapon.category.melee
-  weapon_class: weapon_crowbar
-  weapon_type: melee
-  effective_distance: 2
-  turns: 2
-weapon_grenade:
-  base: throwable
-  name: item.grenade.print_name
-  description: item.grenade.description
-  model: models/items/grenadeammo.mdl
-  weight: 0.5
-  icon:
-    angles: 0.97 -177.42 0
-    fov: 3.05
-    origin: 199.75 9.06 4.07
-  equip_slot: weapon.category.throwable
-  effective_distance: 0
-  turns: 1
-weapon_pistol:
-  base: weapon
-  name: item.pistol.print_name
-  description: item.pistol.description
-  model: models/weapons/w_pistol.mdl
-  width: 2
-  rarity: rare
-  icon:
-    angles: 5.42 84.77 0
-    fov: 4.08
-    origin: "-18.53 -198.42 16.94"
-  equip_slot: weapon.category.secondary
-  weapon_type: ranged
-  magazine:
-  - magazine_pistol
-  - magazine_double_stack_pistol
-  reload_sound: Weapon_Pistol.Reload
-  effective_distance: 25
-  turns: 3
-weapon_pulse_rifle:
-  base: weapon
-  name: item.ar2.print_name
-  description: item.ar2.description
-  model: models/weapons/w_irifle.mdl
-  weight: 4.5
-  width: 6
-  height: 2
-  rarity: very_rare
-  icon:
-    angles: 0 0 0
-    fov: 11.94
-    origin: "-200 -6 2"
-  equip_slot: weapon.category.primary
-  weapon_class: weapon_ar2
-  weapon_type: ranged
-  magazine:
-  - magazine_energy_cell
-  secondary_ammo: ammo_dark_energy_cell
-  reload_sound: Weapon_AR2.Reload
-  effective_distance: 45
-  turns: 3
-weapon_revolver:
-  base: weapon
-  name: item.revolver.print_name
-  description: item.revolver.description
-  model: models/weapons/w_357.mdl
-  weight: 1.2
-  width: 2
-  rarity: rare
-  icon:
-    angles: "-16.03 282.36 0"
-    fov: 5.11
-    origin: "-34.85 189.07 -55.13"
-  equip_slot: weapon.category.secondary
-  weapon_class: weapon_357
-  weapon_type: ranged
-  ammo: ammo_high_caliber_pistol
-  capacity: 6
-  effective_distance: 30
-  turns: 1
-weapon_rpg:
-  base: weapon
-  name: item.rpg.print_name
-  description: item.rpg.description
-  model: models/weapons/w_rocket_launcher.mdl
-  weight: 6
-  width: 6
-  height: 2
-  rarity: rare
-  icon:
-    angles: "-5.26 84.47 0"
-    fov: 14.3
-    origin: "-0.29 -199.35 -16.11"
-  equip_slot: weapon.category.heavy
-  weapon_class: weapon_rpg
-  weapon_type: ranged
-  ammo: ammo_rocket
-  capacity: 1
-  effective_distance: 100
-  turns: 1
-weapon_shotgun:
-  base: weapon
-  name: item.shotgun.print_name
-  description: item.shotgun.description
-  model: models/weapons/w_shotgun.mdl
-  weight: 4.4
-  width: 6
-  height: 2
-  rarity: rare
-  icon:
-    angles: "-0.11 90.46 0"
-    fov: 9.62
-    origin: 2.55 -199.98 0
-  equip_slot: weapon.category.primary
-  weapon_class: weapon_shotgun
-  weapon_type: ranged
-  ammo: ammo_12_gauge_shell
-  capacity: 6
-  reload_sound: Weapon_Shotgun.Reload
-  effective_distance: 10
-  turns: 1
-weapon_smg:
-  base: weapon
-  name: item.smg.print_name
-  description: item.smg.description
-  model: models/weapons/w_smg1.mdl
-  weight: 1.8
-  width: 3
-  height: 2
-  rarity: rare
-  icon:
-    angles: 0.04 -88.1 0
-    fov: 5.43
-    origin: "-8 199.84 0.19"
-  equip_slot: weapon.category.primary
-  weapon_class: weapon_smg1
-  weapon_type: ranged
-  magazine:
-  - magazine_high_capacity_pistol
-  secondary_ammo: ammo_40mm_grenade
-  reload_sound: Weapon_SMG1.Reload
-  effective_distance: 15
-  turns: 5
-weapon_stunstick:
-  base: weapon
-  name: item.stunstick.print_name
-  description: item.stunstick.description
-  model: models/weapons/w_stunbaton.mdl
-  weight: 1.25
-  height: 2
-  rarity: uncommon
-  icon:
-    angles: 95.2 177.76 0
-    fov: 3.72
-    origin: "-18.6 0.81 199.13"
-  equip_slot: weapon.category.melee
-  weapon_class: weapon_stunstick
-  weapon_type: melee
-  effective_distance: 2
-  turns: 2
+  gas_mask:
+    model: models/barneyhelmet_faceplate.mdl
+    width: 2
+    height: 2
+    icon:
+      angles: 2.61 183.49 0
+      fov: 4.35
+      origin: 199.63 11.79 8.55
+    equip_slot: item.slot.mask
+    equip_inv: equipment_mask
+    specter_layer:
+      gas_mask: 1
+    equip_model: false
+    equip_submodel: gasmask
+generic:
+  card_cp:
+    category: item.category.cards
+    model: models/gibs/metal_gib4.mdl
+    pocket_size: true
+    rarity: extraordinary
+    visible_data:
+      unit_number:
+        text: item.generic.card_cp.unit_number
+  card_cp_officer:
+    category: item.category.cards
+    model: models/gibs/metal_gib4.mdl
+    color: 0 255 0
+    pocket_size: true
+    rarity: exceptional
+    visible_data:
+      unit_number:
+        text: item.generic.card_cp.unit_number
+liquid_container:
+  breens_water:
+    model: models/props_junk/popcan01a.mdl
+    weight: 0.015
+    stackable: true
+    max_stack: 8
+    capacity: 330
+    liquid: breens_water
+    variants:
+      gas:
+        skin: 1
+        rarity: uncommon
+        liquid: breens_water_gas
+      limited:
+        skin: 2
+        rarity: uncommon
+        liquid: breens_water_limited
+  gin:
+    model: models/props_junk/glassjug01.mdl
+    weight: 0.5
+    stackable: true
+    max_stack: 2
+    capacity: 750
+    liquid: gin
+  milk:
+    model: models/props_junk/garbage_milkcarton001a.mdl
+    weight: 0.06
+    capacity: 3785
+    liquid: milk
+  mug:
+    model: models/props_junk/garbage_coffeemug001a.mdl
+    weight: 0.3
+    stackable: true
+    max_stack: 4
+    capacity: 300
+  rum:
+    model: models/props_junk/glassjug01.mdl
+    weight: 0.5
+    stackable: true
+    max_stack: 2
+    capacity: 750
+    liquid: rum
+  vodka:
+    model: models/props_junk/garbage_glassbottle001a.mdl
+    weight: 0.55
+    stackable: true
+    max_stack: 2
+    capacity: 1000
+    liquid: vodka
+  waterbottle:
+    model: models/props_junk/garbage_plasticbottle003a.mdl
+    weight: 0.03
+    stackable: true
+    max_stack: 3
+    capacity: 1000
+    liquid: water
+  whiskey:
+    model: models/props_junk/garbage_glassbottle002a.mdl
+    weight: 0.45
+    stackable: true
+    max_stack: 2
+    capacity: 700
+    liquid: whiskey
+loader:
+  shotgun_loop:
+    model: models/weapons/shotgun_shell.mdl
+    weight: 0.2
+    rarity: rare
+    capacity: 12
+    ammo: ammo.12_gauge_shell
+  speed_loader:
+    model: models/items/357ammobox.mdl
+    weight: 0.15
+    rarity: rare
+    ammo: ammo.high_caliber_pistol
+    requires_hotbar: true
+magazine:
+  double_stack_pistol:
+    weight: 0.3
+    rarity: rare
+    ammo: ammo.pistol
+  energy_cell:
+    model: models/items/combine_rifle_cartridge01.mdl
+    weight: 0.5
+    rarity: very_rare
+    icon:
+      angles: 0 270 0
+      fov: 4.02
+      origin: 0 200 0
+    capacity: 30
+    ammo: ammo.energy
+  high_caliber_rifle:
+    model: models/items/boxsniperrounds.mdl
+    weight: 0.3
+    rarity: rare
+    capacity: 5
+    ammo: ammo.high_caliber_rifle
+  high_capacity_pistol:
+    model: models/items/boxmrounds.mdl
+    weight: 0.4
+    rarity: rare
+    capacity: 30
+    ammo: ammo.pistol
+  high_capacity_rifle:
+    model: models/items/boxmrounds.mdl
+    weight: 0.5
+    rarity: rare
+    capacity: 30
+    ammo: ammo.rifle
+  high_power_energy_cell:
+    model: models/items/combine_rifle_cartridge01.mdl
+    weight: 0.6
+    rarity: very_rare
+    icon:
+      angles: 0 270 0
+      fov: 4.02
+      origin: 0 200 0
+    capacity: 6
+    ammo: ammo.high_power_energy
+  pistol:
+    weight: 0.2
+    rarity: rare
+    capacity: 10
+    ammo: ammo.pistol
+  rifle:
+    model: models/items/boxmrounds.mdl
+    weight: 0.4
+    rarity: rare
+    capacity: 20
+    ammo: ammo.rifle
+medical:
+  bandage:
+    model: models/pg_props/pg_obj/pg_bandage.mdl
+    weight: 1.5
+    health_regen: 1
+    health_ticks: 4
+    limb_heal: 30
+  fak:
+    model: models/items/healthkit.mdl
+    weight: 1.5
+    health_regen: 1d4
+    health_ticks: 5
+    limb_heal: 100
+throwable:
+  grenade:
+    model: models/items/grenadeammo.mdl
+    weight: 0.5
+    icon:
+      angles: 0.97 -177.42 0
+      fov: 3.05
+      origin: 199.75 9.06 4.07
+    equip_slot: weapon.category.throwable
+    effective_distance: 0
+    turns: 1
+weapon:
+  crossbow:
+    model: models/weapons/w_crossbow.mdl
+    weight: 5
+    width: 6
+    height: 4
+    rarity: rare
+    icon:
+      angles: 90.55 269.57 0
+      fov: 15.9
+      origin: 6 0.34 179.51
+    equip_slot: weapon.category.heavy
+    weapon_class: weapon_crossbow
+    weapon_type: ranged
+    ammo: ammo.crossbow_bolt
+    capacity: 1
+    reload_sound: Weapon_Crossbow.Reload
+    effective_distance: 64
+    turns: 1
+  crowbar:
+    model: models/weapons/w_crowbar.mdl
+    weight: 2
+    width: 5
+    rarity: uncommon
+    icon:
+      angles: "-0.43 269.44 0"
+      fov: 11.82
+      origin: 0 200 0
+    equip_slot: weapon.category.melee
+    weapon_class: weapon_crowbar
+    weapon_type: melee
+    effective_distance: 2
+    turns: 2
+  pistol:
+    model: models/weapons/w_pistol.mdl
+    width: 2
+    rarity: rare
+    icon:
+      angles: 5.42 84.77 0
+      fov: 4.08
+      origin: "-18.53 -198.42 16.94"
+    equip_slot: weapon.category.secondary
+    weapon_type: ranged
+    magazine:
+    - magazine.pistol
+    - magazine.double_stack_pistol
+    reload_sound: Weapon_Pistol.Reload
+    effective_distance: 25
+    turns: 3
+  pulse_rifle:
+    model: models/weapons/w_irifle.mdl
+    weight: 4.5
+    width: 6
+    height: 2
+    rarity: very_rare
+    icon:
+      angles: 0 0 0
+      fov: 11.94
+      origin: "-200 -6 2"
+    equip_slot: weapon.category.primary
+    weapon_class: weapon_ar2
+    weapon_type: ranged
+    magazine:
+    - magazine.energy_cell
+    secondary_ammo: ammo.dark_energy_cell
+    reload_sound: Weapon_AR2.Reload
+    effective_distance: 45
+    turns: 3
+  revolver:
+    model: models/weapons/w_357.mdl
+    weight: 1.2
+    width: 2
+    rarity: rare
+    icon:
+      angles: "-16.03 282.36 0"
+      fov: 5.11
+      origin: "-34.85 189.07 -55.13"
+    equip_slot: weapon.category.secondary
+    weapon_class: weapon_357
+    weapon_type: ranged
+    ammo: ammo.high_caliber_pistol
+    capacity: 6
+    effective_distance: 30
+    turns: 1
+  rpg:
+    model: models/weapons/w_rocket_launcher.mdl
+    weight: 6
+    width: 6
+    height: 2
+    rarity: rare
+    icon:
+      angles: "-5.26 84.47 0"
+      fov: 14.3
+      origin: "-0.29 -199.35 -16.11"
+    equip_slot: weapon.category.heavy
+    weapon_class: weapon_rpg
+    weapon_type: ranged
+    ammo: ammo.rocket
+    capacity: 1
+    effective_distance: 100
+    turns: 1
+  shotgun:
+    model: models/weapons/w_shotgun.mdl
+    weight: 4.4
+    width: 6
+    height: 2
+    rarity: rare
+    icon:
+      angles: "-0.11 90.46 0"
+      fov: 9.62
+      origin: 2.55 -199.98 0
+    equip_slot: weapon.category.primary
+    weapon_class: weapon_shotgun
+    weapon_type: ranged
+    ammo: ammo.12_gauge_shell
+    capacity: 6
+    reload_sound: Weapon_Shotgun.Reload
+    effective_distance: 10
+    turns: 1
+  smg:
+    model: models/weapons/w_smg1.mdl
+    weight: 1.8
+    width: 3
+    height: 2
+    rarity: rare
+    icon:
+      angles: 0.04 -88.1 0
+      fov: 5.43
+      origin: "-8 199.84 0.19"
+    equip_slot: weapon.category.primary
+    weapon_class: weapon_smg1
+    weapon_type: ranged
+    magazine:
+    - magazine.high_capacity_pistol
+    secondary_ammo: ammo.40mm_grenade
+    reload_sound: Weapon_SMG1.Reload
+    effective_distance: 15
+    turns: 5
+  stunstick:
+    model: models/weapons/w_stunbaton.mdl
+    weight: 1.25
+    height: 2
+    rarity: uncommon
+    icon:
+      angles: 95.2 177.76 0
+      fov: 3.72
+      origin: "-18.6 0.81 199.13"
+    equip_slot: weapon.category.melee
+    weapon_class: weapon_stunstick
+    weapon_type: melee
+    effective_distance: 2
+    turns: 2
+wearable:
+  admin_suit:
+    model: models/props_c17/suitcase_passenger_physics.mdl
+    weight: 3
+    width: 3
+    height: 4
+    icon:
+      angles: 5 180 0
+      fov: 11
+      origin: 150 1 55
+    faction: admin
+    disabled_inventories:
+    - equipment_helmet
+    - equipment_hands
+    - equipment_legs
+    model_group: cityadmin
+    valid_model_group: teslacloud/citizens/
+    equip_model_classes:
+      female: female
+      male: player
+  cca_uniform:
+    model: models/props_junk/cardboard_box003a.mdl
+    weight: 4
+    width: 3
+    height: 4
+    rarity: extraordinary
+    icon:
+      angles: 5 180 0
+      fov: 11
+      origin: 150 1 55
+    faction: cca
+    disabled_inventories:
+    - equipment_helmet
+    - equipment_mask
+    - equipment_hands
+    - equipment_legs
+    model_group: cca
+    equip_bodygroups:
+      mask: 1
+    valid_model_group: teslacloud/citizens/
+    equip_model_classes:
+      female: female
+      male: metrocop

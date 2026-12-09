@@ -52,103 +52,6 @@ pt-br:
       eat: Comer
     category:
       cards: Cartões de acesso
-    card_cp:
-      print_name: Cartão de acesso da Proteção Civil
-      unit_number: "Registrado em nome da unidade {value}."
-      description: Um cartão de acesso Combine de alta tecnologia usado pelas unidades comuns da Proteção Civil. Funciona usando o próprio campo elétrico do corpo. Transmite dados usando o sal do corpo como meio de transmissão.
-    card_cp_officer:
-      print_name: Cartão de acesso de oficial da Proteção Civil
-      description: Um cartão de acesso Combine de alta tecnologia usado pelos oficiais da Proteção Civil. Funciona usando o próprio campo elétrico do corpo. Transmite dados usando o sal do corpo como meio de transmissão.
-    cca_uniform:
-      print_name: Uniforme da Proteção Civil
-      description: Uniforme de unidade da Proteção Civil, com um par de botas pretas e uma máscara de gás.
-    admin_suit:
-      print_name: Terno do Administrador da Cidade
-      description: Um terno sóbrio e elegante, usado pelo Administrador da Cidade.
-    gas_mask:
-      print_name: Máscara de gás
-      description: Uma máscara de gás de borracha com duas lentes redondas de vidro e um filtro de rosca.
-    breens_water:
-      print_name: Água do Breen
-      description: "Uma lata azul com “Reserva Particular do Breen” impresso nela."
-    breens_water_gas:
-      print_name: Água do Breen com gás
-      description: "Uma lata vermelha feita para água com gás."
-    breens_water_limited:
-      print_name: Água do Breen saborizada
-      description: "Uma lata amarela feita para água saborizada de edição limitada."
-    food_waterbottle:
-      print_name: Garrafa de água
-      description: "Uma garrafa plástica com tampa de rosca."
-    food_whiskey:
-      print_name: Garrafa de uísque
-      description: "Uma garrafa de vidro larga com um rótulo de uísque desbotado."
-    food_vodka:
-      print_name: Garrafa de vodca
-      description: "Uma garrafa de vidro alta com um rótulo de vodca."
-    food_rum:
-      print_name: "Garrafa de rum"
-      description: "Um garrafão de vidro com um rótulo de rum."
-    food_gin:
-      print_name: "Garrafa de gim"
-      description: "Um garrafão de vidro com um rótulo de gim."
-    food_headcrab:
-      print_name: Carne de headcrab
-      description: Um pedaço de headcrab cozido. Tem gosto de frango, só que mais sem graça e mais duro.
-    food_pheadcrab:
-      print_name: Carne tratada de headcrab venenoso
-      description: Um pedaço de headcrab venenoso cozido e tratado. Seus lábios ficam um pouco dormentes quando você come...
-    food_melon:
-      print_name: Melancia
-      description: Uma esfera verde e meio torta. Por dentro é rosada.
-    food_milk:
-      print_name: Garrafa de leite
-      description: "Um galão de plástico feito para leite."
-    mug:
-      print_name: "Caneca"
-      description: "Uma caneca de cerâmica lascada, com alça."
-    canned_food:
-      print_name: Comida enlatada da marca Combine
-      description: Um pote de plástico cheio de, argh... comida.
-    flashlight:
-      print_name: Lanterna
-      description: Permite iluminar as áreas escuras do mapa.
-    medical_bandage:
-      print_name: Atadura esterilizada
-      description: Um rolo fino de ataduras estéreis.
-    medical_fak:
-      print_name: Kit de primeiros socorros
-      description: Um conjunto profissional de equipamentos de primeiros socorros.
-    pistol:
-      print_name: Pistola 9 mm
-      description: Uma arma compacta que dispara munição de pistola a partir de carregadores removíveis.
-    smg:
-      print_name: Submetralhadora
-      description: Uma arma de defesa pessoal compacta que dispara munição de pistola a partir de carregadores de pistola de alta capacidade.
-    shotgun:
-      print_name: SPAS-12
-      description: Uma escopeta usada principalmente pelas equipes de guardas prisionais da Overwatch. Dispara munição calibre 12.
-    revolver:
-      print_name: ".357 Magnum"
-      description: Um revólver reluzente de antes da guerra que dispara munição de pistola de alto calibre.
-    ar2:
-      print_name: Rifle de pulso (AR2)
-      description: Rifle de pulso padrão da Overwatch (OSIPR). Dispara feixes de energia.
-    crossbow:
-      print_name: Besta
-      description: Uma arma de construção tosca que dispara virotes incandescentes.
-    crowbar:
-      print_name: Pé de cabra
-      description: Um pedaço de metal com as pontas curvadas, mais conhecido como pé de cabra.
-    rpg:
-      print_name: RPG
-      description: Uma arma que parece um tubo verde. De vez em quando pode disparar pelo lado errado.
-    stunstick:
-      print_name: Bastão de choque
-      description: Um bastão com função de choque elétrico.
-    grenade:
-      print_name: Granada
-      description: Um pequeno tubo arredondado cheio de substâncias explosivas.
     ammo:
       pistol:
         print_name: Munição de pistola
@@ -211,12 +114,119 @@ pt-br:
       high_power_energy_cell:
         print_name: Célula de energia de alta potência
         description: Uma célula de metal reforçada com capacidade para 6 disparos de energia de alta potência.
-    shotgun_loop:
-      print_name: Porta-cartuchos de escopeta
-      description: Uma faixa de presilhas com capacidade para 12 cartuchos calibre 12. Enquanto você o carrega, a tecla de recarga carrega a escopeta com ele.
-    speed_loader:
-      print_name: Carregador rápido
-      description: Um anel com capacidade para 6 balas de munição de pistola de alto calibre que carrega o revólver em um só movimento. Enquanto estiver fixado na barra de atalhos, a tecla de recarga carrega o revólver com ele.
+    consumable:
+      canned_food:
+        print_name: Comida enlatada da marca Combine
+        description: Um pote de plástico cheio de, argh... comida.
+      headcrab:
+        print_name: Carne de headcrab
+        description: Um pedaço de headcrab cozido. Tem gosto de frango, só que mais sem graça e mais duro.
+      melon:
+        print_name: Melancia
+        description: Uma esfera verde e meio torta. Por dentro é rosada.
+      pheadcrab:
+        print_name: Carne tratada de headcrab venenoso
+        description: Um pedaço de headcrab venenoso cozido e tratado. Seus lábios ficam um pouco dormentes quando você come...
+    flashlight:
+      flashlight:
+        print_name: Lanterna
+        description: Permite iluminar as áreas escuras do mapa.
+    gas_mask:
+      gas_mask:
+        print_name: Máscara de gás
+        description: Uma máscara de gás de borracha com duas lentes redondas de vidro e um filtro de rosca.
+    generic:
+      card_cp:
+        print_name: Cartão de acesso da Proteção Civil
+        unit_number: "Registrado em nome da unidade {value}."
+        description: Um cartão de acesso Combine de alta tecnologia usado pelas unidades comuns da Proteção Civil. Funciona usando o próprio campo elétrico do corpo. Transmite dados usando o sal do corpo como meio de transmissão.
+      card_cp_officer:
+        print_name: Cartão de acesso de oficial da Proteção Civil
+        description: Um cartão de acesso Combine de alta tecnologia usado pelos oficiais da Proteção Civil. Funciona usando o próprio campo elétrico do corpo. Transmite dados usando o sal do corpo como meio de transmissão.
+    liquid_container:
+      breens_water:
+        print_name: Água do Breen
+        description: "Uma lata azul com “Reserva Particular do Breen” impresso nela."
+        gas:
+          print_name: Água do Breen com gás
+          description: "Uma lata vermelha feita para água com gás."
+        limited:
+          print_name: Água do Breen saborizada
+          description: "Uma lata amarela feita para água saborizada de edição limitada."
+      gin:
+        print_name: "Garrafa de gim"
+        description: "Um garrafão de vidro com um rótulo de gim."
+      milk:
+        print_name: Garrafa de leite
+        description: "Um galão de plástico feito para leite."
+      mug:
+        print_name: "Caneca"
+        description: "Uma caneca de cerâmica lascada, com alça."
+      rum:
+        print_name: "Garrafa de rum"
+        description: "Um garrafão de vidro com um rótulo de rum."
+      vodka:
+        print_name: Garrafa de vodca
+        description: "Uma garrafa de vidro alta com um rótulo de vodca."
+      waterbottle:
+        print_name: Garrafa de água
+        description: "Uma garrafa plástica com tampa de rosca."
+      whiskey:
+        print_name: Garrafa de uísque
+        description: "Uma garrafa de vidro larga com um rótulo de uísque desbotado."
+    loader:
+      shotgun_loop:
+        print_name: Porta-cartuchos de escopeta
+        description: Uma faixa de presilhas com capacidade para 12 cartuchos calibre 12. Enquanto você o carrega, a tecla de recarga carrega a escopeta com ele.
+      speed_loader:
+        print_name: Carregador rápido
+        description: Um anel com capacidade para 6 balas de munição de pistola de alto calibre que carrega o revólver em um só movimento. Enquanto estiver fixado na barra de atalhos, a tecla de recarga carrega o revólver com ele.
+    medical:
+      bandage:
+        print_name: Atadura esterilizada
+        description: Um rolo fino de ataduras estéreis.
+      fak:
+        print_name: Kit de primeiros socorros
+        description: Um conjunto profissional de equipamentos de primeiros socorros.
+    throwable:
+      grenade:
+        print_name: Granada
+        description: Um pequeno tubo arredondado cheio de substâncias explosivas.
+    weapon:
+      crossbow:
+        print_name: Besta
+        description: Uma arma de construção tosca que dispara virotes incandescentes.
+      crowbar:
+        print_name: Pé de cabra
+        description: Um pedaço de metal com as pontas curvadas, mais conhecido como pé de cabra.
+      pistol:
+        print_name: Pistola 9 mm
+        description: Uma arma compacta que dispara munição de pistola a partir de carregadores removíveis.
+      pulse_rifle:
+        print_name: Rifle de pulso (AR2)
+        description: Rifle de pulso padrão da Overwatch (OSIPR). Dispara feixes de energia.
+      revolver:
+        print_name: ".357 Magnum"
+        description: Um revólver reluzente de antes da guerra que dispara munição de pistola de alto calibre.
+      rpg:
+        print_name: RPG
+        description: Uma arma que parece um tubo verde. De vez em quando pode disparar pelo lado errado.
+      shotgun:
+        print_name: SPAS-12
+        description: Uma escopeta usada principalmente pelas equipes de guardas prisionais da Overwatch. Dispara munição calibre 12.
+      smg:
+        print_name: Submetralhadora
+        description: Uma arma de defesa pessoal compacta que dispara munição de pistola a partir de carregadores de pistola de alta capacidade.
+      stunstick:
+        print_name: Bastão de choque
+        description: Um bastão com função de choque elétrico.
+    wearable:
+      admin_suit:
+        print_name: Terno do Administrador da Cidade
+        description: Um terno sóbrio e elegante, usado pelo Administrador da Cidade.
+      cca_uniform:
+        print_name: Uniforme da Proteção Civil
+        description: Uniforme de unidade da Proteção Civil, com um par de botas pretas e uma máscara de gás.
   species:
     synth:
       name: Sintético

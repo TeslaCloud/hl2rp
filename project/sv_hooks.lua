@@ -125,7 +125,7 @@ function PROJECT:InitialDoorsLoad()
         id = 'has_item',
         childs = {},
         data = {
-          item_id  = 'card_cp_officer',
+          item_id  = 'generic.card_cp_officer',
           operator = 'equal'
         }
       } }

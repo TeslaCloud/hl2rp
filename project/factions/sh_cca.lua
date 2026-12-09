@@ -8,7 +8,7 @@ FACTION.description = 'faction.combine.cca.desc'
 FACTION.color = Color(135, 140, 225)
 FACTION.material = 'flux/hl2rp/factions/cca.jpg'
 FACTION.whitelisted = true
-FACTION.kit = { 'cca_uniform', 'card_cp' }
+FACTION.kit = { 'wearable.cca_uniform', 'generic.card_cp' }
 FACTION.city = 'C24'
 FACTION.index = 'i5'
 FACTION.tagline = 'TAGLINE'
@@ -29,7 +29,7 @@ FACTION:add_rank ''
 FACTION:add_rank '.RL'
 
 --- The items that carry the unit number of a Civil Protection unit.
-const card_ids = { 'card_cp', 'card_cp_officer' }
+const card_ids = { 'generic.card_cp', 'generic.card_cp_officer' }
 
 --- Returns the unit number kept in the data of a CP card, giving the card a random one from
 -- 1000 to 9999 the first time.
